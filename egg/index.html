@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#FFB6C1">
+<title>未寄出的信 · 花与玻璃的旅人</title>
+<link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/img/favicon-16.png">
+<style>
+:root{
+  --pink:#FF85A2;
+  --pink-soft:#FFB6C1;
+  --pink-deep:#C97080;
+  --ink:#5b3a44;
+  --ink-soft:#8b6570;
+  --glass:rgba(255,255,255,.72);
+  --line:rgba(255,133,162,.25);
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  min-height:100%;
+  color:var(--ink);
+  font-family:"LXGW WenKai","Kaiti SC","Songti SC","Noto Serif SC",serif;
+  background:#fff6f8 url("/img/bg.webp") center/cover fixed no-repeat;
+  -webkit-font-smoothing:antialiased;
+}
+body::before{
+  content:"";
+  position:fixed;inset:0;
+  background:linear-gradient(180deg,rgba(255,246,248,.55),rgba(255,240,244,.72) 55%,rgba(255,246,248,.85));
+  pointer-events:none;
+  z-index:0;
+}
+.petals{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:1}
+.petal{
+  position:absolute;top:-4vh;
+  width:12px;height:12px;
+  border-radius:60% 40% 60% 40%;
+  background:linear-gradient(135deg,#ffd3de,#ff9fb2 60%,#ff85a2);
+  opacity:.55;
+  animation:fall linear infinite;
+}
+@keyframes fall{
+  0%{transform:translate3d(0,-6vh,0) rotate(0)}
+  100%{transform:translate3d(var(--drift,30px),108vh,0) rotate(540deg)}
+}
+.wrap{
+  position:relative;z-index:2;
+  width:min(720px,calc(100% - 32px));
+  margin:0 auto;
+  padding:28px 0 64px;
+}
+.back{
+  display:inline-block;
+  margin-bottom:18px;
+  color:var(--pink-deep);
+  font-size:14px;
+  text-decoration:none;
+  letter-spacing:.04em;
+}
+.back:hover{color:var(--pink)}
+.letter,.opened{
+  background:var(--glass);
+  border:1px solid rgba(255,255,255,.75);
+  border-radius:22px;
+  box-shadow:0 18px 50px rgba(201,112,128,.16),inset 0 1px 0 rgba(255,255,255,.9);
+  backdrop-filter:blur(12px);
+  -webkit-backdrop-filter:blur(12px);
+  padding:34px 34px 28px;
+}
+.eyebrow{
+  margin:0 0 8px;
+  color:var(--pink-deep);
+  font-size:12.5px;
+  letter-spacing:.22em;
+}
+h1{
+  margin:0 0 14px;
+  font-size:clamp(26px,5vw,36px);
+  font-weight:600;
+  letter-spacing:.06em;
+  color:#4a2d36;
+}
+.intro{
+  margin:0 0 26px;
+  line-height:1.9;
+  color:var(--ink-soft);
+  font-size:15px;
+}
+.lock{
+  position:relative;
+  margin:0 0 16px;
+  padding:18px 20px 16px;
+  border:1px solid var(--line);
+  border-radius:16px;
+  background:rgba(255,255,255,.5);
+  transition:border-color .35s ease,background .35s ease,transform .18s ease;
+}
+.lock header{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  margin-bottom:10px;
+}
+.seal{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  width:26px;height:26px;
+  border-radius:50%;
+  background:linear-gradient(135deg,var(--pink-soft),var(--pink));
+  color:#fff;
+  font-size:13px;
+  flex:none;
+  box-shadow:0 3px 10px rgba(255,133,162,.35);
+}
+.lock h2{
+  margin:0;
+  font-size:15.5px;
+  font-weight:600;
+  letter-spacing:.04em;
+  flex:1;
+}
+.state{
+  font-size:16px;
+  filter:saturate(.6);
+  transition:transform .3s ease;
+}
+.lock.open{
+  border-color:rgba(255,133,162,.55);
+  background:rgba(255,255,255,.78);
+}
+.lock.open .state{transform:scale(1.15)}
+.lock.open .key-form{opacity:.35;pointer-events:none}
+.cipher{
+  display:inline-block;
+  margin:2px 0 12px;
+  padding:8px 12px;
+  border:1px dashed var(--line);
+  border-radius:10px;
+  background:rgba(255,246,248,.9);
+  font-family:ui-monospace,SFMono-Regular,Consolas,monospace;
+  font-size:14px;
+  letter-spacing:.08em;
+  color:#a4516a;
+  user-select:all;
+}
+.hint{
+  margin:0 0 12px;
+  color:var(--ink-soft);
+  font-size:13.5px;
+  line-height:1.8;
+}
+.hint code{
+  padding:1px 6px;
+  border-radius:6px;
+  background:rgba(255,182,193,.22);
+  font-family:ui-monospace,SFMono-Regular,Consolas,monospace;
+  font-size:12.5px;
+  color:#a4516a;
+}
+.key-form{display:flex;gap:10px;margin:0}
+.key-form input{
+  flex:1;
+  min-width:0;
+  padding:10px 14px;
+  border:1px solid var(--line);
+  border-radius:12px;
+  background:rgba(255,255,255,.85);
+  color:var(--ink);
+  font:inherit;
+  font-size:14.5px;
+  outline:none;
+  transition:border-color .25s ease,box-shadow .25s ease;
+}
+.key-form input:focus{
+  border-color:var(--pink);
+  box-shadow:0 0 0 3px rgba(255,133,162,.16);
+}
+.key-form button{
+  flex:none;
+  padding:10px 20px;
+  border:0;
+  border-radius:12px;
+  background:linear-gradient(135deg,var(--pink-soft),var(--pink));
+  color:#fff;
+  font:inherit;
+  font-size:14px;
+  letter-spacing:.1em;
+  cursor:pointer;
+  box-shadow:0 6px 16px rgba(255,133,162,.28);
+  transition:transform .2s ease,box-shadow .2s ease;
+}
+.key-form button:hover{transform:translateY(-1px);box-shadow:0 8px 20px rgba(255,133,162,.36)}
+.key-form button:active{transform:translateY(0)}
+.msg{
+  min-height:22px;
+  margin:10px 0 0;
+  font-size:13.5px;
+  line-height:1.7;
+  color:var(--pink-deep);
+}
+.msg.bad{color:#b4555f}
+.lock.shake{animation:shake .42s ease}
+@keyframes shake{
+  0%,100%{transform:translateX(0)}
+  20%{transform:translateX(-6px)}
+  40%{transform:translateX(5px)}
+  60%{transform:translateX(-4px)}
+  80%{transform:translateX(3px)}
+}
+.note{
+  margin:24px 0 0;
+  padding-top:16px;
+  border-top:1px dashed var(--line);
+  color:#b98a97;
+  font-size:12.5px;
+  letter-spacing:.06em;
+  text-align:center;
+}
+.opened{padding:38px 38px 30px}
+.opened .eyebrow{margin-bottom:14px}
+.opened h2{
+  margin:0 0 18px;
+  font-size:clamp(24px,4.6vw,30px);
+  font-weight:600;
+  letter-spacing:.08em;
+}
+.opened p{
+  margin:0 0 14px;
+  line-height:2;
+  font-size:15.5px;
+}
+.sign{
+  margin-top:22px !important;
+  text-align:right;
+  color:var(--pink-deep);
+  letter-spacing:.12em;
+}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.btn{
+  display:inline-block;
+  padding:11px 24px;
+  border-radius:999px;
+  text-decoration:none;
+  font-size:14px;
+  letter-spacing:.08em;
+  transition:transform .2s ease,box-shadow .2s ease;
+}
+.btn-primary{
+  background:linear-gradient(135deg,var(--pink-soft),var(--pink));
+  color:#fff;
+  box-shadow:0 8px 20px rgba(255,133,162,.3);
+}
+.btn-ghost{
+  border:1px solid var(--line);
+  color:var(--pink-deep);
+  background:rgba(255,255,255,.6);
+}
+.btn:hover{transform:translateY(-2px)}
+.sr-only{
+  position:absolute;width:1px;height:1px;padding:0;margin:-1px;
+  overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;
+}
+.hearts{position:fixed;inset:0;pointer-events:none;z-index:9}
+.burst-heart{position:absolute;font-size:14px;animation:burst .9s ease-out forwards}
+@keyframes burst{
+  0%{transform:translate(0,0) scale(.6);opacity:.9}
+  100%{transform:translate(var(--dx),var(--dy)) scale(1.1);opacity:0}
+}
+@media (max-width:520px){
+  .letter{padding:26px 20px 22px;border-radius:18px}
+  .opened{padding:28px 22px 24px;border-radius:18px}
+  .key-form{flex-direction:column}
+  .key-form button{width:100%}
+}
+@media (prefers-reduced-motion:reduce){
+  .petal,.burst-heart{animation:none}
+}
+</style>
+</head>
+<body>
+<div class="petals" id="petals" aria-hidden="true"></div>
+<main class="wrap">
+  <a class="back" href="/">← 回到花园</a>
+
+  <section class="letter" id="letter" aria-labelledby="letter-title">
+    <p class="eyebrow">花田尽头的玻璃信箱</p>
+    <h1 id="letter-title">未寄出的信</h1>
+    <p class="intro">你在玻璃信箱里捡到一封信。信纸被三道锁压着，每道锁上留了一句提示。把三把钥匙都找齐，信就会自己打开。</p>
+
+    <article class="lock" id="lock1">
+      <header>
+        <span class="seal" aria-hidden="true">Ⅰ</span>
+        <h2>第一道锁 · 玻璃</h2>
+        <span class="state" aria-hidden="true">🔒</span>
+      </header>
+      <p class="cipher">Z2xhc3M=</p>
+      <p class="hint">这串东西像是搬家时被包了一层。Base64 是最常见的打包纸——浏览器控制台里的 <code>atob()</code> 也能帮忙。</p>
+      <form class="key-form" data-answer="glass" data-index="1" data-extra="解出来是一个英文单词。">
+        <label class="sr-only" for="k1">第一把钥匙</label>
+        <input id="k1" name="k1" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="输入第一把钥匙">
+        <button type="submit">开锁</button>
+      </form>
+      <p class="msg" aria-live="polite"></p>
+    </article>
+
+    <article class="lock" id="lock2">
+      <header>
+        <span class="seal" aria-hidden="true">Ⅱ</span>
+        <h2>第二道锁 · 花园</h2>
+        <span class="state" aria-hidden="true">🔒</span>
+      </header>
+      <p class="cipher">67 61 72 64 65 6e</p>
+      <p class="hint">十六进制写成的花名，两个一组，查一查 ASCII 表。</p>
+      <form class="key-form" data-answer="garden" data-index="2" data-extra="同样是英文单词，和花园有关。">
+        <label class="sr-only" for="k2">第二把钥匙</label>
+        <input id="k2" name="k2" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="输入第二把钥匙">
+        <button type="submit">开锁</button>
+      </form>
+      <p class="msg" aria-live="polite"></p>
+    </article>
+
+    <article class="lock" id="lock3">
+      <header>
+        <span class="seal" aria-hidden="true">Ⅲ</span>
+        <h2>第三道锁 · 门牌</h2>
+        <span class="state" aria-hidden="true">🔒</span>
+      </header>
+      <p class="hint">两把钥匙一前一后拼起来，就是这只信箱的门牌。中间不要空格。</p>
+      <form class="key-form" data-answer="glassgarden" data-index="3" data-extra="把前两把钥匙连在一起。">
+        <label class="sr-only" for="k3">第三把钥匙</label>
+        <input id="k3" name="k3" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="输入门牌号">
+        <button type="submit">开锁</button>
+      </form>
+      <p class="msg" aria-live="polite"></p>
+    </article>
+
+    <p class="note">有些字，写给愿意停下来的人。</p>
+  </section>
+
+  <section class="opened" id="opened" hidden aria-labelledby="opened-title">
+    <p class="eyebrow">致 走到这里的旅人</p>
+    <h2 id="opened-title">你找到我了</h2>
+    <p>愿意为一颗停在角落的小爱心停下脚步的人不多。</p>
+    <p>这封信原本没有收件人——现在它有了。</p>
+    <p>花园里没有秘密，只有还没被认真看过的东西。下次再看见花瓣落在奇怪的地方，别急着走开。</p>
+    <p class="sign">—— 提灯的人</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="/">回到花园</a>
+      <a class="btn btn-ghost" href="/posts/1eeaa783.html">看看戏单</a>
+      <a class="btn btn-ghost" href="/egg/">再读一遍</a>
+    </div>
+  </section>
+</main>
+<div class="hearts" id="hearts" aria-hidden="true"></div>
+
+<script>
+(function () {
+  'use strict';
+
+  /* ---- 花瓣 ---- */
+  var petalBox = document.getElementById('petals');
+  if (petalBox && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    for (var i = 0; i < 14; i++) {
+      var p = document.createElement('span');
+      p.className = 'petal';
+      p.style.left = (Math.random() * 100) + '%';
+      p.style.setProperty('--drift', (Math.random() * 90 - 45) + 'px');
+      p.style.animationDuration = (9 + Math.random() * 9) + 's';
+      p.style.animationDelay = (-Math.random() * 18) + 's';
+      p.style.width = p.style.height = (8 + Math.random() * 8) + 'px';
+      p.style.opacity = (0.35 + Math.random() * 0.35).toFixed(2);
+      petalBox.appendChild(p);
+    }
+  }
+
+  /* ---- 解锁逻辑 ---- */
+  var locks = [].slice.call(document.querySelectorAll('.lock'));
+  var opened = document.getElementById('opened');
+  var letter = document.getElementById('letter');
+  var solved = 0;
+
+  function normalize(v) {
+    return v.toLowerCase().replace(/[\s\-_]+/g, '');
+  }
+
+  function unlock(lock, form) {
+    lock.classList.add('open');
+    lock.querySelector('.state').textContent = '🔓';
+    var input = form.querySelector('input');
+    var btn = form.querySelector('button');
+    input.disabled = true;
+    btn.disabled = true;
+    var msg = lock.querySelector('.msg');
+    msg.classList.remove('bad');
+    msg.textContent = '咔哒——锁开了。';
+    solved++;
+    if (solved === locks.length) {
+      setTimeout(showLetter, 700);
+    }
+  }
+
+  function showLetter() {
+    if (!opened || !letter) return;
+    letter.hidden = true;
+    opened.hidden = false;
+    opened.style.opacity = '0';
+    opened.style.transform = 'translateY(14px)';
+    opened.style.transition = 'opacity .8s ease, transform .8s ease';
+    requestAnimationFrame(function () {
+      opened.style.opacity = '1';
+      opened.style.transform = 'translateY(0)';
+    });
+    burstHearts(window.innerWidth / 2, window.innerHeight * 0.35);
+    opened.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  }
+
+  function burstHearts(x, y) {
+    var box = document.getElementById('hearts');
+    if (!box) return;
+    for (var i = 0; i < 14; i++) {
+      var h = document.createElement('span');
+      h.className = 'burst-heart';
+      h.textContent = '💗';
+      h.style.left = x + 'px';
+      h.style.top = y + 'px';
+      h.style.setProperty('--dx', (Math.random() * 260 - 130) + 'px');
+      h.style.setProperty('--dy', (Math.random() * -180 - 40) + 'px');
+      h.style.animationDelay = (Math.random() * 0.15) + 's';
+      box.appendChild(h);
+      setTimeout(function (el) { return function () { el.remove(); }; }(h), 1200);
+    }
+  }
+
+  locks.forEach(function (lock) {
+    var form = lock.querySelector('.key-form');
+    if (!form) return;
+    var answer = normalize(form.dataset.answer);
+    var extra = form.dataset.extra || '';
+    var tries = 0;
+    var input = form.querySelector('input');
+    var msg = lock.querySelector('.msg');
+
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (lock.classList.contains('open')) return;
+      var value = normalize(input.value);
+      if (!value) {
+        msg.textContent = '先写点什么再开锁吧。';
+        msg.classList.add('bad');
+        return;
+      }
+      if (value === answer) {
+        unlock(lock, form);
+        return;
+      }
+      tries++;
+      lock.classList.remove('shake');
+      void lock.offsetWidth;
+      lock.classList.add('shake');
+      msg.classList.add('bad');
+      msg.textContent = tries >= 3
+        ? '还不对。提示：' + extra
+        : '还不对，再想想锁上的提示。';
+    });
+  });
+
+  /* ---- 给翻源码的人 ---- */
+  console.log('%c这颗心停在角落很久了。', 'color:#FF85A2;font-size:13px');
+  console.log('%c信里的两把钥匙，一把被 Base64 包着，一把用十六进制写着。', 'color:#C97080;font-size:12px');
+})();
+</script>
+</body>
+</html>
