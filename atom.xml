@@ -10,7 +10,27 @@
   <rights>All rights reserved 2026, Li_Myu</rights>
   <subtitle>菠萝海存诗录</subtitle>
   <title>花与玻璃的旅人</title>
-  <updated>2026-11-30T11:44:37.564Z</updated>
+  <updated>2026-12-01T07:44:18.259Z</updated>
+  <entry>
+    <author>
+      <name>Li_Myu</name>
+    </author>
+    <category term="游戏教程" scheme="https://ymqq127.github.io/categories/%E6%B8%B8%E6%88%8F%E6%95%99%E7%A8%8B/"/>
+    <category term="教程" scheme="https://ymqq127.github.io/tags/%E6%95%99%E7%A8%8B/"/>
+    <category term="游戏" scheme="https://ymqq127.github.io/tags/%E6%B8%B8%E6%88%8F/"/>
+    <category term="sweet pool" scheme="https://ymqq127.github.io/tags/sweet-pool/"/>
+    <category term="攻略" scheme="https://ymqq127.github.io/tags/%E6%94%BB%E7%95%A5/"/>
+    <category term="甜池子" scheme="https://ymqq127.github.io/tags/%E7%94%9C%E6%B1%A0%E5%AD%90/"/>
+    <content>
+      <![CDATA[<p><img src="/img/sweet-pool-guide/image1.webp" alt="sweet pool 通用攻略"></p><p>本文整理自贴吧帖子 <a href="https://tieba.baidu.com/p/8426941381">【攻略+指南】sweet pool（甜池子&#x2F;甜池）通用攻略、游戏指南</a>（原作者：L默伯）。把先前整理过的 pdf 指南和加了注释的攻略备份在这里补一下档，方便各版本玩家对照使用。</p><p>sweet pool（简称 sp）全程只需要在<strong>红色&#x2F;蓝色</strong>之间做选择，也就是<strong>本能&#x2F;理性</strong>两套判断，所以这份攻略对各个版本均通用，不用担心版本对不上。</p><h2 id="通用性说明"><a href="#通用性说明" class="headerlink" title="通用性说明"></a>通用性说明</h2><table><thead><tr><th>版本</th><th>是否通用</th><th>备注</th></tr></thead><tbody><tr><td>Steam 版 &#x2F; JAST 版</td><td>✅ 通用</td><td>英文版成就另有专帖</td></tr><tr><td>日文原版</td><td>✅ 通用</td><td>—</td></tr><tr><td>民间汉化版（PC）</td><td>✅ 通用</td><td>—</td></tr><tr><td>PSP 汉化移植版</td><td>✅ 通用</td><td>无缺失剧情或结局，是 PC 民间汉化版的完全移植</td></tr><tr><td>PSV 日文原版（正版）</td><td>✅ 通用</td><td>奖杯成就另有专帖</td></tr><tr><td>ONS 移植手机版</td><td>⚠️ 通用但缺结局</td><td>缺失【失忆】结局，详见下方</td></tr></tbody></table><blockquote><p><strong>★特注</strong>：Steam 成就达成请看 <a href="https://tieba.baidu.com/p/7613898159">【攻略 教程】Steam 英文版甜池子攻略</a>。</p></blockquote><h2 id="结局一览"><a href="#结局一览" class="headerlink" title="结局一览"></a>结局一览</h2><p>在游戏下载解压均未出错、数据完整完好的前提下运行，共有 <strong>6 个结局</strong>：</p><ul><li>哲雄 ×4：【哲雄·枪杀】【哲雄·纯成】【哲雄·同居】【哲雄·隐藏结局-失忆】</li><li>睦 ×1：【睦·食用】</li><li>善弥 ×1：【善弥·囚禁】</li></ul><p>其中，【哲雄·隐藏结局-失忆】需要把通常的其他 5 个结局达成后才会出现；<strong>片尾曲一定要完整听完</strong>，否则此线路不算完整达成。</p><h2 id="选项机制：红-本能，蓝-理性"><a href="#选项机制：红-本能，蓝-理性" class="headerlink" title="选项机制：红&#x3D;本能，蓝&#x3D;理性"></a>选项机制：红&#x3D;本能，蓝&#x3D;理性</h2><p>关于选择枝，就是上面说的红&#x2F;蓝两种颜色。具体说明：在一开始进入游戏后（序）就会有混沌（？）的红、蓝选项；<strong>游戏窗口右上角的红色是本能选项，左下的蓝色是理性选项</strong>。</p><p>把鼠标移到界面的右上（本能）或左下（理性），单击即可进行选择。</p><p><img src="/img/sweet-pool-guide/image2.webp" alt="结局总览与红蓝选项示意"></p><h2 id="注释版攻略"><a href="#注释版攻略" class="headerlink" title="注释版攻略"></a>注释版攻略</h2><p>下面是加了注释的备份。哲雄、睦、善弥三条线各一段，其中哲雄线因为有两个 END 分歧，分左右两列对应两种走法。</p><p><img src="/img/sweet-pool-guide/image3.webp" alt="注释版攻略（哲雄 &#x2F; 睦 &#x2F; 善弥）"></p><p>为了手机上也方便对照，下面把图里的内容整理成表。</p><h3 id="城沼-哲雄（四条结局）"><a href="#城沼-哲雄（四条结局）" class="headerlink" title="城沼 哲雄（四条结局）"></a>城沼 哲雄（四条结局）</h3><p>前半段通用，到“争执”之后分成左右两列，每一列再各有一个 END 分歧。</p><p><strong>共通部分</strong></p><table><thead><tr><th>选项颜色</th><th>剧情节点</th></tr></thead><tbody><tr><td>理性</td><td>序</td></tr><tr><td>理性</td><td>善弥</td></tr><tr><td>本能</td><td>垃圾桶</td></tr><tr><td>本能</td><td>汉堡包店</td></tr><tr><td>本能</td><td>泡澡</td></tr><tr><td>本能</td><td>进入化学实验室</td></tr><tr><td>本能</td><td>屋顶</td></tr><tr><td>理性</td><td>出入口</td></tr><tr><td>理性</td><td>善弥的邀请</td></tr><tr><td>本能</td><td>屋顶（哲雄）</td></tr><tr><td>本能</td><td>下课后（睦）</td></tr><tr><td>理性</td><td>鱼缸</td></tr><tr><td>本能</td><td>争执</td></tr></tbody></table><p><strong>左列走法</strong></p><table><thead><tr><th>选项颜色</th><th>剧情节点</th></tr></thead><tbody><tr><td>本能</td><td>和哲雄分别之际</td></tr><tr><td>本能</td><td>睦的来访</td></tr><tr><td>本能</td><td>午休屋顶</td></tr><tr><td>本能</td><td>打瞌睡</td></tr><tr><td>本能</td><td>床</td></tr><tr><td>本能</td><td>对决</td></tr><tr><td>本能</td><td>脑中的对话</td></tr><tr><td>本能</td><td>舍弃的觉悟</td></tr></tbody></table><p>走到“※END 分歧”（参照下面）后：</p><ul><li>本能 &#x2F; 理性 —— 能接纳吗？</li><li>【END】分歧：<strong>本能 → 纯成结局</strong>；<strong>理性 → 枪杀结局</strong></li></ul><p><strong>右列走法</strong></p><table><thead><tr><th>选项颜色</th><th>剧情节点</th></tr></thead><tbody><tr><td>理性</td><td>和哲雄分别之际</td></tr><tr><td>理性</td><td>睦的来访</td></tr><tr><td>理性</td><td>午休屋顶</td></tr><tr><td>理性</td><td>打瞌睡</td></tr><tr><td>理性</td><td>床</td></tr><tr><td>理性</td><td>对决</td></tr><tr><td>理性</td><td>脑中的对话</td></tr><tr><td>理性</td><td>舍弃的觉悟</td></tr><tr><td>理性</td><td>能接纳吗？</td></tr></tbody></table><p>走到“※END 分歧”（参照下面）后：</p><ul><li>本能 &#x2F; 理性 —— Pool</li><li>【END】分歧：<strong>本能 → 同居结局</strong>；<strong>理性 → 隐藏线-失忆结局</strong>（需要把通常的其他 5 个结局都达成后才会出现，片尾曲需完整听完）</li></ul><blockquote><p><strong>※关于 END 分歧</strong>：其他结局未通的条件下该选项不出现。可以在此存档，待其他结局通后再读取，进入结局四。</p></blockquote><h3 id="三田-睦（一条结局）"><a href="#三田-睦（一条结局）" class="headerlink" title="三田 睦（一条结局）"></a>三田 睦（一条结局）</h3><table><thead><tr><th>选项颜色</th><th>剧情节点</th></tr></thead><tbody><tr><td>理性</td><td>序</td></tr><tr><td>理性</td><td>善弥</td></tr><tr><td>理性</td><td>垃圾桶</td></tr><tr><td>理性</td><td>汉堡包店</td></tr><tr><td>理性</td><td>泡澡</td></tr><tr><td>理性</td><td>进入化学实验室</td></tr><tr><td>理性</td><td>屋顶</td></tr><tr><td>理性</td><td>出入口</td></tr><tr><td>理性</td><td>善弥的邀请</td></tr><tr><td>理性</td><td>屋顶（哲雄）</td></tr><tr><td>理性</td><td>下课后（睦）</td></tr><tr><td>理性</td><td>鱼缸</td></tr><tr><td>理性</td><td>争执</td></tr><tr><td>理性</td><td>和哲雄分别之际</td></tr><tr><td>理性</td><td>睦的来访</td></tr><tr><td>理性</td><td>午休屋顶</td></tr><tr><td>理性</td><td>打瞌睡</td></tr><tr><td>理性</td><td>化学实验室</td></tr></tbody></table><p>睦线一路<strong>全选理性</strong>即可，尽头对应【睦·食用】。</p><h3 id="翁长-善弥（一条结局）"><a href="#翁长-善弥（一条结局）" class="headerlink" title="翁长 善弥（一条结局）"></a>翁长 善弥（一条结局）</h3><blockquote><p>Ps. 全【本能】也能进入善弥线。</p></blockquote><table><thead><tr><th>选项颜色</th><th>剧情节点</th></tr></thead><tbody><tr><td>本能</td><td>序</td></tr><tr><td>本能</td><td>善弥</td></tr><tr><td>理性</td><td>垃圾桶</td></tr><tr><td>本能</td><td>汉堡包店</td></tr><tr><td>本能</td><td>泡澡</td></tr><tr><td>理性</td><td>进入化学实验室</td></tr><tr><td>理性</td><td>屋顶</td></tr><tr><td>本能</td><td>出入口</td></tr><tr><td>本能</td><td>善弥的邀请</td></tr><tr><td>理性</td><td>屋顶（哲雄）</td></tr><tr><td>本能</td><td>下课后（睦）</td></tr><tr><td>本能</td><td>和善弥说话</td></tr></tbody></table><h2 id="各平台版本补充"><a href="#各平台版本补充" class="headerlink" title="各平台版本补充"></a>各平台版本补充</h2><h3 id="ONS-移植手机版"><a href="#ONS-移植手机版" class="headerlink" title="ONS 移植手机版"></a>ONS 移植手机版</h3><p>‼️ 划重点——ONS 移植的手机汉化版甜池子缺失【失忆】结局。或许是移植疏漏，目前无解。</p><p>【失忆】结局录屏分享：<a href="https://tieba.baidu.com/p/7509788199">【录屏】哲蓉隐藏结局『失忆』·For ONS</a></p><p>‼️ 不分享游戏包资源——入手过正版 sp 但不方便使用电脑或掌机欣赏的特例，才可 po 入正证明申请手机汉化版甜池，详细介绍：<a href="https://tieba.baidu.com/p/8239007947">【吧务】po 入正证明 × 申请专用帖</a></p><p>手机版的具体安装与运行方法，站内另有整理：<a href="/posts/d2a8ecfe.html">用手机游玩甜池子！</a></p><h3 id="PSP-汉化移植版"><a href="#PSP-汉化移植版" class="headerlink" title="PSP 汉化移植版"></a>PSP 汉化移植版</h3><p>没有任何缺失的剧情或结局，是 PC 民间汉化版的完全移植，所以攻略完全相同。</p><p>专帖说明传送：<a href="https://tieba.baidu.com/p/8333463015">【游戏 说明】PSP 版「sweet pool」（汉化…）</a></p><h3 id="PSV-日文原版正版"><a href="#PSV-日文原版正版" class="headerlink" title="PSV 日文原版正版"></a>PSV 日文原版正版</h3><p>攻略一样通用，奖杯 🏆 成就的达成与相关介绍：<a href="https://tieba.baidu.com/p/8333452291">【介绍】PSvita 端（PSV 掌机）·「sweet pool」</a>，站内也整理了一份：<a href="/posts/e7b3a9d2.html">PSV 版 sweet pool 游戏介绍</a></p><h3 id="Steam-JAST-版、日文原版、民间汉化版"><a href="#Steam-JAST-版、日文原版、民间汉化版" class="headerlink" title="Steam-JAST 版、日文原版、民间汉化版"></a>Steam-JAST 版、日文原版、民间汉化版</h3><p>均通用 ✓</p><h2 id="游戏基础操作指南"><a href="#游戏基础操作指南" class="headerlink" title="游戏基础操作指南"></a>游戏基础操作指南</h2><p>熟悉此类文字冒险游戏的吧友可以忽略不看。</p><p>PDF 见楼中楼，失效会补：<a href="https://pan.baidu.com/s/1B6HsmykqYi74R3o6H3SxXA">游戏基础操作指南.pdf</a>，提取码 <code>d594</code>。</p><h2 id="速通教程"><a href="#速通教程" class="headerlink" title="速通教程"></a>速通教程</h2><p>如果是怀旧、单独想重温某一特定剧情&#x2F;结局，或是有剧情不想看，除了使用全开存档，也可以【速通】快进掉——在 config 中设置好“未读剧情也可跳过”再快进即可，通用说明见 <a href="https://tieba.baidu.com/p/7613898159">Steam 英文版甜池子攻略（5 楼）</a>。</p><hr><p>资源与补档以原帖为准。</p>]]>
+    </content>
+    <id>https://ymqq127.github.io/posts/ae5642aa.html</id>
+    <link href="https://ymqq127.github.io/posts/ae5642aa.html"/>
+    <published>2026-12-01T07:30:00.000Z</published>
+    <summary>sweet pool（甜池子/甜池）全版本通用攻略：6 个结局达成条件、本能/理性的红蓝选项机制、哲雄/睦/善弥三条路线的逐项选择表、隐藏结局「失忆」的开启条件，附注释版攻略图与基础操作指南。</summary>
+    <title>【攻略+指南】sweet pool（甜池子/甜池）通用攻略、游戏指南</title>
+    <updated>2026-12-01T07:44:18.259Z</updated>
+  </entry>
   <entry>
     <author>
       <name>Li_Myu</name>
@@ -27,7 +47,7 @@
     <published>2026-11-30T04:00:00.000Z</published>
     <summary>花璃匣收录的 BL 游戏戏单，点击游戏名展开查看原文标题、中文标题、社团、简介与图片。</summary>
     <title>花璃戏单</title>
-    <updated>2026-11-30T11:44:37.564Z</updated>
+    <updated>2026-12-01T07:44:18.260Z</updated>
   </entry>
   <entry>
     <author>
@@ -47,7 +67,7 @@
     <published>2026-11-26T15:40:00.000Z</published>
     <summary>个人收藏的 AVG（视觉小说）常用网站：VNDB、月幕 Galgame、批评空间、Bangumi 等资料站， 以及 Steam、DLsite、JASTUSA、Getchu 等购买渠道，附每站用途说明。</summary>
     <title>【资源】AVG游戏个人常用网站汇总</title>
-    <updated>2026-11-30T11:44:37.563Z</updated>
+    <updated>2026-12-01T07:44:18.260Z</updated>
   </entry>
   <entry>
     <author>
@@ -55,8 +75,8 @@
     </author>
     <category term="游戏教程" scheme="https://ymqq127.github.io/categories/%E6%B8%B8%E6%88%8F%E6%95%99%E7%A8%8B/"/>
     <category term="sweet pool" scheme="https://ymqq127.github.io/tags/sweet-pool/"/>
-    <category term="手机版" scheme="https://ymqq127.github.io/tags/%E6%89%8B%E6%9C%BA%E7%89%88/"/>
     <category term="甜池子" scheme="https://ymqq127.github.io/tags/%E7%94%9C%E6%B1%A0%E5%AD%90/"/>
+    <category term="手机版" scheme="https://ymqq127.github.io/tags/%E6%89%8B%E6%9C%BA%E7%89%88/"/>
     <category term="ONS模拟器" scheme="https://ymqq127.github.io/tags/ONS%E6%A8%A1%E6%8B%9F%E5%99%A8/"/>
     <content>
       <![CDATA[<p><img src="/img/sweet-pool-mobile/image1.webp" alt="用手机游玩甜池子！"></p><p>本文整理自贴吧帖子 <a href="https://tieba.baidu.com/p/9070967809">用手机游玩甜池子！</a>（原作者：wif度℃）。讲怎么用 ONS 模拟器在手机上跑 sweet pool（甜池子）移植版，资源、解压与补档都整理在下面。</p><h2 id="资源与注意事项"><a href="#资源与注意事项" class="headerlink" title="资源与注意事项"></a>资源与注意事项</h2><p>链接里包含 sweet pool 移植版和 ONS 模拟器。夸克链接（不知道为什么传不上度盘）：<a href="https://pan.quark.cn/s/ed6429b32c44#/list/share">https://pan.quark.cn/s/ed6429b32c44#/list/share</a></p><p><strong>解压密码：<code>mos7</code></strong></p><p>可以用手机直接解压，如果不成功，可以参考吧内相关精华帖下载解压工具，使用解压工具解压。sweet pool 移植版资源来源于 sweet pool 吧，ONS 模拟器来源于哔咔 ACG 游戏板块，请勿有偿售卖给他人。</p><p><strong>操作方法：</strong></p><ol><li>保存并下载资源</li><li>将资源解压在你能找到的文件夹里，方便在 ONS 里打开</li><li>进入 ONS，按照你保存的路径点击刚刚放好资源的文件夹，之后选择 sweet pool 就可以开始游玩了</li></ol><p>注：吧内的太太发现移植版会缺少结局，可以进帖子寻找相关录屏。</p><blockquote><p><strong>楼中楼 · 不正歪℃</strong>：解压密码 mos7。补档：<a href="https://pan.quark.cn/s/4cfe5b019966">https://pan.quark.cn/s/4cfe5b019966</a>，请下载后把 gif 改为 zip 食用。补档请到第 10 楼。</p></blockquote><h2 id="结局相关"><a href="#结局相关" class="headerlink" title="结局相关"></a>结局相关</h2><p><a href="https://tieba.baidu.com/p/6633860744">【手机版·答疑】手机（ONS）版 sweet pool 结局相关</a></p><blockquote><p><strong>楼中楼 · 桦槡🌼</strong>：帮补充蓝链传送：<a href="https://tieba.baidu.com/p/6633860744">【手机版·答疑】手机（ONS）版 sweet pool</a></p><p>帮补充 ONS 移植缺失结局的实况录屏传送：<a href="https://tieba.baidu.com/p/7509788199">【录屏】哲蓉隐藏结局『失忆』</a></p></blockquote><h2 id="解压工具相关"><a href="#解压工具相关" class="headerlink" title="解压工具相关"></a>解压工具相关</h2><p><a href="https://tieba.baidu.com/p/9054225884">解压工具相关帖</a></p><blockquote><p><strong>楼中楼 · 桦槡🌼</strong>：帮补充模拟器、解压器等工具的蓝链传送：<a href="https://tieba.baidu.com/p/9054225884">【分享】手机版甜池子的安卓模拟器解压</a></p><p>帮补充文字冒险游戏通用工具传送：<a href="https://tieba.baidu.com/p/10264966607">【资源·工具】DMMd 等文字冒险游戏·通用实用工具汇总</a></p></blockquote><h2 id="补档说明"><a href="#补档说明" class="headerlink" title="补档说明"></a>补档说明</h2><p>楼主还在上学可能无法及时补档资源，如果失效请狠狠私戳楼主，或者加入企鹅群 Akira你是我老婆：<code>9-1+6*1/6+8-8/0*4</code>（原文防和谐写法）自行下载资源，并在下载完毕后及时退出。</p><p>有吧友反馈”今天再看链接就打不开了”，楼主的回复是看第 9 楼；补档链接是否还活着，楼里也会随时更新。</p><blockquote><p><strong>楼中楼 · 不正歪℃（10 楼补档）</strong>：链接：<a href="https://pan.baidu.com/s/1f50LyJSIJToA6UdsfcoBxw?pwd=1234">https://pan.baidu.com/s/1f50LyJSIJToA6UdsfcoBxw?pwd=1234</a>，提取码：1234（来自百度网盘超级会员 V1 的分享）</p></blockquote><h2 id="常见问答"><a href="#常见问答" class="headerlink" title="常见问答"></a>常见问答</h2><p><strong>Q：移植版是没有选项吗？打了一条线没见到选项。</strong></p><blockquote><p><strong>楼中楼 · 不正歪℃</strong>：有红色以及蓝色的图案，就是选项。红色是本能，蓝色是理智。</p></blockquote><p><strong>Q：解压的时候显示文件损坏怎么办？</strong></p><blockquote><p><strong>楼中楼 · 不正歪℃</strong>：尽量使用解压工具解压，不要用手机自带的解压哦。</p></blockquote><h2 id="相关：电脑端游玩咎狗之血"><a href="#相关：电脑端游玩咎狗之血" class="headerlink" title="相关：电脑端游玩咎狗之血"></a>相关：电脑端游玩咎狗之血</h2><p>楼中楼里，吧友”不正歪℃”提到自己写了一篇用虚拟机在电脑上游玩汉化版咎狗之血的方法帖，请楼主帮忙推广；楼主（L默伯）答应并帮忙推送了。有需要的可以翻看吧内相关教程。</p><hr><p>资源失效、补档更新等动态以原帖及补档楼为准。</p>]]>
@@ -66,7 +86,7 @@
     <published>2026-11-23T13:30:00.000Z</published>
     <summary>整理自贴吧的 sweet pool（甜池子）手机版运行教程，用 ONS 模拟器在安卓手机上游玩移植版，附资源、解压密码、补档地址与常见问题解答。</summary>
     <title>用手机游玩甜池子！</title>
-    <updated>2026-11-30T11:44:37.564Z</updated>
+    <updated>2026-12-01T07:44:18.260Z</updated>
   </entry>
   <entry>
     <author>
@@ -85,7 +105,7 @@
     <published>2026-11-23T13:25:00.000Z</published>
     <summary>从一则 DLsite 正版 DMMd 密钥认证失败的求助帖整理，记录从排查安装档、网络、驱动到定位 Win11 24H2 版本认证问题的完整过程，附官方公告的更新补丁解决方案。</summary>
     <title>【教程】DLsite正版游戏密钥认证失败排查与解决·Win11 24H2</title>
-    <updated>2026-11-30T11:44:37.562Z</updated>
+    <updated>2026-12-01T07:44:18.259Z</updated>
   </entry>
   <entry>
     <author>
@@ -104,7 +124,7 @@
     <published>2026-11-23T13:15:00.000Z</published>
     <summary>在安卓手机上用 ExaGear、winlator 运行咎狗之血古早简中汉化版的完整教程，涵盖模拟器、台版繁中、攻略与免责声明，并附常见问答。</summary>
     <title>【资源】咎狗之血手机版★汉化简体中文旧版本</title>
-    <updated>2026-11-30T11:44:37.563Z</updated>
+    <updated>2026-12-01T07:44:18.260Z</updated>
   </entry>
   <entry>
     <author>
@@ -125,7 +145,7 @@
     <title>
       <![CDATA[【资源】JASTUSA&Steam&杂物·咎狗入正翻译资料向导]]>
     </title>
-    <updated>2026-11-30T11:44:37.563Z</updated>
+    <updated>2026-12-01T07:44:18.260Z</updated>
   </entry>
   <entry>
     <author>
@@ -145,7 +165,7 @@
     <published>2026-11-23T12:45:00.000Z</published>
     <summary>DMMd（戏剧性谋杀）吧务组整理的手机版 ONS 移植版指路：下载与模拟器教程传送、用爱发电的移植说明、立绘缺失与专属攻略提醒、没有手机版续篇 fd 的澄清，以及 ExaGear 运行电脑版完整篇的替代方案。</summary>
     <title>【游戏教程】DMMd手机版_戏剧性谋杀手机版·ONS移植版</title>
-    <updated>2026-11-30T11:44:37.563Z</updated>
+    <updated>2026-12-01T07:44:18.259Z</updated>
   </entry>
   <entry>
     <author>
@@ -166,7 +186,7 @@
     <published>2026-11-23T11:20:00.000Z</published>
     <summary>针对 MacOS Big Sur 及更新系统，用 Parallels Desktop 模拟器（双机共屏的「win 模拟器」）安装 Windows 并运行 SLDM、DMMd 等游戏的亲测教程，含 PD 与 Win10 安装、联网/激活/运行报错的问题汇总，以及楼中楼里吧友补充的下载、M1 兼容与终端命令解决方案。</summary>
     <title>【游戏】MacOS Big Sur版模拟器安装游玩教程</title>
-    <updated>2026-11-30T11:44:37.563Z</updated>
+    <updated>2026-12-01T07:44:18.259Z</updated>
   </entry>
   <entry>
     <author>
@@ -186,7 +206,7 @@
     <published>2026-11-23T04:50:00.000Z</published>
     <summary>苹果 Mac 电脑运行 DMMd 及其他 Windows 系游戏的集中教程：双系统与虚拟机的对比、四份详细操作教程传送，以及 CrossOver 方案的吧友实测反馈与报错截图。</summary>
     <title>【教程向】苹果电脑Mac OS系统运行DMMd以及类似游戏方法</title>
-    <updated>2026-11-30T11:44:37.563Z</updated>
+    <updated>2026-12-01T07:44:18.259Z</updated>
   </entry>
   <entry>
     <author>
@@ -206,7 +226,7 @@
     <published>2026-11-22T15:10:00.000Z</published>
     <summary>用 ExaGear 模拟器在安卓手机上运行电脑版 DMMd 本篇与续篇 FD，规避 ONS 移植版的立绘缺失； 含模拟器安装、环境创建、声音驱动切换、常见报错答疑与兼容机型说明。</summary>
     <title>【教程】在手机上运行DMMd本篇与续篇·解决立绘问题</title>
-    <updated>2026-11-30T11:44:37.563Z</updated>
+    <updated>2026-12-01T07:44:18.259Z</updated>
   </entry>
   <entry>
     <author>
@@ -226,7 +246,7 @@
     <published>2026-11-22T14:30:00.000Z</published>
     <summary>DMMd（戏剧性谋杀）吧务组与吧友共建的全系列综合索引：游戏、动漫、攻略答疑、教程、CG 图集、 公式书壁纸、特典抓马、Steam/JAST 入正、PSV/NS re:code、生日资源等分门别类，按楼直达。</summary>
     <title>【汇总】DMMd全系列资源·教程·攻略综合索引</title>
-    <updated>2026-11-30T11:44:37.563Z</updated>
+    <updated>2026-12-01T07:44:18.259Z</updated>
   </entry>
   <entry>
     <author>
@@ -244,7 +264,7 @@
     <published>2026-11-14T09:00:00.000Z</published>
     <summary>汇总日系DVD/CD通用（专用）播放器工具合集：CyberLink PowerDVD ultra、完美解码·PotPlayer、MPC-BE，附正版官网与资源下载链接。</summary>
     <title>【资源·工具】日系DVDCD通用工具『（专用）播放器』合集</title>
-    <updated>2026-11-30T11:44:37.563Z</updated>
+    <updated>2026-12-01T07:44:18.260Z</updated>
   </entry>
   <entry>
     <author>
@@ -263,7 +283,7 @@
     <published>2026-11-14T09:00:00.000Z</published>
     <summary>win11下咎狗之血存档卡死的解决方案：使用VMware虚拟机安装WindowsXP系统运行游戏，附详细安装步骤与注意事项。</summary>
     <title>在win11游玩咎狗之血！</title>
-    <updated>2026-11-30T11:44:37.563Z</updated>
+    <updated>2026-12-01T07:44:18.260Z</updated>
   </entry>
   <entry>
     <author>
@@ -282,7 +302,7 @@
     <published>2026-11-14T08:00:00.000Z</published>
     <summary>苹果Mac电脑可用的免费解压软件Unarchiver直装版本分享。所有正版游戏安装包、各类资源都需解压后再安装运行，请勿不解压直接预览使用。</summary>
     <title>【资源·工具】解压软件 苹果电脑 Mac-Unarchiver</title>
-    <updated>2026-11-30T11:44:37.562Z</updated>
+    <updated>2026-12-01T07:44:18.258Z</updated>
   </entry>
   <entry>
     <author>
@@ -300,7 +320,7 @@
     <published>2026-11-14T08:00:00.000Z</published>
     <summary>汇总AVG/ADV文字冒险类游戏通用的虚拟光驱工具合集：UltraISO、PowerISO、Daemon Tools Lite、PortableWinCDEmu、DAEMON Tools Ultra，附正版订购与资源下载链接。</summary>
     <title>【资源·工具】AVGADV通用工具『虚拟光驱』合集</title>
-    <updated>2026-11-30T11:44:37.563Z</updated>
+    <updated>2026-12-01T07:44:18.259Z</updated>
   </entry>
   <entry>
     <author>
@@ -319,7 +339,7 @@
     <published>2026-11-14T07:00:00.000Z</published>
     <summary>7-Zip免费直装版本分享，解压软件安装教程与注意事项。</summary>
     <title>【资源·工具】解压软件 7-Zip FreeDownload</title>
-    <updated>2026-11-30T11:44:37.562Z</updated>
+    <updated>2026-12-01T07:44:18.258Z</updated>
   </entry>
   <entry>
     <author>
@@ -337,7 +357,7 @@
     <published>2026-11-14T06:00:00.000Z</published>
     <summary>Daemon Tools Lite虚拟光驱下载，文字冒险类游戏通用虚拟光驱工具，附下载链接与说明。</summary>
     <title>【资源·工具】虚拟光驱· Daemon Tools Lite</title>
-    <updated>2026-11-30T11:44:37.562Z</updated>
+    <updated>2026-12-01T07:44:18.258Z</updated>
   </entry>
   <entry>
     <author>
@@ -355,7 +375,7 @@
     <published>2026-11-14T06:00:00.000Z</published>
     <summary>UltraISO虚拟光驱下载，文字冒险类游戏通用虚拟光驱工具，附微信公众号/百度网盘下载链接与说明。</summary>
     <title>【资源·工具】虚拟光驱· UltraISO</title>
-    <updated>2026-11-30T11:44:37.562Z</updated>
+    <updated>2026-12-01T07:44:18.259Z</updated>
   </entry>
   <entry>
     <author>
@@ -373,24 +393,6 @@
     <published>2026-11-14T05:30:00.000Z</published>
     <summary>PortableWinCDEmu轻量级虚拟光驱下载，文字冒险类游戏通用虚拟光驱工具，附下载链接与说明。</summary>
     <title>【资源·工具】虚拟光驱· PortableWinCDEmu</title>
-    <updated>2026-11-30T11:44:37.562Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>Li_Myu</name>
-    </author>
-    <category term="游戏教程" scheme="https://ymqq127.github.io/categories/%E6%B8%B8%E6%88%8F%E6%95%99%E7%A8%8B/"/>
-    <category term="工具" scheme="https://ymqq127.github.io/tags/%E5%B7%A5%E5%85%B7/"/>
-    <category term="游戏教程" scheme="https://ymqq127.github.io/tags/%E6%B8%B8%E6%88%8F%E6%95%99%E7%A8%8B/"/>
-    <category term="虚拟光驱" scheme="https://ymqq127.github.io/tags/%E8%99%9A%E6%8B%9F%E5%85%89%E9%A9%B1/"/>
-    <content>
-      <![CDATA[<p><img src="/img/daemon-tools/image1.webp" alt="DAEMON Tools Ultra虚拟光驱"></p><p>本文整理自贴吧帖子 <a href="https://tieba.baidu.com/p/10381405362">【资源·工具】虚拟光驱· DAEMON Tools Ultra</a>（原作者：L默伯）。</p><p>🔴nc社游戏&#x2F;衍生目前没有需要用到虚拟光驱的，但因为这几天在完善工具库，也顺便把虚拟光驱补一下，同类型的文字冒险类游戏可通用。</p><p>🔴若此款虚拟光驱不可用&#x2F;不好用请自行更换别的软件·其他分享见吧内精品区</p><p>✅download：</p><p>①微信公众号：<a href="https://mp.weixin.qq.com/s/8ceIdeiofvZcq5BaWQjQmQ">https://mp.weixin.qq.com/s/8ceIdeiofvZcq5BaWQjQmQ</a></p><p>②aiweibk：<a href="https://www.aiweibk.com/288111.html">https://www.aiweibk.com/288111.html</a></p><p>❗️安装使用遇到的问题请自行善用搜索。</p><p>🛠️最后附N+C一类的文字冒险游戏（及其衍生物料）可通用实用工具汇总：<a href="https://tieba.baidu.com/p/10264966607">【资源·工具】DMMd等文字冒险游戏·…</a></p>]]>
-    </content>
-    <id>https://ymqq127.github.io/posts/4b7e2f9c.html</id>
-    <link href="https://ymqq127.github.io/posts/4b7e2f9c.html"/>
-    <published>2026-11-14T05:00:00.000Z</published>
-    <summary>DAEMON Tools Ultra虚拟光驱下载，文字冒险类游戏通用虚拟光驱工具，附下载链接与说明。</summary>
-    <title>【资源·工具】虚拟光驱· DAEMON Tools Ultra</title>
-    <updated>2026-11-30T11:44:37.562Z</updated>
+    <updated>2026-12-01T07:44:18.258Z</updated>
   </entry>
 </feed>
