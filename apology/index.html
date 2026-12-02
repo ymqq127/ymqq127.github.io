@@ -7,7 +7,7 @@
 <meta property="og:locale" content="zh_CN">
 <meta property="og:image" content="https://ymqq127.github.io/img/bg.webp">
 <meta property="article:published_time" content="2026-12-02T12:35:00.000Z">
-<meta property="article:modified_time" content="2026-12-02T14:10:00.625Z">
+<meta property="article:modified_time" content="2026-12-02T14:20:08.189Z">
 <meta property="article:author" content="Li_Myu">
 <meta property="article:tag" content="博客,技术博客,前端开发,游戏,生活随笔,Li_Myu,花璃匣,粉色主题">
 <meta name="twitter:card" content="summary_large_image">
@@ -192,6 +192,7 @@ html, body {
 }
 body {
   color: var(--font-color);
+  cursor: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0Ij48cGF0aCBkPSJNMyAyIEwzIDIwIEw4IDE1IEwxMiAyMyBMMTUgMjEgTDExIDE0IEwxOCAxMyBaIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiMwMDAwMDAiIHN0cm9rZS13aWR0aD0iMS4yIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PC9zdmc+") 2 2, auto;
 }
 .xp-desktop {
   position: relative;
@@ -385,6 +386,272 @@ body {
 .xp-title,
 .xp-popup-bar span:first-child {
   text-shadow: -1px 0 rgba(255, 60, 150, .55), 1px 0 rgba(0, 240, 255, .55), 1px 1px 0 rgba(0, 0, 0, .3);
+}
+/* parallax wrappers */
+.xp-parallax {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  will-change: transform;
+}
+/* start menu */
+.xp-startmenu {
+  position: fixed;
+  left: 0;
+  bottom: 38px;
+  z-index: 30;
+  display: none;
+  width: 300px;
+  box-sizing: border-box;
+  padding: 4px;
+  color: #222;
+  font-family: Tahoma, Verdana, 'Microsoft YaHei', sans-serif;
+  font-size: 13px;
+  background: #d4d0c8;
+  border: 2px solid #245edb;
+  border-radius: 8px 8px 0 0;
+  box-shadow: 0 -6px 30px rgba(0, 0, 0, .35);
+}
+.xp-startmenu.open {
+  display: flex;
+}
+.xp-startmenu-brand {
+  flex: none;
+  width: 30px;
+  box-sizing: border-box;
+  padding: 10px 4px;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.1;
+  text-align: center;
+  background: linear-gradient(180deg, #1b3f8b, #3f8bdf);
+  border-radius: 4px 0 0 4px;
+}
+.xp-startmenu-items {
+  flex: 1;
+  padding-left: 6px;
+}
+.xp-menu-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 9px 12px;
+  cursor: pointer;
+  border-radius: 2px;
+}
+.xp-menu-item:hover {
+  color: #fff;
+  background: #316ac5;
+}
+.xp-menu-item i {
+  flex: none;
+  width: 20px;
+  height: 20px;
+  line-height: 18px;
+  text-align: center;
+  font-style: normal;
+  color: #fff;
+  background: linear-gradient(135deg, #ff6ec7, #c93ba8);
+  border: 1px solid #7a1e86;
+  border-radius: 3px;
+}
+/* dialog modal */
+.xp-dialog-layer {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  background: rgba(30, 4, 30, .28);
+}
+.xp-dialog-layer.open {
+  display: flex;
+}
+.xp-dialog {
+  width: 320px;
+  max-width: calc(100vw - 32px);
+  box-sizing: border-box;
+  font-family: Tahoma, Verdana, 'Microsoft YaHei', sans-serif;
+  background: var(--xp-face);
+  border: 1px solid var(--xp-border);
+  border-radius: 8px 8px 3px 3px;
+  box-shadow: 0 18px 48px rgba(0, 0, 0, .4);
+  overflow: hidden;
+}
+.xp-dialog-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 26px;
+  box-sizing: border-box;
+  padding: 0 8px;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 700;
+  background: linear-gradient(180deg, var(--xp-title-1), var(--xp-title-2), var(--xp-title-3));
+}
+.xp-dialog-body {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 22px 20px 12px;
+  color: #222;
+  font-size: 13px;
+  line-height: 1.6;
+}
+[data-theme="dark"] .xp-dialog-body {
+  color: #e6dfe2;
+}
+.xp-dialog-icon {
+  flex: none;
+  width: 34px;
+  height: 34px;
+  line-height: 32px;
+  text-align: center;
+  color: #fff;
+  font-size: 22px;
+  font-weight: 900;
+  background: #e00000;
+  border: 1px solid #8b0000;
+  border-radius: 50%;
+}
+.xp-dialog-foot {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  padding: 4px 16px 16px;
+}
+.xp-dialog-btn {
+  min-width: 74px;
+  padding: 5px 12px;
+  cursor: pointer;
+  font-size: 12px;
+  color: #222;
+  background: linear-gradient(180deg, #fff, #d6e4f7);
+  border: 1px solid var(--xp-title-1);
+  border-radius: 4px;
+  box-shadow: inset 1px 1px 0 #fff, inset -1px -1px 0 #9db8d8;
+}
+.xp-dialog-btn:hover {
+  filter: brightness(1.08);
+}
+/* screen saver */
+.xp-screensaver {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  display: none;
+  overflow: hidden;
+  pointer-events: none;
+  background: radial-gradient(ellipse at center, rgba(43, 16, 56, .35), rgba(20, 4, 30, .8));
+}
+.xp-screensaver.active {
+  display: block;
+}
+.xp-ss-note {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  color: rgba(255, 220, 240, .5);
+  font-family: Tahoma, Verdana, sans-serif;
+  font-size: 14px;
+  letter-spacing: 2px;
+  white-space: nowrap;
+}
+.xp-ss-face,
+.xp-ss-star {
+  position: absolute;
+  animation: ssDrift linear infinite;
+}
+.xp-ss-face {
+  width: 30px;
+  height: 30px;
+  border: 2px solid rgba(255, 230, 130, .85);
+  border-radius: 50%;
+  box-shadow: 0 0 16px rgba(255, 230, 130, .55);
+}
+.xp-ss-face::before {
+  content: '';
+  position: absolute;
+  left: 6px;
+  top: 8px;
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: rgba(255, 230, 130, .95);
+  box-shadow: 12px 0 rgba(255, 230, 130, .95);
+}
+.xp-ss-face::after {
+  content: '';
+  position: absolute;
+  left: 7px;
+  bottom: 6px;
+  width: 13px;
+  height: 6px;
+  border-bottom: 2px solid rgba(255, 230, 130, .95);
+  border-radius: 0 0 13px 13px;
+}
+.xp-ss-star {
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 0 10px 2px #00f0ff;
+}
+/* blue screen of death */
+.xp-bsod {
+  position: fixed;
+  inset: 0;
+  z-index: 70;
+  display: none;
+  box-sizing: border-box;
+  padding: 9vh 8vw;
+  color: #d8d8d8;
+  font-family: 'Courier New', Consolas, monospace;
+  font-size: 15px;
+  line-height: 1.65;
+  background: #000080;
+  text-shadow: 0 0 1px #d8d8d8;
+}
+.xp-bsod.active {
+  display: block;
+}
+.xp-bsod b {
+  background: #c8c8c8;
+  color: #000080;
+  padding: 0 6px;
+}
+/* window states */
+.xp-window.is-minimized {
+  animation: none;
+  transform: translateY(60vh) scale(.2);
+  opacity: 0;
+  pointer-events: none;
+}
+.xp-window.is-maximized {
+  width: 100%;
+}
+.xp-task.active-task {
+  background: linear-gradient(180deg, #b9d4f5, #7fa8d8);
+}
+/* screen tear */
+@keyframes screenTear {
+  0%, 100% { transform: translateX(0); filter: none; }
+  8% { transform: translateX(-18px) skewX(3deg); filter: hue-rotate(30deg); }
+  16% { transform: translateX(24px); }
+  24% { transform: translateX(-10px); }
+  32% { transform: translateX(0); filter: none; }
+}
+body.is-tearing .xp-desktop {
+  animation: screenTear .5s steps(1) 1;
+}
+@keyframes ssDrift {
+  from { bottom: -60px; transform: translateX(0) rotate(0deg); }
+  to { bottom: 110%; transform: translateX(70px) rotate(220deg); }
 }
 @keyframes moonFloat {
   from { transform: translateY(0); }
@@ -873,7 +1140,12 @@ body {
     font-size: 12px;
   }
 }</style><meta name="generator" content="Hexo 8.1.1"><link rel="alternate" href="/atom.xml" title="花与玻璃的旅人" type="application/atom+xml">
-</head><body><main class="xp-desktop"><div class="xp-moon"></div><div class="xp-clouds"><div class="xp-cloud cloud-a"></div><div class="xp-cloud cloud-b"></div><div class="xp-cloud cloud-c"></div></div><div class="xp-weird"><div class="xp-smiley smiley-a"></div><div class="xp-smiley smiley-b"></div><div class="xp-smiley smiley-c"></div><div class="xp-smiley smiley-d"></div><div class="xp-smiley smiley-e"></div><div class="xp-smiley smiley-f"></div><div class="xp-smiley smiley-g"></div><div class="xp-smiley smiley-h"></div><div class="xp-star star-a"></div><div class="xp-star star-b"></div><div class="xp-star star-c"></div><div class="xp-star star-d"></div><div class="xp-star star-e"></div></div><div class="xp-icons"><div class="xp-icon icon-pc"><span class="xp-icon-glyph"></span><span>我的电脑</span></div><div class="xp-icon icon-bin"><span class="xp-icon-glyph"></span><span>回收站</span></div><div class="xp-icon icon-net"><span class="xp-icon-glyph"></span><span>网上邻居</span></div></div><section class="xp-window"><div class="xp-titlebar"><span class="xp-title">致歉声明.txt — 记事本</span><div class="xp-controls"><span class="xp-control">─</span><span class="xp-control">□</span><span class="xp-control close">×</span></div></div><div class="xp-menubar"><span>文件(<u>F</u>)</span><span>编辑(<u>E</u>)</span><span>格式(<u>O</u>)</span><span>查看(<u>V</u>)</span><span>帮助(<u>H</u>)</span></div><div class="xp-paper is-empty"></div><div class="xp-statusbar"><span>第 1 行，第 1 列</span></div></section></main><div class="xp-taskbar"><div class="xp-start">开始</div><div class="xp-task">致歉声明.txt - 记事本</div><div class="xp-tray"><span>◂))</span><span>≋</span></div><div class="xp-clock">--:--</div></div><div class="xp-popup-layer"></div><div class="xp-crt"></div><div class="xp-bloom"></div><script>(() => {
+</head><body><main class="xp-desktop"><div class="xp-parallax parallax-moon"><div class="xp-moon"></div></div><div class="xp-clouds"><div class="xp-cloud cloud-a"></div><div class="xp-cloud cloud-b"></div><div class="xp-cloud cloud-c"></div></div><div class="xp-parallax parallax-weird"><div class="xp-weird"><div class="xp-smiley smiley-a"></div><div class="xp-smiley smiley-b"></div><div class="xp-smiley smiley-c"></div><div class="xp-smiley smiley-d"></div><div class="xp-smiley smiley-e"></div><div class="xp-smiley smiley-f"></div><div class="xp-smiley smiley-g"></div><div class="xp-smiley smiley-h"></div><div class="xp-star star-a"></div><div class="xp-star star-b"></div><div class="xp-star star-c"></div><div class="xp-star star-d"></div><div class="xp-star star-e"></div></div></div><div class="xp-icons"><div class="xp-icon icon-pc"><span class="xp-icon-glyph"></span><span>我的电脑</span></div><div class="xp-icon icon-bin"><span class="xp-icon-glyph"></span><span>回收站</span></div><div class="xp-icon icon-net"><span class="xp-icon-glyph"></span><span>网上邻居</span></div></div><section class="xp-window"><div class="xp-titlebar"><span class="xp-title">致歉声明.txt — 记事本</span><div class="xp-controls"><span class="xp-control" data-act="minimize">─</span><span class="xp-control" data-act="maximize">□</span><span class="xp-control close" data-act="close">×</span></div></div><div class="xp-menubar"><span>文件(<u>F</u>)</span><span>编辑(<u>E</u>)</span><span>格式(<u>O</u>)</span><span>查看(<u>V</u>)</span><span>帮助(<u>H</u>)</span></div><div class="xp-paper is-empty"></div><div class="xp-statusbar"><span>第 1 行，第 1 列</span><span class="xp-visitors">您是第 000001 位访客</span></div></section></main><div class="xp-taskbar"><div class="xp-start">开始</div><div class="xp-task">致歉声明.txt - 记事本</div><div class="xp-tray"><span>◂))</span><span>≋</span></div><div class="xp-clock">--:--</div></div><div class="xp-startmenu"><div class="xp-startmenu-brand">Windows XP</div><div class="xp-startmenu-items"><div class="xp-menu-item" data-menu="sorry"><i>✉</i><span>对不起</span></div><div class="xp-menu-item" data-menu="again"><i>↻</i><span>再道歉一次</span></div><div class="xp-menu-item" data-menu="about"><i>i</i><span>关于这封信</span></div></div></div><div class="xp-dialog-layer"><div class="xp-dialog"><div class="xp-dialog-bar"><span class="xp-dialog-title">提示</span><span>×</span></div><div class="xp-dialog-body"><span class="xp-dialog-icon">?</span><span class="xp-dialog-text">确定要关闭吗？</span></div><div class="xp-dialog-foot"><span class="xp-dialog-btn" data-dialog="ok">确定</span><span class="xp-dialog-btn" data-dialog="cancel">取消</span></div></div></div><div class="xp-screensaver"><div class="xp-ss-note">对不起，不要走开…</div></div><div class="xp-bsod">A problem has been detected and windows has been shut down to prevent damage
+to your computer.<br><br>If this is the first time you've seen this Stop error screen,
+restart your computer. If this screen appears again, follow
+these steps:<br><br>Check to make sure any new hardware or software is properly installed.
+If this is a new installation, ask your hardware or software manufacturer
+for any windows updates you might need.<br><br>Technical information:<br><br>*** STOP: 0x0000000D (0x00000000, 0x00000000, 0x00000000, 0x00000000)<br><br>*** 对不起.sys - Address 0x00000000 base at 0x00000000</div><div class="xp-popup-layer"></div><div class="xp-crt"></div><div class="xp-bloom"></div><script>(() => {
   const clock = document.querySelector('.xp-clock');
   if (clock) {
     const updateClock = () => {
@@ -884,6 +1156,13 @@ body {
     };
     updateClock();
     setInterval(updateClock, 30000);
+
+    setInterval(() => {
+      if (document.visibilityState !== 'visible' || Math.random() > .28) return;
+      const weird = Math.random() < .5 ? '1999-12-31' : '2038-01-19';
+      clock.textContent = weird;
+      setTimeout(updateClock, 1600 + Math.random() * 1800);
+    }, 7000);
   }
 
   const status = document.querySelector('.xp-statusbar span');
@@ -909,7 +1188,7 @@ body {
       acceptNode(node) {
         const parent = node.parentElement;
         if (!parent) return NodeFilter.FILTER_REJECT;
-        if (parent.closest('script, style, .xp-statusbar, .xp-clock')) return NodeFilter.FILTER_REJECT;
+        if (parent.closest('script, style, .xp-statusbar, .xp-clock, .xp-visitors')) return NodeFilter.FILTER_REJECT;
         if (!node.nodeValue.trim()) return NodeFilter.FILTER_REJECT;
         return NodeFilter.FILTER_ACCEPT;
       }
@@ -937,12 +1216,178 @@ body {
   };
   setInterval(glitchText, 1900);
 
-  const layer = document.querySelector('.xp-popup-layer');
-  const win = document.querySelector('.xp-window');
-  if (!layer || !win) return;
+  /* visitor counter */
+  const visitors = document.querySelector('.xp-visitors');
+  if (visitors) {
+    let count = 1 + Math.floor(Math.random() * 9);
+    const render = () => {
+      visitors.textContent = '您是第 ' + String(count).padStart(6, '0') + ' 位访客';
+    };
+    render();
+    setInterval(() => {
+      if (document.visibilityState !== 'visible') return;
+      count += 1 + Math.floor(Math.random() * 3);
+      render();
+    }, 9000);
+  }
 
-  const spawn = () => {
-    if (document.visibilityState !== 'visible') return;
+  /* dialog */
+  const dialogLayer = document.querySelector('.xp-dialog-layer');
+  const dialogTitle = document.querySelector('.xp-dialog-title');
+  const dialogText = document.querySelector('.xp-dialog-text');
+  const dialogIcon = document.querySelector('.xp-dialog-icon');
+  let dialogAction = 'close';
+  const openDialog = (title, text, icon, action) => {
+    if (!dialogLayer) return;
+    if (dialogTitle) dialogTitle.textContent = title;
+    if (dialogText) dialogText.textContent = text;
+    if (dialogIcon) dialogIcon.textContent = icon;
+    dialogAction = action;
+    dialogLayer.classList.add('open');
+  };
+  const closeDialog = () => {
+    if (dialogLayer) dialogLayer.classList.remove('open');
+  };
+  document.querySelectorAll('.xp-dialog-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const choice = btn.getAttribute('data-dialog');
+      if (choice === 'ok' && dialogAction === 'close') {
+        const win = document.querySelector('.xp-window');
+        if (win) win.classList.add('is-minimized');
+      }
+      closeDialog();
+    });
+  });
+  const dialogBarClose = document.querySelector('.xp-dialog-bar span:last-child');
+  if (dialogBarClose) dialogBarClose.addEventListener('click', closeDialog);
+  if (dialogLayer) {
+    dialogLayer.addEventListener('click', e => {
+      if (e.target === dialogLayer) closeDialog();
+    });
+  }
+
+  /* window controls */
+  document.querySelectorAll('.xp-control[data-act]').forEach(ctrl => {
+    ctrl.addEventListener('click', () => {
+      const act = ctrl.getAttribute('data-act');
+      const win = document.querySelector('.xp-window');
+      if (!win) return;
+      if (act === 'minimize') {
+        win.classList.add('is-minimized');
+      } else if (act === 'maximize') {
+        win.classList.toggle('is-maximized');
+      } else if (act === 'close') {
+        openDialog('提示', '确定要关闭吗？', '?', 'close');
+      }
+    });
+  });
+  const taskBtn = document.querySelector('.xp-task');
+  if (taskBtn) {
+    taskBtn.addEventListener('click', () => {
+      const win = document.querySelector('.xp-window');
+      if (win) win.classList.remove('is-minimized');
+    });
+  }
+
+  /* start menu */
+  const startBtn = document.querySelector('.xp-start');
+  const startMenu = document.querySelector('.xp-startmenu');
+  if (startBtn && startMenu) {
+    startBtn.addEventListener('click', e => {
+      e.stopPropagation();
+      startMenu.classList.toggle('open');
+    });
+    document.addEventListener('click', e => {
+      if (!startMenu.contains(e.target) && e.target !== startBtn) {
+        startMenu.classList.remove('open');
+      }
+    });
+    document.querySelectorAll('.xp-menu-item').forEach(item => {
+      item.addEventListener('click', () => {
+        const menu = item.getAttribute('data-menu');
+        startMenu.classList.remove('open');
+        if (menu === 'sorry') {
+          spawnPopup();
+        } else if (menu === 'again') {
+          spawnPopup();
+          setTimeout(spawnPopup, 180);
+          setTimeout(spawnPopup, 360);
+        } else if (menu === 'about') {
+          openDialog('关于', '致歉声明.txt — 一个没说出口的抱歉。', 'i', 'about');
+        }
+      });
+    });
+  }
+
+  /* screensaver */
+  const ss = document.querySelector('.xp-screensaver');
+  if (ss) {
+    for (let i = 0; i < 14; i++) {
+      const el = document.createElement('span');
+      el.className = i % 3 === 0 ? 'xp-ss-star' : 'xp-ss-face';
+      el.style.left = (5 + Math.random() * 88) + '%';
+      el.style.animationDuration = (11 + Math.random() * 12) + 's';
+      el.style.animationDelay = (-Math.random() * 16) + 's';
+      if (i % 3 !== 0) {
+        const s = Math.round(18 + Math.random() * 20);
+        el.style.width = s + 'px';
+        el.style.height = s + 'px';
+      }
+      ss.appendChild(el);
+    }
+    let idle = 0;
+    const wake = () => {
+      idle = 0;
+      ss.classList.remove('active');
+    };
+    ['mousemove', 'mousedown', 'keydown', 'touchstart', 'scroll'].forEach(evt => {
+      document.addEventListener(evt, wake, { passive: true });
+    });
+    setInterval(() => {
+      if (document.visibilityState !== 'visible') return;
+      idle += 3;
+      if (idle >= 12 && !ss.classList.contains('active')) {
+        ss.classList.add('active');
+      }
+    }, 3000);
+  }
+
+  /* parallax follow */
+  const pMoon = document.querySelector('.parallax-moon');
+  const pWeird = document.querySelector('.parallax-weird');
+  if (pMoon && pWeird) {
+    let raf = 0;
+    document.addEventListener('mousemove', e => {
+      if (raf) return;
+      raf = requestAnimationFrame(() => {
+        const dx = (e.clientX / window.innerWidth - .5) * 2;
+        const dy = (e.clientY / window.innerHeight - .5) * 2;
+        pMoon.style.transform = 'translate(' + (dx * -14).toFixed(1) + 'px,' + (dy * -10).toFixed(1) + 'px)';
+        pWeird.style.transform = 'translate(' + (dx * 18).toFixed(1) + 'px,' + (dy * 12).toFixed(1) + 'px)';
+        raf = 0;
+      });
+    }, { passive: true });
+  }
+
+  /* screen tear + bsod */
+  setInterval(() => {
+    if (document.visibilityState !== 'visible' || Math.random() > .18) return;
+    document.body.classList.add('is-tearing');
+    setTimeout(() => document.body.classList.remove('is-tearing'), 520);
+  }, 11000);
+  const bsod = document.querySelector('.xp-bsod');
+  if (bsod) {
+    setInterval(() => {
+      if (document.visibilityState !== 'visible' || Math.random() > .12) return;
+      bsod.classList.add('active');
+      setTimeout(() => bsod.classList.remove('active'), 260 + Math.random() * 220);
+    }, 15000);
+  }
+
+  function spawnPopup() {
+    const layer = document.querySelector('.xp-popup-layer');
+    const win = document.querySelector('.xp-window');
+    if (!layer || !win || document.visibilityState !== 'visible') return;
     const rect = win.getBoundingClientRect();
     const vw = window.innerWidth;
     const vh = window.innerHeight;
@@ -983,8 +1428,8 @@ body {
       '<div class="xp-popup-foot"><span>确定</span></div>';
     layer.appendChild(popup);
     setTimeout(() => popup.remove(), 3900);
-  };
+  }
 
-  setTimeout(spawn, 350);
-  setInterval(spawn, 850);
+  setTimeout(spawnPopup, 350);
+  setInterval(spawnPopup, 850);
 })();</script></body></html>
