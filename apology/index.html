@@ -7,7 +7,7 @@
 <meta property="og:locale" content="zh_CN">
 <meta property="og:image" content="https://ymqq127.github.io/img/bg.webp">
 <meta property="article:published_time" content="2026-12-02T12:35:00.000Z">
-<meta property="article:modified_time" content="2026-12-02T12:48:27.853Z">
+<meta property="article:modified_time" content="2026-12-02T12:54:43.445Z">
 <meta property="article:author" content="Li_Myu">
 <meta property="article:tag" content="博客,技术博客,前端开发,游戏,生活随笔,Li_Myu,花璃匣,粉色主题">
 <meta name="twitter:card" content="summary_large_image">
@@ -170,8 +170,8 @@ btf.addGlobalFn('pjaxComplete', () => {
   --xp-title-3: #8ec5ff;
   --xp-face: #ece9d8;
   --xp-border: #4a5f8a;
-  --letter-line: rgba(255, 133, 162, .25);
-  --letter-margin: rgba(255, 133, 162, .5);
+  --letter-line: rgba(255, 133, 162, .28);
+  --letter-margin: rgba(255, 133, 162, .6);
   --letter-paper: #fffdfd;
 }
 [data-theme="dark"] {
@@ -181,8 +181,8 @@ btf.addGlobalFn('pjaxComplete', () => {
   --xp-title-3: #5a82ad;
   --xp-face: #2b303b;
   --xp-border: #121a2a;
-  --letter-line: rgba(232, 137, 154, .2);
-  --letter-margin: rgba(232, 137, 154, .45);
+  --letter-line: rgba(232, 137, 154, .22);
+  --letter-margin: rgba(232, 137, 154, .55);
   --letter-paper: #2b2025;
 }
 html, body {
@@ -194,6 +194,8 @@ body {
   color: var(--font-color);
 }
 .xp-desktop {
+  position: relative;
+  overflow: hidden;
   min-height: 100vh;
   box-sizing: border-box;
   display: flex;
@@ -201,27 +203,70 @@ body {
   justify-content: center;
   padding: 48px 20px 76px;
   background:
-    radial-gradient(circle at 18% 12%, rgba(255, 255, 255, .78), transparent 26%),
-    linear-gradient(180deg, #ffd9e6 0%, #fff2f6 46%, #f4c6d6 46%, #e7b7c9 100%);
+    radial-gradient(circle at 12% 18%, #fff 0 2px, transparent 3px),
+    radial-gradient(circle at 82% 14%, rgba(255, 255, 255, .9) 0 2px, transparent 3px),
+    radial-gradient(circle at 24% 72%, rgba(255, 255, 255, .75) 0 2px, transparent 4px),
+    radial-gradient(circle at 70% 62%, rgba(255, 255, 255, .8) 0 2px, transparent 3px),
+    linear-gradient(180deg, #ffd1e4 0%, #ffeaf4 36%, #fff7fb 45%, #f6b8d0 46%, #e58fb4 100%);
+}
+.xp-desktop::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, .42) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, .42) 1px, transparent 1px);
+  background-size: 32px 32px;
+  -webkit-mask-image: linear-gradient(to bottom, rgba(0, 0, 0, .55), transparent 46%);
+  mask-image: linear-gradient(to bottom, rgba(0, 0, 0, .55), transparent 46%);
+}
+.xp-desktop::after {
+  content: '';
+  position: absolute;
+  left: -12%;
+  right: -12%;
+  bottom: -22%;
+  height: 58%;
+  z-index: 0;
+  pointer-events: none;
+  border-radius: 50% 50% 0 0;
+  background: radial-gradient(ellipse at 50% 0%, #c9ebbc 0%, #8fc987 46%, #66a06b 100%);
+  box-shadow: inset 0 10px 26px rgba(255, 255, 255, .55);
 }
 [data-theme="dark"] .xp-desktop {
   background:
-    radial-gradient(circle at 18% 12%, rgba(255, 255, 255, .08), transparent 26%),
-    linear-gradient(180deg, #20334a 0%, #2c3f56 46%, #1a2b2a 46%, #24352c 100%);
+    radial-gradient(circle at 12% 18%, rgba(255, 255, 255, .7) 0 2px, transparent 3px),
+    radial-gradient(circle at 82% 14%, rgba(255, 255, 255, .5) 0 2px, transparent 3px),
+    radial-gradient(circle at 24% 72%, rgba(255, 255, 255, .45) 0 2px, transparent 4px),
+    linear-gradient(180deg, #20334a 0%, #2c3f56 45%, #1a2b2a 46%, #24352c 100%);
+}
+[data-theme="dark"] .xp-desktop::before {
+  background-image:
+    linear-gradient(rgba(255, 255, 255, .1) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, .1) 1px, transparent 1px);
+}
+[data-theme="dark"] .xp-desktop::after {
+  background: radial-gradient(ellipse at 50% 0%, #4d6b50 0%, #35513c 46%, #253a2d 100%);
+  box-shadow: inset 0 10px 26px rgba(255, 255, 255, .06);
 }
 .xp-window {
+  position: relative;
+  z-index: 2;
   width: min(100%, 880px);
   background: var(--xp-face);
   border: 1px solid var(--xp-border);
   border-radius: 10px 10px 3px 3px;
-  box-shadow: 0 18px 48px rgba(90, 30, 50, .28);
+  box-shadow: 0 18px 48px rgba(90, 30, 50, .3), 0 0 0 1px rgba(255, 255, 255, .45);
   overflow: hidden;
 }
 .xp-titlebar,
 .xp-menubar,
 .xp-statusbar,
 .xp-taskbar,
-.xp-control {
+.xp-control,
+.xp-popup {
   font-family: Tahoma, Verdana, 'Microsoft YaHei', sans-serif;
 }
 .xp-titlebar {
@@ -288,6 +333,7 @@ body {
   border-color: var(--xp-border);
 }
 .xp-paper {
+  position: relative;
   margin: 12px;
   min-height: 56vh;
   box-sizing: border-box;
@@ -295,16 +341,24 @@ body {
   color: var(--font-color);
   background-color: var(--letter-paper);
   background-image:
-    linear-gradient(90deg, transparent 0 62px, var(--letter-margin) 62px 63px, transparent 63px),
-    repeating-linear-gradient(to bottom, transparent 0 41px, var(--letter-line) 41px 42px);
-  background-repeat: no-repeat, repeat;
-  background-size: 100% 100%, 100% 42px;
-  background-position: 0 0, 0 60px;
-  border: 1px solid #b8a8b0;
-  border-radius: 2px;
-  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .7), 0 2px 6px rgba(0, 0, 0, .08);
+    linear-gradient(90deg, transparent 0 62px, var(--letter-margin) 62px 64px, transparent 64px),
+    repeating-linear-gradient(to bottom, transparent 0 41px, var(--letter-line) 41px 42px),
+    linear-gradient(135deg, rgba(255, 255, 255, .94), rgba(255, 205, 222, .72));
+  background-repeat: no-repeat, repeat, no-repeat;
+  background-size: 100% 100%, 100% 42px, 100% 100%;
+  background-position: 0 0, 0 60px, 0 0;
+  border: 2px solid #fff;
+  border-radius: 3px;
+  box-shadow: 0 0 0 1px var(--xp-pink), 0 12px 32px rgba(214, 73, 117, .24), inset 0 0 0 1px #ffe4ec;
   line-height: 42px;
   font-size: 17px;
+}
+[data-theme="dark"] .xp-paper {
+  background-image:
+    linear-gradient(90deg, transparent 0 62px, var(--letter-margin) 62px 64px, transparent 64px),
+    repeating-linear-gradient(to bottom, transparent 0 41px, var(--letter-line) 41px 42px),
+    linear-gradient(135deg, rgba(70, 52, 60, .94), rgba(43, 32, 37, .86));
+  box-shadow: 0 0 0 1px var(--xp-pink), 0 12px 32px rgba(0, 0, 0, .35), inset 0 0 0 1px rgba(255, 255, 255, .08);
 }
 .xp-paper p {
   margin: 0 0 42px;
@@ -343,7 +397,7 @@ body {
   padding: 4px 8px;
   background: linear-gradient(180deg, #3f8bdf, #1b3f8b);
   border-top: 1px solid #9ec5ef;
-  z-index: 10;
+  z-index: 20;
 }
 .xp-start {
   display: flex;
@@ -391,6 +445,89 @@ body {
   background: rgba(0, 0, 0, .18);
   border-radius: 3px;
 }
+.xp-popup-layer {
+  position: fixed;
+  inset: 0;
+  z-index: 15;
+  overflow: hidden;
+  pointer-events: none;
+}
+.xp-popup {
+  --tilt: 0deg;
+  position: absolute;
+  width: 198px;
+  box-sizing: border-box;
+  background: var(--xp-face);
+  border: 1px solid var(--xp-title-1);
+  border-radius: 8px 8px 2px 2px;
+  box-shadow: 0 10px 26px rgba(0, 0, 0, .28);
+  transform-origin: top left;
+  animation: popupLife 3.8s ease-out forwards;
+}
+.xp-popup-bar {
+  height: 22px;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 6px;
+  color: #fff;
+  font-size: 11px;
+  font-weight: 700;
+  background: linear-gradient(180deg, var(--xp-title-1), var(--xp-title-2), var(--xp-title-3));
+  border-radius: 7px 7px 0 0;
+}
+.xp-popup-body {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 12px 8px;
+  color: #222;
+  font-size: 14px;
+}
+[data-theme="dark"] .xp-popup-body {
+  color: #f2e9ec;
+}
+.xp-popup-icon {
+  flex: none;
+  width: 28px;
+  height: 28px;
+  line-height: 24px;
+  text-align: center;
+  color: #d60032;
+  font-size: 18px;
+  font-weight: 900;
+  background: #fff;
+  border: 2px solid var(--xp-pink);
+  border-radius: 50%;
+}
+.xp-popup-foot {
+  display: flex;
+  justify-content: flex-end;
+  padding: 0 12px 12px;
+}
+.xp-popup-foot span {
+  min-width: 62px;
+  padding: 3px 10px;
+  text-align: center;
+  font-size: 11px;
+  color: #222;
+  background: linear-gradient(180deg, #fff, #d6e4f7);
+  border: 1px solid var(--xp-title-1);
+  border-radius: 4px;
+  box-shadow: inset 1px 1px 0 #fff, inset -1px -1px 0 #9db8d8;
+}
+[data-theme="dark"] .xp-popup-foot span {
+  color: #e6dfe2;
+  background: linear-gradient(180deg, #4a5262, #2b303b);
+  border-color: var(--xp-border);
+}
+@keyframes popupLife {
+  0% { opacity: 0; transform: translateY(14px) scale(.86) rotate(var(--tilt)); }
+  9% { opacity: 1; transform: translateY(0) scale(1) rotate(var(--tilt)); }
+  78% { opacity: 1; transform: translateY(0) scale(1) rotate(var(--tilt)); }
+  100% { opacity: 0; transform: translateY(-18px) scale(.96) rotate(var(--tilt)); }
+}
 @media (max-width: 640px) {
   .xp-desktop {
     align-items: flex-start;
@@ -414,10 +551,17 @@ body {
     margin: 8px;
     padding: 48px 18px 60px 52px;
     background-image:
-      linear-gradient(90deg, transparent 0 34px, var(--letter-margin) 34px 35px, transparent 35px),
-      repeating-linear-gradient(to bottom, transparent 0 41px, var(--letter-line) 41px 42px);
-    background-position: 0 0, 0 48px;
+      linear-gradient(90deg, transparent 0 34px, var(--letter-margin) 34px 36px, transparent 36px),
+      repeating-linear-gradient(to bottom, transparent 0 41px, var(--letter-line) 41px 42px),
+      linear-gradient(135deg, rgba(255, 255, 255, .94), rgba(255, 205, 222, .72));
+    background-position: 0 0, 0 48px, 0 0;
     font-size: 15px;
+  }
+  [data-theme="dark"] .xp-paper {
+    background-image:
+      linear-gradient(90deg, transparent 0 34px, var(--letter-margin) 34px 36px, transparent 36px),
+      repeating-linear-gradient(to bottom, transparent 0 41px, var(--letter-line) 41px 42px),
+      linear-gradient(135deg, rgba(70, 52, 60, .94), rgba(43, 32, 37, .86));
   }
   .xp-taskbar {
     height: 32px;
@@ -430,16 +574,75 @@ body {
   .xp-task {
     display: none;
   }
+  .xp-popup {
+    width: 156px;
+  }
+  .xp-popup-body {
+    padding: 10px 10px 6px;
+    font-size: 12px;
+  }
 }</style><meta name="generator" content="Hexo 8.1.1"><link rel="alternate" href="/atom.xml" title="花与玻璃的旅人" type="application/atom+xml">
-</head><body><main class="xp-desktop"><section class="xp-window"><div class="xp-titlebar"><span class="xp-title">致歉声明.txt — 记事本</span><div class="xp-controls"><span class="xp-control">_</span><span class="xp-control">□</span><span class="xp-control close">×</span></div></div><div class="xp-menubar"><span>文件(F)</span><span>编辑(E)</span><span>格式(O)</span><span>查看(V)</span><span>帮助(H)</span></div><div class="xp-paper"></div><div class="xp-statusbar"><span>第 1 行，第 1 列</span><span>100%</span></div></section></main><div class="xp-taskbar"><div class="xp-start">开始</div><div class="xp-task">致歉声明.txt - 记事本</div><div class="xp-clock">--:--</div></div><script>(() => {
+</head><body><main class="xp-desktop"><section class="xp-window"><div class="xp-titlebar"><span class="xp-title">致歉声明.txt — 记事本</span><div class="xp-controls"><span class="xp-control">_</span><span class="xp-control">□</span><span class="xp-control close">×</span></div></div><div class="xp-menubar"><span>文件(F)</span><span>编辑(E)</span><span>格式(O)</span><span>查看(V)</span><span>帮助(H)</span></div><div class="xp-paper"></div><div class="xp-statusbar"><span>第 1 行，第 1 列</span><span>100%</span></div></section></main><div class="xp-taskbar"><div class="xp-start">开始</div><div class="xp-task">致歉声明.txt - 记事本</div><div class="xp-clock">--:--</div></div><div class="xp-popup-layer"></div><script>(() => {
   const clock = document.querySelector('.xp-clock');
-  if (!clock) return;
-  const update = () => {
-    const now = new Date();
-    const hh = String(now.getHours()).padStart(2, '0');
-    const mm = String(now.getMinutes()).padStart(2, '0');
-    clock.textContent = hh + ':' + mm;
+  if (clock) {
+    const updateClock = () => {
+      const now = new Date();
+      const hh = String(now.getHours()).padStart(2, '0');
+      const mm = String(now.getMinutes()).padStart(2, '0');
+      clock.textContent = hh + ':' + mm;
+    };
+    updateClock();
+    setInterval(updateClock, 30000);
+  }
+
+  const layer = document.querySelector('.xp-popup-layer');
+  const win = document.querySelector('.xp-window');
+  if (!layer || !win) return;
+
+  const spawn = () => {
+    if (document.visibilityState !== 'visible') return;
+    const rect = win.getBoundingClientRect();
+    const vw = window.innerWidth;
+    const vh = window.innerHeight;
+    const pw = vw < 640 ? 156 : 198;
+    const ph = 112;
+    const bottomLimit = Math.max(8, vh - ph - 46);
+    let x = 8;
+    let y = 8;
+
+    for (let i = 0; i < 8; i++) {
+      const side = Math.floor(Math.random() * 4);
+      if (side === 0) {
+        x = Math.random() * Math.max(1, vw - pw);
+        y = Math.random() * Math.max(1, rect.top - ph - 8);
+      } else if (side === 1) {
+        x = Math.random() * Math.max(1, vw - pw);
+        y = rect.bottom + 8 + Math.random() * Math.max(1, vh - rect.bottom - ph - 50);
+      } else if (side === 2) {
+        x = Math.random() * Math.max(1, rect.left - pw - 8);
+        y = Math.random() * bottomLimit;
+      } else {
+        x = rect.right + 8 + Math.random() * Math.max(1, vw - rect.right - pw - 8);
+        y = Math.random() * bottomLimit;
+      }
+      x = Math.max(8, Math.min(x, vw - pw - 8));
+      y = Math.max(8, Math.min(y, bottomLimit));
+      const overlaps = x + pw > rect.left - 6 && x < rect.right + 6 && y + ph > rect.top - 6 && y < rect.bottom + 6;
+      if (!overlaps) break;
+    }
+
+    const popup = document.createElement('div');
+    popup.className = 'xp-popup';
+    popup.style.left = x + 'px';
+    popup.style.top = y + 'px';
+    popup.style.setProperty('--tilt', (Math.random() * 8 - 4).toFixed(1) + 'deg');
+    popup.innerHTML = '<div class="xp-popup-bar"><span>提示</span><span>×</span></div>' +
+      '<div class="xp-popup-body"><span class="xp-popup-icon">!</span><span>对不起</span></div>' +
+      '<div class="xp-popup-foot"><span>确定</span></div>';
+    layer.appendChild(popup);
+    setTimeout(() => popup.remove(), 3900);
   };
-  update();
-  setInterval(update, 30000);
+
+  setTimeout(spawn, 350);
+  setInterval(spawn, 850);
 })();</script></body></html>
