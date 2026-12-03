@@ -7,7 +7,7 @@
 <meta property="og:locale" content="zh_CN">
 <meta property="og:image" content="https://ymqq127.github.io/img/bg.webp">
 <meta property="article:published_time" content="2026-12-02T12:35:00.000Z">
-<meta property="article:modified_time" content="2026-12-03T06:15:32.099Z">
+<meta property="article:modified_time" content="2026-12-03T06:27:53.876Z">
 <meta property="article:author" content="Li_Myu">
 <meta property="article:tag" content="博客,技术博客,前端开发,游戏,生活随笔,Li_Myu,花璃匣,粉色主题">
 <meta name="twitter:card" content="summary_large_image">
@@ -364,6 +364,180 @@ body {
 .star-c { top: 40%; left: 18%; animation-delay: -2.1s; }
 .star-d { bottom: 30%; right: 18%; animation-delay: -.7s; }
 .star-e { bottom: 36%; left: 40%; animation-delay: -2.8s; }
+
+/* dreamcore: surreal door standing alone on the grass */
+.xp-dream-door {
+  position: absolute;
+  left: 7%;
+  bottom: 24%;
+  z-index: 1;
+  width: 96px;
+  height: 158px;
+  pointer-events: none;
+  animation: doorFloat 9s ease-in-out infinite alternate;
+}
+.xp-door-frame {
+  position: absolute;
+  inset: 0;
+  padding: 7px 7px 0;
+  box-sizing: border-box;
+  background: linear-gradient(180deg, #fff0fa, #ffb8dd 55%, #c24a9c);
+  border: 1px solid rgba(255, 255, 255, .9);
+  border-radius: 4px 4px 0 0;
+  box-shadow: 0 0 26px rgba(255, 150, 210, .7), inset 0 0 16px rgba(255, 255, 255, .9), 0 12px 26px rgba(90, 10, 70, .3);
+}
+.xp-door-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: linear-gradient(180deg, #fff7d4 0%, #ffc9e8 42%, #bfe9ff 72%, #ffffff 100%);
+  box-shadow: inset 0 8px 20px rgba(255, 255, 255, .95);
+}
+.xp-door-inner::before {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: 40%;
+  width: 44px;
+  height: 44px;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  background: radial-gradient(circle, #fff 0%, #fff6cf 58%, transparent 72%);
+  box-shadow: 0 0 24px 10px rgba(255, 246, 207, .9);
+}
+.xp-door-knob {
+  position: absolute;
+  right: 9px;
+  top: 54%;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 0 8px #fff;
+}
+@keyframes doorFloat {
+  from { transform: perspective(600px) rotateY(-9deg) translateY(0); }
+  to { transform: perspective(600px) rotateY(-3deg) translateY(-18px); }
+}
+
+/* dreamcore: soft pastel rainbow */
+.xp-rainbow {
+  position: absolute;
+  left: 50%;
+  top: 11%;
+  z-index: 0;
+  width: min(74vw, 760px);
+  height: min(37vw, 380px);
+  transform: translateX(-50%);
+  pointer-events: none;
+  border-radius: 50% 50% 0 0;
+  background:
+    radial-gradient(ellipse at 50% 100%, transparent 58%, rgba(255, 138, 180, .48) 59% 62%, transparent 63%),
+    radial-gradient(ellipse at 50% 100%, transparent 63%, rgba(255, 200, 130, .42) 64% 67%, transparent 68%),
+    radial-gradient(ellipse at 50% 100%, transparent 68%, rgba(255, 240, 180, .38) 69% 72%, transparent 73%),
+    radial-gradient(ellipse at 50% 100%, transparent 73%, rgba(160, 230, 255, .38) 74% 77%, transparent 78%),
+    radial-gradient(ellipse at 50% 100%, transparent 78%, rgba(210, 170, 255, .34) 79% 82%, transparent 83%);
+  filter: blur(3px);
+  opacity: .72;
+  animation: rainbowBreathe 12s ease-in-out infinite alternate;
+}
+@keyframes rainbowBreathe {
+  from { opacity: .55; transform: translateX(-50%) scale(.98); }
+  to { opacity: .86; transform: translateX(-50%) scale(1.02); }
+}
+
+/* dreamcore: rising bubbles */
+.xp-bubbles {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  overflow: hidden;
+  pointer-events: none;
+}
+.xp-bubble {
+  position: absolute;
+  bottom: -40px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, .55);
+  background: radial-gradient(circle at 32% 28%, rgba(255, 255, 255, .92), rgba(255, 255, 255, .05) 46%, rgba(255, 170, 220, .2) 72%, transparent);
+  box-shadow: inset 0 0 10px rgba(255, 255, 255, .55), 0 0 12px rgba(255, 180, 225, .3);
+  animation: bubbleRise linear infinite;
+}
+@keyframes bubbleRise {
+  0% { transform: translate3d(0, 0, 0) scale(.7); opacity: 0; }
+  12% { opacity: .7; }
+  88% { opacity: .5; }
+  100% { transform: translate3d(var(--sway, 20px), -118vh, 0) scale(1.1); opacity: 0; }
+}
+
+/* dreamcore: ambiguous whispering text */
+.xp-whispers {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+}
+.xp-whisper {
+  position: absolute;
+  color: rgba(255, 255, 255, .94);
+  font-family: Arial, 'Microsoft YaHei', sans-serif;
+  font-size: clamp(12px, 1.4vw, 17px);
+  letter-spacing: .14em;
+  white-space: nowrap;
+  opacity: 0;
+  text-shadow: 0 0 12px rgba(255, 120, 200, .85), 0 1px 3px rgba(80, 10, 60, .5);
+  animation: whisperFade linear infinite;
+}
+.whisper-a { left: 4%; top: 21%; animation-duration: 11s; animation-delay: -2s; }
+.whisper-b { right: 5%; top: 30%; animation-duration: 13s; animation-delay: -6s; }
+.whisper-c { left: 5%; bottom: 27%; animation-duration: 12s; animation-delay: -8s; }
+.whisper-d { right: 4%; bottom: 23%; animation-duration: 14s; animation-delay: -3s; }
+.whisper-e { left: 3%; top: 54%; animation-duration: 15s; animation-delay: -10s; }
+.whisper-f { right: 3%; top: 58%; animation-duration: 12.5s; animation-delay: -5s; }
+@keyframes whisperFade {
+  0%, 8% { opacity: 0; transform: translateY(6px); }
+  18%, 68% { opacity: .88; transform: translateY(0); }
+  82%, 100% { opacity: 0; transform: translateY(-8px); }
+}
+
+/* dreamcore: orange timestamp */
+.xp-timestamp {
+  position: absolute;
+  right: 6%;
+  top: 15%;
+  z-index: 1;
+  color: #ff8c1a;
+  font-family: Arial, sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: .08em;
+  text-shadow: 0 0 8px rgba(255, 140, 26, .7);
+  pointer-events: none;
+  opacity: .86;
+}
+
+/* dreamcore: grain for that half-remembered, low-fi texture */
+.xp-grain {
+  position: fixed;
+  inset: -50%;
+  z-index: 39;
+  pointer-events: none;
+  opacity: .13;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.5'/%3E%3C/svg%3E");
+  animation: grainShift .7s steps(4) infinite;
+  -webkit-mask-image: radial-gradient(ellipse 70% 64% at 50% 46%, rgba(0, 0, 0, .35) 0%, #000 100%);
+  mask-image: radial-gradient(ellipse 70% 64% at 50% 46%, rgba(0, 0, 0, .35) 0%, #000 100%);
+}
+@keyframes grainShift {
+  0% { transform: translate(0, 0); }
+  25% { transform: translate(-3%, 2%); }
+  50% { transform: translate(2%, -3%); }
+  75% { transform: translate(-2%, -2%); }
+  100% { transform: translate(3%, 1%); }
+}
+body.in-void .xp-grain { opacity: 0; }
+
 .xp-crt {
   position: fixed;
   inset: 0;
@@ -1303,9 +1477,15 @@ body.is-flashing::before {
   .xp-cloud,
   .xp-smiley,
   .xp-star,
-  .xp-music-eq i {
+  .xp-music-eq i,
+  .xp-dream-door,
+  .xp-rainbow,
+  .xp-bubble,
+  .xp-whisper,
+  .xp-grain {
     animation: none !important;
   }
+  .xp-whispers { display: none; }
   .xp-cloud { left: 12% !important; }
   .xp-cloud-b { left: 60% !important; }
   .xp-void-message.is-visible { opacity: 1 !important; }
@@ -1324,8 +1504,18 @@ body.is-flashing::before {
   .smiley-c,
   .smiley-e,
   .smiley-g,
-  .cloud-c {
+  .cloud-c,
+  .xp-dream-door,
+  .whisper-b,
+  .whisper-d,
+  .whisper-e,
+  .whisper-f {
     display: none;
+  }
+  .xp-rainbow {
+    width: 130vw;
+    height: 66vw;
+    top: 8%;
   }
   .xp-tray span:first-child {
     display: none;
@@ -1397,12 +1587,12 @@ body.is-flashing::before {
     font-size: 12px;
   }
 }</style><meta name="generator" content="Hexo 8.1.1"><link rel="alternate" href="/atom.xml" title="花与玻璃的旅人" type="application/atom+xml">
-</head><body><main class="xp-desktop"><div class="xp-parallax parallax-moon"><div class="xp-moon"></div></div><div class="xp-clouds"><div class="xp-cloud cloud-a"></div><div class="xp-cloud cloud-b"></div><div class="xp-cloud cloud-c"></div></div><div class="xp-parallax parallax-weird"><div class="xp-weird"><div class="xp-smiley smiley-a"></div><div class="xp-smiley smiley-b"></div><div class="xp-smiley smiley-c"></div><div class="xp-smiley smiley-d"></div><div class="xp-smiley smiley-e"></div><div class="xp-smiley smiley-f"></div><div class="xp-smiley smiley-g"></div><div class="xp-smiley smiley-h"></div><div class="xp-star star-a"></div><div class="xp-star star-b"></div><div class="xp-star star-c"></div><div class="xp-star star-d"></div><div class="xp-star star-e"></div></div></div><div class="xp-icons"><div class="xp-icon icon-pc"><span class="xp-icon-glyph"></span><span>我的电脑</span></div><div class="xp-icon icon-bin"><span class="xp-icon-glyph"></span><span>回收站</span></div><div class="xp-icon icon-net"><span class="xp-icon-glyph"></span><span>网上邻居</span></div></div><section class="xp-window"><div class="xp-titlebar"><span class="xp-title">致歉声明.txt — 记事本</span><div class="xp-controls"><span class="xp-control" data-act="minimize">─</span><span class="xp-control" data-act="maximize">□</span><span class="xp-control close" data-act="close">×</span></div></div><div class="xp-menubar"><span>文件(<u>F</u>)</span><span>编辑(<u>E</u>)</span><span>格式(<u>O</u>)</span><span>查看(<u>V</u>)</span><span>帮助(<u>H</u>)</span></div><div class="xp-paper is-empty"></div><div class="xp-statusbar"><span>第 1 行，第 1 列</span><span class="xp-visitors">您是第 000001 位访客</span></div></section><div class="xp-taskbar"><div class="xp-start">开始</div><div class="xp-task">致歉声明.txt - 记事本</div><div class="xp-tray"><span>◂))</span><span>≋</span></div><div class="xp-clock">--:--</div></div><audio id="apology-bgm" src="/audio/feather.mp3" loop preload="auto"></audio><div class="xp-music"><span class="xp-music-btn xp-music-toggle" title="播放 / 暂停">❚❚</span><span class="xp-music-eq"><i></i><i></i><i></i><i></i></span><span class="xp-music-title">Feather - Nujabes</span></div><div class="xp-music-hint" hidden>点击任意处开启声音</div><div class="xp-startmenu"><div class="xp-startmenu-brand">Windows XP</div><div class="xp-startmenu-items"><div class="xp-menu-item" data-menu="sorry"><i>✉</i><span>对不起</span></div><div class="xp-menu-item" data-menu="again"><i>↻</i><span>再道歉一次</span></div><div class="xp-menu-item" data-menu="about"><i>i</i><span>关于这封信</span></div></div></div><div class="xp-dialog-layer"><div class="xp-dialog"><div class="xp-dialog-bar"><span class="xp-dialog-title">提示</span><span>×</span></div><div class="xp-dialog-body"><span class="xp-dialog-icon">?</span><span class="xp-dialog-text">确定要关闭吗？</span></div><div class="xp-dialog-foot"><span class="xp-dialog-btn" data-dialog="ok">确定</span><span class="xp-dialog-btn" data-dialog="cancel">取消</span></div></div></div><div class="xp-screensaver"><div class="xp-ss-note">对不起，不要走开…</div></div><div class="xp-bsod">A problem has been detected and windows has been shut down to prevent damage
+</head><body><main class="xp-desktop"><div class="xp-parallax parallax-moon"><div class="xp-moon"></div></div><div class="xp-clouds"><div class="xp-cloud cloud-a"></div><div class="xp-cloud cloud-b"></div><div class="xp-cloud cloud-c"></div></div><div class="xp-parallax parallax-weird"><div class="xp-weird"><div class="xp-smiley smiley-a"></div><div class="xp-smiley smiley-b"></div><div class="xp-smiley smiley-c"></div><div class="xp-smiley smiley-d"></div><div class="xp-smiley smiley-e"></div><div class="xp-smiley smiley-f"></div><div class="xp-smiley smiley-g"></div><div class="xp-smiley smiley-h"></div><div class="xp-star star-a"></div><div class="xp-star star-b"></div><div class="xp-star star-c"></div><div class="xp-star star-d"></div><div class="xp-star star-e"></div></div></div><div class="xp-rainbow"></div><div class="xp-dream-door"><div class="xp-door-frame"><div class="xp-door-inner"></div><div class="xp-door-knob"></div></div></div><div class="xp-bubbles"></div><div class="xp-whispers"><span class="xp-whisper whisper-a">你好像来过这里</span><span class="xp-whisper whisper-b">门一直开着</span><span class="xp-whisper whisper-c">我们以前见过吧</span><span class="xp-whisper whisper-d">别急着醒来</span><span class="xp-whisper whisper-e">这句话我写过很多遍</span><span class="xp-whisper whisper-f">有人在这里等过你</span></div><div class="xp-timestamp">2026.12.03 14:23:59</div><div class="xp-icons"><div class="xp-icon icon-pc"><span class="xp-icon-glyph"></span><span>我的电脑</span></div><div class="xp-icon icon-bin"><span class="xp-icon-glyph"></span><span>回收站</span></div><div class="xp-icon icon-net"><span class="xp-icon-glyph"></span><span>网上邻居</span></div></div><section class="xp-window"><div class="xp-titlebar"><span class="xp-title">致歉声明.txt — 记事本</span><div class="xp-controls"><span class="xp-control" data-act="minimize">─</span><span class="xp-control" data-act="maximize">□</span><span class="xp-control close" data-act="close">×</span></div></div><div class="xp-menubar"><span>文件(<u>F</u>)</span><span>编辑(<u>E</u>)</span><span>格式(<u>O</u>)</span><span>查看(<u>V</u>)</span><span>帮助(<u>H</u>)</span></div><div class="xp-paper is-empty"></div><div class="xp-statusbar"><span>第 1 行，第 1 列</span><span class="xp-visitors">您是第 000001 位访客</span></div></section><div class="xp-taskbar"><div class="xp-start">开始</div><div class="xp-task">致歉声明.txt - 记事本</div><div class="xp-tray"><span>◂))</span><span>≋</span></div><div class="xp-clock">--:--</div></div><audio id="apology-bgm" src="/audio/feather.mp3" loop preload="auto"></audio><div class="xp-music"><span class="xp-music-btn xp-music-toggle" title="播放 / 暂停">❚❚</span><span class="xp-music-eq"><i></i><i></i><i></i><i></i></span><span class="xp-music-title">Feather - Nujabes</span></div><div class="xp-music-hint" hidden>点击任意处开启声音</div><div class="xp-startmenu"><div class="xp-startmenu-brand">Windows XP</div><div class="xp-startmenu-items"><div class="xp-menu-item" data-menu="sorry"><i>✉</i><span>对不起</span></div><div class="xp-menu-item" data-menu="again"><i>↻</i><span>再道歉一次</span></div><div class="xp-menu-item" data-menu="about"><i>i</i><span>关于这封信</span></div></div></div><div class="xp-dialog-layer"><div class="xp-dialog"><div class="xp-dialog-bar"><span class="xp-dialog-title">提示</span><span>×</span></div><div class="xp-dialog-body"><span class="xp-dialog-icon">?</span><span class="xp-dialog-text">确定要关闭吗？</span></div><div class="xp-dialog-foot"><span class="xp-dialog-btn" data-dialog="ok">确定</span><span class="xp-dialog-btn" data-dialog="cancel">取消</span></div></div></div><div class="xp-screensaver"><div class="xp-ss-note">对不起，不要走开…</div></div><div class="xp-bsod">A problem has been detected and windows has been shut down to prevent damage
 to your computer.<br><br>If this is the first time you've seen this Stop error screen,
 restart your computer. If this screen appears again, follow
 these steps:<br><br>Check to make sure any new hardware or software is properly installed.
 If this is a new installation, ask your hardware or software manufacturer
-for any windows updates you might need.<br><br>Technical information:<br><br>*** STOP: 0x0000000D (0x00000000, 0x00000000, 0x00000000, 0x00000000)<br><br>*** 对不起.sys - Address 0x00000000 base at 0x00000000</div><div class="xp-popup-layer"></div><div class="xp-notepad-layer"></div></main><section class="xp-void"><div class="xp-void-message">YXW请早日暴毙莫要危害人间</div></section><div class="xp-crt"></div><div class="xp-bloom"></div><script>(() => {
+for any windows updates you might need.<br><br>Technical information:<br><br>*** STOP: 0x0000000D (0x00000000, 0x00000000, 0x00000000, 0x00000000)<br><br>*** 对不起.sys - Address 0x00000000 base at 0x00000000</div><div class="xp-popup-layer"></div><div class="xp-notepad-layer"></div></main><section class="xp-void"><div class="xp-void-message">YXW请早日暴毙莫要危害人间</div></section><div class="xp-grain"></div><div class="xp-crt"></div><div class="xp-bloom"></div><script>(() => {
   const bgm = document.getElementById('apology-bgm');
   const musicBox = document.querySelector('.xp-music');
   const musicToggle = document.querySelector('.xp-music-toggle');
@@ -1693,6 +1883,36 @@ for any windows updates you might need.<br><br>Technical information:<br><br>***
         ss.classList.add('active');
       }
     }, 3000);
+  }
+
+  /* dreamcore: floating bubbles + orange timestamp */
+  const bubbleLayer = document.querySelector('.xp-bubbles');
+  const dreamReduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (bubbleLayer && !dreamReduce) {
+    const bubbleCount = window.innerWidth < 640 ? 10 : 20;
+    for (let i = 0; i < bubbleCount; i++) {
+      const b = document.createElement('span');
+      b.className = 'xp-bubble';
+      const size = 8 + Math.random() * 24;
+      b.style.width = size.toFixed(0) + 'px';
+      b.style.height = size.toFixed(0) + 'px';
+      b.style.left = (Math.random() * 100).toFixed(1) + '%';
+      b.style.animationDuration = (9 + Math.random() * 12).toFixed(1) + 's';
+      b.style.animationDelay = (-Math.random() * 18).toFixed(1) + 's';
+      b.style.setProperty('--sway', Math.round(Math.random() * 60 - 30) + 'px');
+      bubbleLayer.appendChild(b);
+    }
+  }
+  const stamp = document.querySelector('.xp-timestamp');
+  if (stamp) {
+    const pad2 = (n) => String(n).padStart(2, '0');
+    const tickStamp = () => {
+      const d = new Date();
+      stamp.textContent = d.getFullYear() + '.' + pad2(d.getMonth() + 1) + '.' + pad2(d.getDate()) +
+        ' ' + pad2(d.getHours()) + ':' + pad2(d.getMinutes()) + ':' + pad2(d.getSeconds());
+    };
+    tickStamp();
+    setInterval(tickStamp, 1000);
   }
 
   /* parallax follow */
