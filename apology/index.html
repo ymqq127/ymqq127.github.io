@@ -7,7 +7,7 @@
 <meta property="og:locale" content="zh_CN">
 <meta property="og:image" content="https://ymqq127.github.io/img/bg.webp">
 <meta property="article:published_time" content="2026-12-02T12:35:00.000Z">
-<meta property="article:modified_time" content="2026-12-03T15:10:57.372Z">
+<meta property="article:modified_time" content="2026-12-03T15:31:36.481Z">
 <meta property="article:author" content="Li_Myu">
 <meta property="article:tag" content="博客,技术博客,前端开发,游戏,生活随笔,Li_Myu,花璃匣,粉色主题">
 <meta name="twitter:card" content="summary_large_image">
@@ -692,6 +692,11 @@ body.in-void .xp-bloom {
 .xp-dialog-text {
   white-space: pre-line;
 }
+.xp-dialog-text.is-file-list {
+  font-family: Fixedsys, Consolas, 'Courier New', 'Microsoft YaHei', monospace;
+  font-size: 13px;
+  line-height: 1.9;
+}
 .xp-dialog-icon {
   flex: none;
   width: 34px;
@@ -969,6 +974,61 @@ body.is-flashing::before {
 .icon-net .xp-icon-glyph { background: linear-gradient(135deg, #e5e5ff, #7f0e9c); border-color: #882244; }
 .icon-net .xp-icon-glyph::before { left: 5px; top: 12px; width: 20px; height: 8px; border-radius: 50%; }
 .icon-net .xp-icon-glyph::after { left: 12px; top: 6px; width: 6px; height: 18px; border-radius: 50%; }
+.icon-resentment { cursor: grab; }
+.icon-resentment:active { cursor: grabbing; }
+.icon-resentment .xp-icon-glyph { background: linear-gradient(135deg, #fff4cf, #d8b86a); border-color: #7a6230; }
+.icon-resentment .xp-icon-glyph::before { left: 7px; top: 4px; width: 18px; height: 23px; border-radius: 1px; background: #fffaf0; }
+.icon-resentment .xp-icon-glyph::after { left: 10px; top: 10px; width: 12px; height: 2px; border: 0; background: #a78b55; box-shadow: 0 5px 0 #a78b55, 0 10px 0 #a78b55; }
+.xp-icon.is-dragging { opacity: .38; }
+.xp-icon.is-discarded { opacity: .28; cursor: default; }
+.xp-icon.is-discarded .xp-icon-glyph { filter: grayscale(1); }
+.icon-bin.is-drop-target .xp-icon-glyph {
+  filter: brightness(1.35);
+  transform: scale(1.12);
+  box-shadow: 0 0 18px rgba(255, 245, 180, .9);
+}
+.xp-contextmenu {
+  position: absolute;
+  z-index: 70;
+  width: 184px;
+  padding: 3px;
+  box-sizing: border-box;
+  color: #111;
+  background: var(--xp-face);
+  border: 1px solid var(--xp-border);
+  border-radius: 3px;
+  box-shadow: 4px 8px 22px rgba(0, 0, 0, .38);
+  font-family: Tahoma, Verdana, 'Microsoft YaHei', sans-serif;
+  font-size: 12px;
+}
+[data-theme="dark"] .xp-contextmenu { color: #e6e6e6; }
+.xp-contextmenu[hidden] { display: none; }
+.xp-context-item {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  width: 100%;
+  padding: 7px 9px;
+  box-sizing: border-box;
+  color: inherit;
+  text-align: left;
+  background: transparent;
+  border: 0;
+  border-radius: 2px;
+  font: inherit;
+  cursor: pointer;
+}
+.xp-context-item:hover,
+.xp-context-item:focus-visible {
+  color: #fff;
+  background: #1b3f8b;
+  outline: none;
+}
+.xp-context-item i {
+  width: 16px;
+  font-style: normal;
+  text-align: center;
+}
 .xp-window {
   position: relative;
   z-index: 2;
@@ -1063,6 +1123,9 @@ body.is-flashing::before {
   border-color: var(--xp-border);
 }
 .xp-paper {
+  position: relative;
+  --lamp-x: 50%;
+  --lamp-y: 18%;
   box-sizing: border-box;
   margin: 12px;
   min-height: 56vh;
@@ -1082,6 +1145,54 @@ body.is-flashing::before {
   overflow-y: auto;
   scrollbar-color: #d4d0c8 #fff;
 }
+.xp-paper::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  opacity: 0;
+  background: radial-gradient(circle 190px at var(--lamp-x) var(--lamp-y), rgba(255, 190, 72, .42), rgba(255, 219, 143, .18) 45%, transparent 72%);
+  mix-blend-mode: multiply;
+  transition: opacity .45s ease;
+}
+.xp-paper.is-lamp-on::before { opacity: 1; }
+[data-theme="dark"] .xp-paper::before {
+  background: radial-gradient(circle 210px at var(--lamp-x) var(--lamp-y), rgba(255, 205, 112, .24), rgba(255, 180, 80, .08) 48%, transparent 74%);
+  mix-blend-mode: screen;
+}
+.xp-paper-content {
+  position: relative;
+  z-index: 1;
+  min-height: calc(56vh - 10px);
+}
+.xp-hesitation {
+  position: relative;
+  z-index: 1;
+  display: inline-block;
+  min-height: 1.2em;
+  color: inherit;
+}
+.xp-caret {
+  display: inline-block;
+  width: 1px;
+  height: 1.15em;
+  margin-left: 1px;
+  vertical-align: -2px;
+  background: #00a8b5;
+  box-shadow: 0 0 6px rgba(0, 240, 255, .8);
+  animation: caretBlink 1s steps(1) infinite;
+}
+.xp-hesitation-dots {
+  display: inline-block;
+  min-width: 1.5em;
+  opacity: 0;
+  color: #7a6a55;
+  transition: opacity .18s ease;
+}
+.xp-hesitation-dots.is-showing { opacity: .82; }
+[data-theme="dark"] .xp-caret { background: #00f0ff; }
+[data-theme="dark"] .xp-hesitation-dots { color: #c8b58d; }
 .xp-paper::-webkit-scrollbar {
   width: 16px;
 }
@@ -1107,20 +1218,6 @@ body.is-flashing::before {
 [data-theme="dark"] .xp-paper::-webkit-scrollbar-thumb {
   background: linear-gradient(90deg, #4a5262, #2b303b);
   border-color: #121a2a;
-}
-.xp-paper.is-empty::after {
-  content: '';
-  display: inline-block;
-  width: 1px;
-  height: 1.15em;
-  margin-left: 1px;
-  vertical-align: -2px;
-  background: #00f0ff;
-  box-shadow: 0 0 6px #00f0ff, 0 0 12px rgba(0, 240, 255, .6);
-  animation: caretBlink 1s steps(1) infinite;
-}
-[data-theme="dark"] .xp-paper.is-empty::after {
-  background: #00f0ff;
 }
 @keyframes caretBlink {
   0%, 49% { opacity: 1; }
@@ -1297,6 +1394,21 @@ body.is-flashing::before {
 .xp-music-eq i:nth-child(3) { height: 6px; animation-delay: -.35s; }
 .xp-music-eq i:nth-child(4) { height: 10px; animation-delay: -.7s; }
 .xp-music.is-paused .xp-music-eq i { animation-play-state: paused; }
+.xp-music.is-tape-warp { animation: tapeWarp .72s steps(2) 1; }
+.xp-music.is-tape-warp .xp-music-eq i { animation-duration: .18s; }
+.xp-music.is-tape-warp .xp-music-title { animation: tapeText .36s steps(2) 2; }
+@keyframes tapeWarp {
+  0%, 100% { transform: translate(0, 0) skewX(0); filter: none; }
+  18% { transform: translate(-3px, 1px) skewX(-2deg); filter: contrast(1.18); }
+  36% { transform: translate(2px, -1px) skewX(1deg); }
+  54% { transform: translate(-1px, 0) skewX(-1deg); filter: contrast(1.1); }
+  72% { transform: translate(1px, 1px); }
+}
+@keyframes tapeText {
+  0%, 100% { transform: translateX(0); opacity: 1; }
+  35% { transform: translateX(2px); opacity: .72; }
+  70% { transform: translateX(-1px); opacity: .9; }
+}
 @keyframes eqBounce {
   from { height: 3px; }
   to { height: 11px; }
@@ -1479,6 +1591,8 @@ body.is-flashing::before {
   .xp-smiley,
   .xp-star,
   .xp-music-eq i,
+  .xp-music,
+  .xp-music-title,
   .xp-rainbow,
   .xp-bubble,
   .xp-whisper,
@@ -1603,7 +1717,7 @@ body.is-flashing::before {
     font-size: 12px;
   }
 }</style><meta name="generator" content="Hexo 8.1.1"><link rel="alternate" href="/atom.xml" title="花与玻璃的旅人" type="application/atom+xml">
-</head><body><main class="xp-desktop"><div class="xp-parallax parallax-moon"><div class="xp-moon"></div></div><div class="xp-clouds"><div class="xp-cloud cloud-a"></div><div class="xp-cloud cloud-b"></div><div class="xp-cloud cloud-c"></div></div><div class="xp-parallax parallax-weird"><div class="xp-weird"><div class="xp-smiley smiley-a"></div><div class="xp-smiley smiley-b"></div><div class="xp-smiley smiley-c"></div><div class="xp-smiley smiley-d"></div><div class="xp-smiley smiley-e"></div><div class="xp-smiley smiley-f"></div><div class="xp-smiley smiley-g"></div><div class="xp-smiley smiley-h"></div><div class="xp-star star-a"></div><div class="xp-star star-b"></div><div class="xp-star star-c"></div><div class="xp-star star-d"></div><div class="xp-star star-e"></div></div></div><div class="xp-rainbow"></div><div class="xp-bubbles"></div><div class="xp-whispers"><span class="xp-whisper whisper-a">希望你能听见</span><span class="xp-whisper whisper-b">希望你能看见</span><span class="xp-whisper whisper-c">希望你能闻见</span><span class="xp-whisper whisper-d">希望你能嗅见</span><span class="xp-whisper whisper-e">希望你能触见</span></div><div class="xp-timestamp">2026.12.03 14:23:59</div><div class="xp-icons"><div class="xp-icon icon-pc" data-icon="pc" role="button" tabindex="0" title="打开我的电脑"><span class="xp-icon-glyph"></span><span>我的电脑</span></div><div class="xp-icon icon-bin" data-icon="bin" role="button" tabindex="0" title="打开回收站"><span class="xp-icon-glyph"></span><span>回收站</span></div><div class="xp-icon icon-net" data-icon="net" role="button" tabindex="0" title="打开网上邻居"><span class="xp-icon-glyph"></span><span>网上邻居</span></div></div><section class="xp-window"><div class="xp-titlebar"><span class="xp-title">致歉声明.txt — 记事本</span><div class="xp-controls"><span class="xp-control" data-act="minimize">─</span><span class="xp-control" data-act="maximize">□</span><span class="xp-control close" data-act="close">×</span></div></div><div class="xp-menubar"><span>文件(<u>F</u>)</span><span>编辑(<u>E</u>)</span><span>格式(<u>O</u>)</span><span>查看(<u>V</u>)</span><span>帮助(<u>H</u>)</span></div><div class="xp-paper is-empty"></div><div class="xp-statusbar"><span>第 1 行，第 1 列</span><span class="xp-visitors">您是第 000001 位访客</span></div></section><div class="xp-taskbar"><div class="xp-start">开始</div><div class="xp-task">致歉声明.txt - 记事本</div><div class="xp-tray"><span>◂))</span><span>≋</span></div><div class="xp-clock">--:--</div></div><audio id="apology-bgm" src="/audio/daisy-bell.mp3?v=20261203" loop preload="auto"></audio><div class="xp-music"><button class="xp-music-btn xp-music-toggle" type="button" aria-label="暂停背景音乐" aria-pressed="true" title="点击关闭音乐">正在播放-</button><span class="xp-music-eq"><i></i><i></i><i></i><i></i></span><span class="xp-music-title">Daisy Bell - Max Mathews</span></div><div class="xp-music-hint" hidden>点击任意处开启声音</div><div class="xp-startmenu"><div class="xp-startmenu-brand">Windows XP</div><div class="xp-startmenu-items"><div class="xp-menu-item" data-menu="sorry"><i>✉</i><span>对不起</span></div><div class="xp-menu-item" data-menu="again"><i>↻</i><span>再道歉一次</span></div><div class="xp-menu-item" data-menu="about"><i>i</i><span>关于这封信</span></div></div></div><div class="xp-dialog-layer"><div class="xp-dialog"><div class="xp-dialog-bar"><span class="xp-dialog-title">提示</span><span>×</span></div><div class="xp-dialog-body"><span class="xp-dialog-icon">?</span><span class="xp-dialog-text">确定要关闭吗？</span><div class="xp-dialog-picture" hidden><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="/img/limyu-tingting.svg" alt="LiMyu 和婷婷开心贴贴"></div></div><div class="xp-dialog-foot"><span class="xp-dialog-btn" data-dialog="ok">确定</span><span class="xp-dialog-btn" data-dialog="cancel">取消</span></div></div></div><div class="xp-screensaver"><div class="xp-ss-note">对不起，不要走开…</div></div><div class="xp-bsod">A problem has been detected and windows has been shut down to prevent damage
+</head><body><main class="xp-desktop"><div class="xp-parallax parallax-moon"><div class="xp-moon"></div></div><div class="xp-clouds"><div class="xp-cloud cloud-a"></div><div class="xp-cloud cloud-b"></div><div class="xp-cloud cloud-c"></div></div><div class="xp-parallax parallax-weird"><div class="xp-weird"><div class="xp-smiley smiley-a"></div><div class="xp-smiley smiley-b"></div><div class="xp-smiley smiley-c"></div><div class="xp-smiley smiley-d"></div><div class="xp-smiley smiley-e"></div><div class="xp-smiley smiley-f"></div><div class="xp-smiley smiley-g"></div><div class="xp-smiley smiley-h"></div><div class="xp-star star-a"></div><div class="xp-star star-b"></div><div class="xp-star star-c"></div><div class="xp-star star-d"></div><div class="xp-star star-e"></div></div></div><div class="xp-rainbow"></div><div class="xp-bubbles"></div><div class="xp-whispers"><span class="xp-whisper whisper-a">希望你能听见</span><span class="xp-whisper whisper-b">希望你能看见</span><span class="xp-whisper whisper-c">希望你能闻见</span><span class="xp-whisper whisper-d">希望你能嗅见</span><span class="xp-whisper whisper-e">希望你能触见</span></div><div class="xp-timestamp">2026.12.03 14:23:59</div><div class="xp-icons"><div class="xp-icon icon-pc" data-icon="pc" role="button" tabindex="0" title="打开我的电脑"><span class="xp-icon-glyph"></span><span>我的电脑</span></div><div class="xp-icon icon-bin" data-icon="bin" role="button" tabindex="0" title="打开回收站"><span class="xp-icon-glyph"></span><span>回收站</span></div><div class="xp-icon icon-net" data-icon="net" role="button" tabindex="0" title="打开网上邻居"><span class="xp-icon-glyph"></span><span>网上邻居</span></div><div class="xp-icon icon-resentment" data-icon="resentment" role="button" tabindex="0" draggable="true" title="拖到回收站"><span class="xp-icon-glyph"></span><span>误会.txt</span></div></div><section class="xp-window"><div class="xp-titlebar"><span class="xp-title">致歉声明.txt — 记事本</span><div class="xp-controls"><span class="xp-control" data-act="minimize">─</span><span class="xp-control" data-act="maximize">□</span><span class="xp-control close" data-act="close">×</span></div></div><div class="xp-menubar"><span>文件(<u>F</u>)</span><span>编辑(<u>E</u>)</span><span>格式(<u>O</u>)</span><span>查看(<u>V</u>)</span><span>帮助(<u>H</u>)</span></div><div class="xp-paper is-empty"><div class="xp-paper-content"><span class="xp-hesitation" aria-hidden="true"><span class="xp-caret"></span><span class="xp-hesitation-dots">…</span></span></div></div><div class="xp-statusbar"><span>第 1 行，第 1 列</span><span class="xp-visitors">您是第 000001 位访客</span></div></section><div class="xp-taskbar"><div class="xp-start">开始</div><div class="xp-task">致歉声明.txt - 记事本</div><div class="xp-tray"><span>◂))</span><span>≋</span></div><div class="xp-clock">--:--</div></div><audio id="apology-bgm" src="/audio/daisy-bell.mp3?v=20261203" loop preload="auto"></audio><div class="xp-music"><button class="xp-music-btn xp-music-toggle" type="button" aria-label="暂停背景音乐" aria-pressed="true" title="点击关闭音乐">正在播放-</button><span class="xp-music-eq"><i></i><i></i><i></i><i></i></span><span class="xp-music-title">Daisy Bell - Max Mathews</span></div><div class="xp-music-hint" hidden>点击任意处开启声音</div><div class="xp-contextmenu" hidden role="menu" aria-label="桌面菜单"><button class="xp-context-item" type="button" role="menuitem" data-context="refresh"><i>↻</i><span>刷新回忆</span></button><button class="xp-context-item" type="button" role="menuitem" data-context="sorry"><i>✉</i><span>新建抱歉</span></button><button class="xp-context-item" type="button" role="menuitem" data-context="delete"><i>▣</i><span>删除烦恼</span></button></div><div class="xp-startmenu"><div class="xp-startmenu-brand">Windows XP</div><div class="xp-startmenu-items"><div class="xp-menu-item" data-menu="sorry"><i>✉</i><span>对不起</span></div><div class="xp-menu-item" data-menu="again"><i>↻</i><span>再道歉一次</span></div><div class="xp-menu-item" data-menu="about"><i>i</i><span>关于这封信</span></div></div></div><div class="xp-dialog-layer"><div class="xp-dialog"><div class="xp-dialog-bar"><span class="xp-dialog-title">提示</span><span>×</span></div><div class="xp-dialog-body"><span class="xp-dialog-icon">?</span><span class="xp-dialog-text">确定要关闭吗？</span><div class="xp-dialog-picture" hidden><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="/img/limyu-tingting.svg" alt="LiMyu 和婷婷开心贴贴"></div></div><div class="xp-dialog-foot"><span class="xp-dialog-btn" data-dialog="ok">确定</span><span class="xp-dialog-btn" data-dialog="cancel">取消</span></div></div></div><div class="xp-screensaver"><div class="xp-ss-note">对不起，不要走开…</div></div><div class="xp-bsod">A problem has been detected and windows has been shut down to prevent damage
 to your computer.<br><br>If this is the first time you've seen this Stop error screen,
 restart your computer. If this screen appears again, follow
 these steps:<br><br>Check to make sure any new hardware or software is properly installed.
@@ -1683,6 +1797,61 @@ for any windows updates you might need.<br><br>Technical information:<br><br>***
     });
     syncMusicUI();
     startBgm();
+    const motionOK = !(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+    if (musicBox && motionOK) {
+      setInterval(() => {
+        if (bgm.paused || document.visibilityState !== 'visible' || Math.random() > .55) return;
+        musicBox.classList.remove('is-tape-warp');
+        void musicBox.offsetWidth;
+        musicBox.classList.add('is-tape-warp');
+        setTimeout(() => musicBox.classList.remove('is-tape-warp'), 760);
+      }, 12000);
+    }
+  }
+
+  /* reading lamp */
+  const paper = document.querySelector('.xp-paper');
+  if (paper) {
+    const moveLamp = (e) => {
+      const rect = paper.getBoundingClientRect();
+      const x = Math.max(0, Math.min(e.clientX - rect.left, rect.width));
+      const y = Math.max(0, Math.min(e.clientY - rect.top, rect.height));
+      paper.style.setProperty('--lamp-x', x + 'px');
+      paper.style.setProperty('--lamp-y', y + 'px');
+      paper.classList.add('is-lamp-on');
+    };
+    paper.addEventListener('pointermove', moveLamp, { passive: true });
+    paper.addEventListener('pointerenter', moveLamp, { passive: true });
+    paper.addEventListener('pointerleave', () => paper.classList.remove('is-lamp-on'));
+    paper.addEventListener('pointerdown', moveLamp, { passive: true });
+  }
+
+  /* hesitant typing + window title states */
+  const windowTitle = document.querySelector('.xp-window .xp-title');
+  const baseTitle = windowTitle ? windowTitle.textContent : '';
+  let titleTimer = 0;
+  const setWindowTitle = (text, duration) => {
+    if (!windowTitle) return;
+    clearTimeout(titleTimer);
+    windowTitle.textContent = text;
+    if (duration) titleTimer = setTimeout(() => { windowTitle.textContent = baseTitle; }, duration);
+  };
+  const hesitationDots = document.querySelector('.xp-hesitation-dots');
+  if (hesitationDots) {
+    const hesitate = () => {
+      if (document.visibilityState !== 'visible') return;
+      hesitationDots.classList.add('is-showing');
+      setWindowTitle('致歉声明.txt — 正在输入…', 1500 + Math.random() * 900);
+      setTimeout(() => hesitationDots.classList.remove('is-showing'), 1300 + Math.random() * 800);
+    };
+    setTimeout(hesitate, 4200);
+    setInterval(hesitate, 9200);
+  }
+  if (windowTitle) {
+    setInterval(() => {
+      if (document.visibilityState !== 'visible' || Math.random() > .5) return;
+      setWindowTitle('致歉声明.txt — 未保存', 2600 + Math.random() * 1200);
+    }, 15000);
   }
 
   const clock = document.querySelector('.xp-clock');
@@ -1785,7 +1954,10 @@ for any windows updates you might need.<br><br>Technical information:<br><br>***
   const openDialog = (title, text, icon, action, picture) => {
     if (!dialogLayer) return;
     if (dialogTitle) dialogTitle.textContent = title;
-    if (dialogText) dialogText.textContent = text;
+    if (dialogText) {
+      dialogText.textContent = text;
+      dialogText.classList.toggle('is-file-list', action === 'bin');
+    }
     if (dialogIcon) dialogIcon.textContent = icon;
     if (dialogPicture && dialogPictureImg && dialogBox) {
       if (picture) {
@@ -1839,9 +2011,11 @@ for any windows updates you might need.<br><br>Technical information:<br><br>***
       if (type === 'pc') {
         openDialog('我的电脑', '这不是你的电脑', 'i', 'pc');
       } else if (type === 'bin') {
-        openDialog('回收站', '一切都是干净的', 'i', 'bin');
+        openDialog('回收站', '对不起.txt\n对不起(2).txt\n对不起(3).txt\n对不起_最终版.txt\n对不起_真的最终版.txt', '▣', 'bin');
       } else if (type === 'net') {
         openDialog('网上邻居', '', '', 'net', '/img/limyu-tingting.svg');
+      } else if (type === 'resentment') {
+        openDialog('误会.txt', '把这段误会拖到回收站试试。', 'i', 'resentment');
       }
     };
     icon.addEventListener('click', activate);
@@ -1852,6 +2026,88 @@ for any windows updates you might need.<br><br>Technical information:<br><br>***
       }
     });
   });
+
+  /* drag resentment into the recycle bin */
+  const resentment = document.querySelector('.icon-resentment');
+  const recycleBin = document.querySelector('.icon-bin');
+  const discardResentment = () => {
+    if (!resentment) return;
+    if (resentment.classList.contains('is-discarded')) {
+      openDialog('回收站', '这段误会已经放下了。', '▣', 'bin-done');
+      return;
+    }
+    resentment.classList.add('is-discarded');
+    resentment.setAttribute('draggable', 'false');
+    const label = resentment.querySelector('span:last-child');
+    if (label) label.textContent = '误会.txt（已放下）';
+    openDialog('回收站', '有些东西不是删掉就不在了。\n但你可以先试着放下。', '▣', 'bin-done');
+  };
+  if (resentment) {
+    resentment.addEventListener('dragstart', e => {
+      if (resentment.classList.contains('is-discarded')) {
+        e.preventDefault();
+        return;
+      }
+      e.dataTransfer.effectAllowed = 'move';
+      e.dataTransfer.setData('text/plain', '误会.txt');
+      resentment.classList.add('is-dragging');
+    });
+    resentment.addEventListener('dragend', () => {
+      resentment.classList.remove('is-dragging');
+      if (recycleBin) recycleBin.classList.remove('is-drop-target');
+    });
+  }
+  if (recycleBin) {
+    recycleBin.addEventListener('dragover', e => {
+      e.preventDefault();
+      if (e.dataTransfer) e.dataTransfer.dropEffect = 'move';
+      recycleBin.classList.add('is-drop-target');
+    });
+    recycleBin.addEventListener('dragleave', () => recycleBin.classList.remove('is-drop-target'));
+    recycleBin.addEventListener('drop', e => {
+      e.preventDefault();
+      recycleBin.classList.remove('is-drop-target');
+      if (e.dataTransfer && e.dataTransfer.getData('text/plain') === '误会.txt') discardResentment();
+    });
+  }
+
+  /* desktop right-click menu */
+  const desktop = document.querySelector('.xp-desktop');
+  const contextMenu = document.querySelector('.xp-contextmenu');
+  const hideContextMenu = () => { if (contextMenu) contextMenu.hidden = true; };
+  if (desktop && contextMenu) {
+    desktop.addEventListener('contextmenu', e => {
+      if (e.target.closest('.xp-window, .xp-taskbar, .xp-startmenu, .xp-dialog-layer, .xp-music, .xp-contextmenu, .xp-icon')) return;
+      e.preventDefault();
+      const rect = desktop.getBoundingClientRect();
+      contextMenu.hidden = false;
+      const x = Math.max(6, Math.min(e.clientX - rect.left, desktop.clientWidth - contextMenu.offsetWidth - 6));
+      const y = Math.max(6, Math.min(e.clientY - rect.top, desktop.clientHeight - contextMenu.offsetHeight - 6));
+      contextMenu.style.left = x + 'px';
+      contextMenu.style.top = y + 'px';
+    });
+    contextMenu.querySelectorAll('[data-context]').forEach(item => {
+      item.addEventListener('click', () => {
+        const action = item.getAttribute('data-context');
+        hideContextMenu();
+        if (action === 'refresh') {
+          document.body.classList.add('is-flashing');
+          setTimeout(() => document.body.classList.remove('is-flashing'), 640);
+        } else if (action === 'sorry') {
+          spawnPopup(true);
+        } else if (action === 'delete') {
+          discardResentment();
+        }
+      });
+    });
+    document.addEventListener('click', e => {
+      if (!contextMenu.contains(e.target)) hideContextMenu();
+    });
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape') hideContextMenu();
+    });
+    window.addEventListener('scroll', hideContextMenu, { passive: true });
+  }
 
   /* window controls */
   document.querySelectorAll('.xp-control[data-act]').forEach(ctrl => {
