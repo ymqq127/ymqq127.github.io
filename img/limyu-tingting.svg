@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-labelledby="title desc">
+  <title id="title">LiMyu 和婷婷开心贴贴</title>
+  <desc id="desc">原始手绘矢量图：两个女生在粉紫色梦核天空下脸贴脸，搭着肩膀开心地笑。</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffd6ec"/>
+      <stop offset="0.52" stop-color="#d8c8ff"/>
+      <stop offset="1" stop-color="#a9e4f2"/>
+    </linearGradient>
+    <linearGradient id="hairA" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#74619e"/>
+      <stop offset="1" stop-color="#493964"/>
+    </linearGradient>
+    <linearGradient id="hairB" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#d889a8"/>
+      <stop offset="1" stop-color="#a9547d"/>
+    </linearGradient>
+    <pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#fff" opacity=".28"/>
+    </pattern>
+  </defs>
+
+  <!-- 原始几何构成：天空、地面、云、彩虹 -->
+  <path fill="url(#sky)" d="M0 0h640v480H0z"/>
+  <circle cx="510" cy="92" r="52" fill="#fff8d8" opacity=".9"/>
+  <circle cx="510" cy="92" r="66" fill="none" stroke="#fff" stroke-opacity=".45" stroke-width="2"/>
+  <g fill="none" stroke-linecap="round">
+    <path d="M40 300a250 250 0 0 1 500 0" stroke="#ff9fc8" stroke-width="18" opacity=".65"/>
+    <path d="M62 300a228 228 0 0 1 456 0" stroke="#ffe6a6" stroke-width="16" opacity=".75"/>
+    <path d="M84 300a206 206 0 0 1 412 0" stroke="#b9f0dd" stroke-width="14" opacity=".75"/>
+    <path d="M106 300a184 184 0 0 1 368 0" stroke="#c7b8ff" stroke-width="12" opacity=".7"/>
+  </g>
+  <g fill="#fff" opacity=".7">
+    <path d="M34 126c0-13 11-24 24-24 8 0 15 4 19 10 5-6 12-9 20-9 14 0 25 11 25 24H34z"/>
+    <path d="M440 176c0-11 9-20 20-20 7 0 13 3 16 8 4-5 10-7 17-7 11 0 20 8 21 19h-74z"/>
+    <path d="M214 70c0-9 8-17 17-17 6 0 11 3 14 7 3-4 8-6 14-6 10 0 18 8 18 16h-63z"/>
+  </g>
+  <g fill="#fff8cf">
+    <path d="m116 82 4 10 11 1-9 7 3 11-9-6-10 6 3-11-8-7 11-1z"/>
+    <path d="m562 244 3 8 9 1-7 5 2 9-7-5-8 5 3-9-7-5 9-1z"/>
+    <circle cx="382" cy="46" r="4"/><circle cx="80" cy="228" r="4"/><circle cx="586" cy="152" r="3"/>
+  </g>
+  <path d="M0 375Q160 340 320 375t320 0v105H0z" fill="#b8dcc9"/>
+  <path d="M0 409Q170 375 340 409t300 0v71H0z" fill="#8fc8b5"/>
+  <path fill="url(#dots)" d="M0 0h640v480H0z"/>
+
+  <!-- 左侧女孩：LiMyu -->
+  <g stroke="#483650" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M140 480q-4-116 58-143l72 5q58 31 63 138z" fill="#f7f1ff"/>
+    <path d="M148 229q-5-105 82-111 88 3 81 116l-18 70q-67 34-137-2z" fill="url(#hairA)"/>
+    <path d="M181 191q5-65 56-66 55 3 59 70l-9 65q-48 39-99-1z" fill="#ffe1cf"/>
+    <path d="M173 202q-2-85 66-89 72 0 76 88-42-13-62-48-28 39-80 49z" fill="url(#hairA)"/>
+    <path d="M173 199q-21 58 2 105l20-18-9-74zM296 195q27 66 0 111l-21-20 10-72z" fill="url(#hairA)"/>
+    <path d="M204 222q10-8 21 0M270 222q11-8 21 0" fill="none"/>
+    <path d="M229 250q14 15 29-1" fill="none"/>
+    <ellipse cx="202" cy="242" rx="15" ry="8" fill="#f5aec1" stroke="none" opacity=".8"/>
+    <ellipse cx="293" cy="242" rx="15" ry="8" fill="#f5aec1" stroke="none" opacity=".8"/>
+    <path d="M158 365q-39 23-48 69" fill="none" stroke="#f7f1ff" stroke-width="38"/>
+    <path d="M356 362q46 13 66 55" fill="none" stroke="#f7f1ff" stroke-width="38"/>
+  </g>
+
+  <!-- 右侧女孩：婷婷 -->
+  <g stroke="#483650" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M312 480q9-115 69-142l70-4q60 28 67 146z" fill="#ffeaf2"/>
+    <path d="M323 225q-2-102 84-104 86 5 79 111l-20 74q-69 31-137-4z" fill="url(#hairB)"/>
+    <path d="M355 190q7-64 57-64 55 5 58 71l-10 64q-49 35-98-3z" fill="#ffe6d5"/>
+    <path d="M346 200q-3-83 67-88 74 1 78 88-43-9-68-46-27 37-77 46z" fill="url(#hairB)"/>
+    <path d="M346 198q-24 65-1 112l22-22-8-76zM489 196q28 68 1 114l-23-21 11-76z" fill="url(#hairB)"/>
+    <path d="M379 222q10-8 21 0M443 222q11-8 21 0" fill="none"/>
+    <path d="M403 251q14 14 29-1" fill="none"/>
+    <ellipse cx="376" cy="242" rx="15" ry="8" fill="#f3a5b8" stroke="none" opacity=".8"/>
+    <ellipse cx="466" cy="242" rx="15" ry="8" fill="#f3a5b8" stroke="none" opacity=".8"/>
+    <path d="M455 355q52 4 82 52" fill="none" stroke="#ffeaf2" stroke-width="38"/>
+    <path d="M350 358q-38 13-51 54" fill="none" stroke="#ffeaf2" stroke-width="38"/>
+  </g>
+
+  <!-- 贴贴：相依的肩膀、小小爱心 -->
+  <path d="M290 332q20 22 46 0" fill="none" stroke="#ffe6d5" stroke-width="30" stroke-linecap="round"/>
+  <path d="M320 143c-17-22-48-3-34 18l34 31 34-31c14-21-17-40-34-18z" fill="#fff" stroke="#a9547d" stroke-width="3"/>
+  <g fill="#fff" opacity=".9">
+    <circle cx="114" cy="340" r="3"/><circle cx="525" cy="328" r="3"/><circle cx="567" cy="390" r="2"/>
+  </g>
+</svg>
