@@ -1,8 +1,8 @@
 {
-  "site_uv": 336,
-  "site_pv": 870,
+  "site_uv": 341,
+  "site_pv": 878,
   "pages": {
-    "/": 355,
+    "/": 358,
     "/about/": 2,
     "/archives/": 2,
     "/archives/page/2/": 2,
@@ -34,7 +34,7 @@
     "/posts/0a6a8068.html": 1,
     "/posts/10615ddc.html": 3,
     "/posts/128bde77.html": 1,
-    "/posts/128ef5d7.html": 12,
+    "/posts/128ef5d7.html": 13,
     "/posts/131fd887.html": 3,
     "/posts/1eeaa783.html": 8,
     "/posts/22da137.html": 1,
@@ -53,8 +53,8 @@
     "/posts/4b7e2f9c.html": 1,
     "/posts/4f471c79.html": 1,
     "/posts/5170aa46.html": 1,
-    "/posts/56950e97.html": 49,
-    "/posts/5921c594.html": 1,
+    "/posts/56950e97.html": 50,
+    "/posts/5921c594.html": 2,
     "/posts/5d9f2e8a.html": 1,
     "/posts/67e86a86.html": 8,
     "/posts/6a3c1f9d.html": 1,
@@ -203,5 +203,5 @@
     "/tags/ons/": 1,
     "/tags/sweet-pool/": 1
   },
-  "updated": "2026-12-05T23:47:35.901Z"
+  "updated": "2026-12-06T23:52:38.745Z"
 }
