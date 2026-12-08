@@ -1,8 +1,8 @@
 {
-  "site_uv": 341,
-  "site_pv": 878,
+  "site_uv": 344,
+  "site_pv": 898,
   "pages": {
-    "/": 358,
+    "/": 362,
     "/about/": 2,
     "/archives/": 2,
     "/archives/page/2/": 2,
@@ -22,7 +22,7 @@
     "/categories/%E6%B8%B8%E6%88%8F/": 4,
     "/categories/%E7%94%9F%E6%B4%BB/": 1,
     "/flink/": 8,
-    "/index.html": 41,
+    "/index.html": 43,
     "/page/2/": 17,
     "/page/3/": 10,
     "/page/4/": 6,
@@ -53,7 +53,7 @@
     "/posts/4b7e2f9c.html": 1,
     "/posts/4f471c79.html": 1,
     "/posts/5170aa46.html": 1,
-    "/posts/56950e97.html": 50,
+    "/posts/56950e97.html": 58,
     "/posts/5921c594.html": 2,
     "/posts/5d9f2e8a.html": 1,
     "/posts/67e86a86.html": 8,
@@ -83,14 +83,14 @@
     "/posts/b85f7f8d.html": 1,
     "/posts/b8a46cef.html": 3,
     "/posts/b8e4d7a3.html": 3,
-    "/posts/ba648209.html": 12,
+    "/posts/ba648209.html": 15,
     "/posts/bddd1214.html": 1,
     "/posts/c79e2389.html": 3,
     "/posts/c7e9a3f1.html": 1,
     "/posts/c8461168.html": 5,
     "/posts/ce4687b7.html": 1,
     "/posts/cec69158.html": 5,
-    "/posts/d028c2c3.html": 1,
+    "/posts/d028c2c3.html": 2,
     "/posts/d2a8ecfe.html": 6,
     "/posts/d829aeec.html": 1,
     "/posts/d95d7e09.html": 4,
@@ -151,7 +151,7 @@
     "/tags/%E8%A7%86%E8%A7%89%E5%B0%8F%E8%AF%B4/": 1,
     "/tags/%E8%A7%A3%E5%8E%8B%E8%BD%AF%E4%BB%B6/": 1,
     "/tags/%E8%A7%A3%E7%96%91/": 1,
-    "/tags/%E8%B5%84%E6%BA%90%E6%B1%87%E6%80%BB/": 2,
+    "/tags/%E8%B5%84%E6%BA%90%E6%B1%87%E6%80%BB/": 4,
     "/tags/%E8%B5%84%E6%BA%90/": 1,
     "/tags/%E8%B5%84%E8%AE%AF/": 1,
     "/tags/%E8%BD%AC%E5%8C%BA/": 1,
@@ -203,5 +203,5 @@
     "/tags/ons/": 1,
     "/tags/sweet-pool/": 1
   },
-  "updated": "2026-12-06T23:52:38.745Z"
+  "updated": "2026-12-08T05:57:30.638Z"
 }
