@@ -527,7 +527,16 @@ document.addEventListener('DOMContentLoaded', () => {
         if (!target) return
 
         e.preventDefault()
-        btf.scrollToDest(btf.getEleTop(document.getElementById(decodeURI(target.getAttribute('href')).replace('#', ''))), 300)
+        const href = target.getAttribute('href') || ''
+        const anchor = document.getElementById(decodeURI(href).replace('#', ''))
+        if (anchor) {
+          btf.scrollToDest(btf.getEleTop(anchor), 300)
+        } else if (href && href.charAt(0) === '#') {
+          // 标题含特殊字符时锚点 id 可能不匹配，退化为原生跳转，避免 getEleTop(null) 抛错
+          const rawTarget = document.getElementById(href.slice(1))
+          if (rawTarget) btf.scrollToDest(btf.getEleTop(rawTarget), 300)
+          else window.location.hash = href
+        }
         if (window.innerWidth < 900) {
           $cardTocLayout.classList.remove('open')
         }
