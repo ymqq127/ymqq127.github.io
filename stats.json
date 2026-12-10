@@ -1,6 +1,6 @@
 {
-  "site_uv": 362,
-  "site_pv": 981,
+  "site_uv": 364,
+  "site_pv": 983,
   "pages": {
     "/": 403,
     "/about/": 2,
@@ -52,10 +52,10 @@
     "/posts/3f8a2c7d.html": 1,
     "/posts/40996fc6.html": 8,
     "/posts/48a2cced.html": 2,
-    "/posts/4b7e2f9c.html": 1,
+    "/posts/4b7e2f9c.html": 2,
     "/posts/4f471c79.html": 1,
     "/posts/5170aa46.html": 1,
-    "/posts/56950e97.html": 64,
+    "/posts/56950e97.html": 65,
     "/posts/5921c594.html": 3,
     "/posts/5d9f2e8a.html": 1,
     "/posts/67e86a86.html": 8,
@@ -215,8 +215,8 @@
   "keywords": {},
   "geo": {
     "HK": 11,
-    "JP": 3,
-    "US": 4
+    "JP": 4,
+    "US": 5
   },
-  "updated": "2026-12-10T07:19:59.523Z"
+  "updated": "2026-12-10T12:55:52.655Z"
 }
