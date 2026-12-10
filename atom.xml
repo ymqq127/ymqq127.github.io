@@ -10,7 +10,26 @@
   <rights>All rights reserved 2026, Li_Myu</rights>
   <subtitle>菠萝海存诗录</subtitle>
   <title>花与玻璃的旅人</title>
-  <updated>2026-12-10T05:20:09.570Z</updated>
+  <updated>2026-12-10T08:16:20.445Z</updated>
+  <entry>
+    <author>
+      <name>Li_Myu</name>
+    </author>
+    <category term="其他BL游戏" scheme="https://ymqq127.github.io/categories/%E5%85%B6%E4%BB%96BL%E6%B8%B8%E6%88%8F/"/>
+    <category term="机翻" scheme="https://ymqq127.github.io/tags/%E6%9C%BA%E7%BF%BB/"/>
+    <category term="手机运行" scheme="https://ymqq127.github.io/tags/%E6%89%8B%E6%9C%BA%E8%BF%90%E8%A1%8C/"/>
+    <category term="模拟器" scheme="https://ymqq127.github.io/tags/%E6%A8%A1%E6%8B%9F%E5%99%A8/"/>
+    <category term="沉默的法则" scheme="https://ymqq127.github.io/tags/%E6%B2%89%E9%BB%98%E7%9A%84%E6%B3%95%E5%88%99/"/>
+    <content>
+      <![CDATA[<blockquote><p>本教程教大家在手机上通过 winlator 模拟器 + PPSSPP + Luna 翻译器啃机翻玩《沉默的法则 戒》（オメルタ 沈黙の掟 THE LEGACY）。</p></blockquote><p><img src="/img/omerta-jie/image1.webp" alt="游戏截图"><br><img src="/img/omerta-jie/image2.webp" alt="游戏截图"><br><img src="/img/omerta-jie/image3.webp" alt="游戏截图"></p><h2 id="一、准备工作"><a href="#一、准备工作" class="headerlink" title="一、准备工作"></a>一、准备工作</h2><ol><li><p>此教程需要 winlator 模拟器、PSP 模拟器（PC 版）、Luna 翻译器。</p></li><li><p>在手机文件管理里面新建一个 Exagear 文件夹，将沉默的法则戒、PSP 模拟器、Luna 翻译器都放进去并解压好。</p></li></ol><h2 id="二、编辑容器"><a href="#二、编辑容器" class="headerlink" title="二、编辑容器"></a>二、编辑容器</h2><ol start="3"><li>打开 winlator 模拟器开始编辑容器：Win 版本选 9.13 那个，显卡驱动根据自己手机的处理器选择，图形加速选 WinD3D 或者 VKD3D，Box64 选推荐，启动选项选正常。</li></ol><p><img src="/img/omerta-jie/image4.webp" alt="编辑容器 - 基础设置"><br><img src="/img/omerta-jie/image5.webp" alt="编辑容器 - 高级设置"></p><h2 id="三、载入游戏"><a href="#三、载入游戏" class="headerlink" title="三、载入游戏"></a>三、载入游戏</h2><ol start="4"><li>容器设置好之后进入 winlator 模拟器，双击 E 盘，找到 PSP 模拟器，双击 PPSSPPWindows（PC 版的 PSP 模拟器）。</li></ol><p><img src="/img/omerta-jie/image6.webp" alt="进入 E 盘找到 PSP 模拟器"></p><ol start="5"><li>点击载入新游戏。</li></ol><p><img src="/img/omerta-jie/image7.webp" alt="PPSSPP 载入新游戏"></p><ol start="6"><li>载入游戏之后会进入 P1 这个画面，点击一下屏幕中间会出现 P2，把箭头移动到右下角的 ❌ 点击一下。</li></ol><p><img src="/img/omerta-jie/image8.webp" alt="载入游戏后的画面 P1"><br><img src="/img/omerta-jie/image9.webp" alt="调出虚拟按键 P2"></p><h2 id="四、开始游戏"><a href="#四、开始游戏" class="headerlink" title="四、开始游戏"></a>四、开始游戏</h2><ol start="7"><li>进入游戏后点击右下角的圆圈开始游戏，屏幕上方中间的三条杠是设置。</li></ol><p><img src="/img/omerta-jie/image10.webp" alt="游戏启动画面"><br><img src="/img/omerta-jie/image11.webp" alt="屏幕上方中间的三条杠是设置"></p><ol start="8"><li>点设置那里可以设置屏幕大小，也可以存读档。</li></ol><p><img src="/img/omerta-jie/image12.webp" alt="图像设置 - 全屏幕"><br><img src="/img/omerta-jie/image13.webp" alt="存读档界面"></p><ol start="9"><li>取消全屏幕之后缩小窗口，点击 luna 进行游戏，打开翻译源就可以玩了。</li></ol><p><img src="/img/omerta-jie/image14.webp" alt="游戏对话画面"><br><img src="/img/omerta-jie/image15.webp" alt="打开翻译源后的效果"></p><h2 id="🔗-相关阅读"><a href="#🔗-相关阅读" class="headerlink" title="🔗 相关阅读"></a>🔗 相关阅读</h2><ul><li><a href="/posts/67e86a86.html">［CN］沉默的法则FD手机运行教程</a></li><li><a href="/posts/131fd887.html">手机啃机翻玩咎狗の血True Blood教程</a></li><li><a href="/posts/56950e97.html">AVG资源汇总指路站（文游+单机+工具）</a></li></ul>]]>
+    </content>
+    <id>https://ymqq127.github.io/posts/8be5eafc.html</id>
+    <link href="https://ymqq127.github.io/posts/8be5eafc.html"/>
+    <published>2026-12-10T08:15:00.000Z</published>
+    <summary>手机通过 winlator 模拟器 + PPSSPP + Luna 翻译器啃机翻玩《沉默的法则 戒》（オメルタ 沈黙の掟 THE LEGACY）的图文教程，含容器配置、载入游戏与翻译源设置。</summary>
+    <title>手机啃机翻玩沉默的法则戒教程</title>
+    <updated>2026-12-10T08:16:20.445Z</updated>
+  </entry>
   <entry>
     <author>
       <name>Li_Myu</name>
@@ -26,7 +45,7 @@
     <published>2026-12-01T11:00:00.000Z</published>
     <summary>BLG 菠萝干吧 2.0 入吧指南：吧务告示、月笺/魔曰等密语的使用说明、战略据点与避雷名单、简规、辩诬，以及为什么一直请大家关注本吧。</summary>
     <title>【入吧必看】向导告示2.0——绝赞菠萝干精致餐具+用餐指南</title>
-    <updated>2026-12-10T05:20:09.570Z</updated>
+    <updated>2026-12-10T08:16:20.443Z</updated>
   </entry>
   <entry>
     <author>
@@ -46,7 +65,7 @@
       <![CDATA[PSV 版 DMMd re:code 新增 CG 鉴赏与版本说明：re:code 介绍、价格参考、性价比评估，以及红雀、敏克、库利亚、莲、V&T、水纪线与全通关彩蛋的新增 CG 图集。]]>
     </summary>
     <title>【资源+鉴赏】PSV版DMMd re：code 新增CG鉴赏</title>
-    <updated>2026-12-10T05:20:09.571Z</updated>
+    <updated>2026-12-10T08:16:20.445Z</updated>
   </entry>
   <entry>
     <author>
@@ -64,7 +83,7 @@
     <published>2026-12-01T09:00:00.000Z</published>
     <summary>Steam 与 JASTUSA 搜不到 N+C 社作品的原因与直达方式：JAST/Steam 作品列表与直达链接、平台语言说明、Steam 版和 JAST 一体版的区别与性价比，并汇总入正、补丁、下载、攻略、运行等教程索引。</summary>
     <title>【解疑】关于在Steam与JASTUSA官网搜索不到Nitro+CHiRAL社的作品</title>
-    <updated>2026-12-10T05:20:09.571Z</updated>
+    <updated>2026-12-10T08:16:20.444Z</updated>
   </entry>
   <entry>
     <author>
@@ -82,7 +101,7 @@
     <published>2026-12-01T08:00:00.000Z</published>
     <summary>DMMd 本篇 DLC 补丁与 fd 的关系说明：fd 是独立作品而不是本篇补丁、JAST 的 dlc 只补 Steam 阉割的剧情与 CG；附 fd 内容简介、水纪线与 re:code 的关系、系列入坑顺序推荐与入正提醒。</summary>
     <title>【解疑】关于DMMd本篇dlc补丁、fd、入坑顺序的强调说明</title>
-    <updated>2026-12-10T05:20:09.571Z</updated>
+    <updated>2026-12-10T08:16:20.444Z</updated>
   </entry>
   <entry>
     <author>
@@ -99,7 +118,7 @@
     <published>2026-12-01T07:30:00.000Z</published>
     <summary>sweet pool（甜池子/甜池）全版本通用攻略：6 个结局达成条件、本能/理性的红蓝选项机制、哲雄/睦/善弥三条路线的逐项选择表、隐藏结局「失忆」的开启条件，附注释版攻略图与基础操作指南。</summary>
     <title>【攻略+指南】sweet pool（甜池子/甜池）通用攻略、游戏指南</title>
-    <updated>2026-12-10T05:20:09.570Z</updated>
+    <updated>2026-12-10T08:16:20.444Z</updated>
   </entry>
   <entry>
     <author>
@@ -115,7 +134,7 @@
     <published>2026-11-30T04:00:00.000Z</published>
     <summary>花璃匣收录的 BL 游戏戏单，点击游戏名展开查看原文标题、中文标题、社团、简介与图片。</summary>
     <title>花璃戏单</title>
-    <updated>2026-12-10T05:20:09.573Z</updated>
+    <updated>2026-12-10T08:16:20.446Z</updated>
   </entry>
   <entry>
     <author>
@@ -132,7 +151,7 @@
     <published>2026-11-26T15:40:00.000Z</published>
     <summary>个人收藏的 AVG（视觉小说）常用网站：VNDB、月幕 Galgame、批评空间、Bangumi 等资料站， 以及 Steam、DLsite、JASTUSA、Getchu 等购买渠道，附每站用途说明。</summary>
     <title>【资源】AVG游戏个人常用网站汇总</title>
-    <updated>2026-12-10T05:20:09.572Z</updated>
+    <updated>2026-12-10T08:16:20.445Z</updated>
   </entry>
   <entry>
     <author>
@@ -150,7 +169,7 @@
     <published>2026-11-23T13:30:00.000Z</published>
     <summary>整理自贴吧的 sweet pool（甜池子）手机版运行教程，用 ONS 模拟器在安卓手机上游玩移植版，附资源、解压密码、补档地址与常见问题解答。</summary>
     <title>用手机游玩甜池子！</title>
-    <updated>2026-12-10T05:20:09.573Z</updated>
+    <updated>2026-12-10T08:16:20.446Z</updated>
   </entry>
   <entry>
     <author>
@@ -168,7 +187,7 @@
     <published>2026-11-23T13:25:00.000Z</published>
     <summary>从一则 DLsite 正版 DMMd 密钥认证失败的求助帖整理，记录从排查安装档、网络、驱动到定位 Win11 24H2 版本认证问题的完整过程，附官方公告的更新补丁解决方案。</summary>
     <title>【教程】DLsite正版游戏密钥认证失败排查与解决·Win11 24H2</title>
-    <updated>2026-12-10T05:20:09.571Z</updated>
+    <updated>2026-12-10T08:16:20.444Z</updated>
   </entry>
   <entry>
     <author>
@@ -186,7 +205,7 @@
     <published>2026-11-23T13:15:00.000Z</published>
     <summary>在安卓手机上用 ExaGear、winlator 运行咎狗之血古早简中汉化版的完整教程，涵盖模拟器、台版繁中、攻略与免责声明，并附常见问答。</summary>
     <title>【资源】咎狗之血手机版★汉化简体中文旧版本</title>
-    <updated>2026-12-10T05:20:09.572Z</updated>
+    <updated>2026-12-10T08:16:20.445Z</updated>
   </entry>
   <entry>
     <author>
@@ -206,7 +225,7 @@
     <title>
       <![CDATA[【资源】JASTUSA&Steam&杂物·咎狗入正翻译资料向导]]>
     </title>
-    <updated>2026-12-10T05:20:09.572Z</updated>
+    <updated>2026-12-10T08:16:20.445Z</updated>
   </entry>
   <entry>
     <author>
@@ -224,7 +243,7 @@
     <published>2026-11-23T12:45:00.000Z</published>
     <summary>DMMd（戏剧性谋杀）吧务组整理的手机版 ONS 移植版指路：下载与模拟器教程传送、用爱发电的移植说明、立绘缺失与专属攻略提醒、没有手机版续篇 fd 的澄清，以及 ExaGear 运行电脑版完整篇的替代方案。</summary>
     <title>【游戏教程】DMMd手机版_戏剧性谋杀手机版·ONS移植版</title>
-    <updated>2026-12-10T05:20:09.571Z</updated>
+    <updated>2026-12-10T08:16:20.444Z</updated>
   </entry>
   <entry>
     <author>
@@ -242,7 +261,7 @@
     <published>2026-11-23T11:20:00.000Z</published>
     <summary>针对 MacOS Big Sur 及更新系统，用 Parallels Desktop 模拟器（双机共屏的「win 模拟器」）安装 Windows 并运行 SLDM、DMMd 等游戏的亲测教程，含 PD 与 Win10 安装、联网/激活/运行报错的问题汇总，以及楼中楼里吧友补充的下载、M1 兼容与终端命令解决方案。</summary>
     <title>【游戏】MacOS Big Sur版模拟器安装游玩教程</title>
-    <updated>2026-12-10T05:20:09.571Z</updated>
+    <updated>2026-12-10T08:16:20.444Z</updated>
   </entry>
   <entry>
     <author>
@@ -260,7 +279,7 @@
     <published>2026-11-23T04:50:00.000Z</published>
     <summary>苹果 Mac 电脑运行 DMMd 及其他 Windows 系游戏的集中教程：双系统与虚拟机的对比、四份详细操作教程传送，以及 CrossOver 方案的吧友实测反馈与报错截图。</summary>
     <title>【教程向】苹果电脑Mac OS系统运行DMMd以及类似游戏方法</title>
-    <updated>2026-12-10T05:20:09.571Z</updated>
+    <updated>2026-12-10T08:16:20.444Z</updated>
   </entry>
   <entry>
     <author>
@@ -278,7 +297,7 @@
     <published>2026-11-22T15:10:00.000Z</published>
     <summary>用 ExaGear 模拟器在安卓手机上运行电脑版 DMMd 本篇与续篇 FD，规避 ONS 移植版的立绘缺失； 含模拟器安装、环境创建、声音驱动切换、常见报错答疑与兼容机型说明。</summary>
     <title>【教程】在手机上运行DMMd本篇与续篇·解决立绘问题</title>
-    <updated>2026-12-10T05:20:09.571Z</updated>
+    <updated>2026-12-10T08:16:20.444Z</updated>
   </entry>
   <entry>
     <author>
@@ -296,7 +315,7 @@
     <published>2026-11-22T14:30:00.000Z</published>
     <summary>DMMd（戏剧性谋杀）吧务组与吧友共建的全系列综合索引：游戏、动漫、攻略答疑、教程、CG 图集、 公式书壁纸、特典抓马、Steam/JAST 入正、PSV/NS re:code、生日资源等分门别类，按楼直达。</summary>
     <title>【汇总】DMMd全系列资源·教程·攻略综合索引</title>
-    <updated>2026-12-10T05:20:09.571Z</updated>
+    <updated>2026-12-10T08:16:20.444Z</updated>
   </entry>
   <entry>
     <author>
@@ -314,7 +333,7 @@
     <published>2026-11-14T09:00:00.000Z</published>
     <summary>汇总日系DVD/CD通用（专用）播放器工具合集：CyberLink PowerDVD ultra、完美解码·PotPlayer、MPC-BE，附正版官网与资源下载链接。</summary>
     <title>【资源·工具】日系DVDCD通用工具『（专用）播放器』合集</title>
-    <updated>2026-12-10T05:20:09.572Z</updated>
+    <updated>2026-12-10T08:16:20.445Z</updated>
   </entry>
   <entry>
     <author>
@@ -332,7 +351,7 @@
     <published>2026-11-14T09:00:00.000Z</published>
     <summary>win11下咎狗之血存档卡死的解决方案：使用VMware虚拟机安装WindowsXP系统运行游戏，附详细安装步骤与注意事项。</summary>
     <title>在win11游玩咎狗之血！</title>
-    <updated>2026-12-10T05:20:09.572Z</updated>
+    <updated>2026-12-10T08:16:20.445Z</updated>
   </entry>
   <entry>
     <author>
@@ -350,24 +369,6 @@
     <published>2026-11-14T08:00:00.000Z</published>
     <summary>苹果Mac电脑可用的免费解压软件Unarchiver直装版本分享。所有正版游戏安装包、各类资源都需解压后再安装运行，请勿不解压直接预览使用。</summary>
     <title>【资源·工具】解压软件 苹果电脑 Mac-Unarchiver</title>
-    <updated>2026-12-10T05:20:09.570Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>Li_Myu</name>
-    </author>
-    <category term="工具与系统" scheme="https://ymqq127.github.io/categories/%E5%B7%A5%E5%85%B7%E4%B8%8E%E7%B3%BB%E7%BB%9F/"/>
-    <category term="工具" scheme="https://ymqq127.github.io/tags/%E5%B7%A5%E5%85%B7/"/>
-    <category term="资源汇总" scheme="https://ymqq127.github.io/tags/%E8%B5%84%E6%BA%90%E6%B1%87%E6%80%BB/"/>
-    <category term="虚拟光驱" scheme="https://ymqq127.github.io/tags/%E8%99%9A%E6%8B%9F%E5%85%89%E9%A9%B1/"/>
-    <content>
-      <![CDATA[<p><img src="/img/virtual-drive-collection/image1.webp"></p><p>💿 nc社游戏&#x2F;衍生目前没有需要用到虚拟光驱的，但因为这几天在完善工具库，也顺便把虚拟光驱补一下，同类型的文字冒险类游戏可通用。</p><p>❓ 安装使用遇到的问题请自行善用搜索，详细教程可直接按照所下的『软件名称』百度搜索”xxx怎么使用”；若下载的虚拟光驱不可用&#x2F;不好用请自行更换别的软件，其他分享均见工具汇总，也可自行搜索其他的软件尝试安装使用。</p><p>⚠️ 有能力提倡支持正版，订购正版软件。</p><p>🛠️ 最后附N+C一类的文字冒险游戏（及其衍生物料）可通用实用工具汇总：<a href="https://tieba.baidu.com/p/10264966607">【资源·工具】DMMd等文字冒险游戏·…</a></p><h2 id="💿-①【UltraISO】"><a href="#💿-①【UltraISO】" class="headerlink" title="💿 ①【UltraISO】"></a>💿 ①【UltraISO】</h2><p>我本人一直使用的这一款，个人比较习惯这个；可以一直「试用」；有能力的吧友也欢迎自行订购正版软件。</p><p>🔺 正版订购：<a href="https://www.ultraiso.net/goumai.html">https://www.ultraiso.net/goumai.html</a></p><p>🔻 资源下载①：<a href="http://t.cn/AXY9PBm6">http://t.cn/AXY9PBm6</a></p><p>🔻 资源下载②：<a href="https://pan.baidu.com/s/1VAj4Z-_zkWiJcYkzo_Q4_A">https://pan.baidu.com/s/1VAj4Z-_zkWiJcYkzo_Q4_A</a>（提取码：q54g）</p><h2 id="💿-②【PowerISO】"><a href="#💿-②【PowerISO】" class="headerlink" title="💿 ②【PowerISO】"></a>💿 ②【PowerISO】</h2><p>🔺 正版订购：<a href="https://www.poweriso.com/cn/order.htm">https://www.poweriso.com/cn/order.htm</a></p><p>🔻 资源下载：<a href="http://t.cn/AXY9P1jj">http://t.cn/AXY9P1jj</a></p><h2 id="💿-③【Daemon-Tools-Lite】"><a href="#💿-③【Daemon-Tools-Lite】" class="headerlink" title="💿 ③【Daemon Tools Lite】"></a>💿 ③【Daemon Tools Lite】</h2><p>🔺 正版订购：<a href="https://www.daemon-tools.cc/chn/home">https://www.daemon-tools.cc/chn/home</a></p><p>🔻 资源下载①：<a href="https://pan.quark.cn/s/a8f5d63e503d">https://pan.quark.cn/s/a8f5d63e503d</a></p><p>🔻 资源下载②：<a href="https://pan.xunlei.com/s/VONu9TG9ZhLCazl8gkDsWSzqA1?pwd=zphz">https://pan.xunlei.com/s/VONu9TG9ZhLCazl8gkDsWSzqA1?pwd=zphz</a></p><p>🔻 资源下载③：<a href="https://pan.baidu.com/s/1xcEAlvYRyPFJAdXdjHaqww?pwd=2wn5">https://pan.baidu.com/s/1xcEAlvYRyPFJAdXdjHaqww?pwd=2wn5</a></p><h2 id="💿-④【PortableWinCDEmu】"><a href="#💿-④【PortableWinCDEmu】" class="headerlink" title="💿 ④【PortableWinCDEmu】"></a>💿 ④【PortableWinCDEmu】</h2><p>🔺 正版订购：<a href="https://portableapps.com/">https://portableapps.com/</a></p><p>🔻 资源下载：<a href="http://t.cn/AXY9hw0W">http://t.cn/AXY9hw0W</a></p><h2 id="💿-⑤【DAEMON-Tools-Ultra】"><a href="#💿-⑤【DAEMON-Tools-Ultra】" class="headerlink" title="💿 ⑤【DAEMON Tools Ultra】"></a>💿 ⑤【DAEMON Tools Ultra】</h2><p>⚠️ 此款工具需注意版本（部分版本含有病毒）：<a href="https://tieba.baidu.com/p/10694152649">https://tieba.baidu.com/p/10694152649</a></p><p>🔺 正版订购：<a href="https://www.daemon-tools.cc/chn/products/dtultra">https://www.daemon-tools.cc/chn/products/dtultra</a></p><p>🔻 资源下载：<a href="https://www.aiweibk.com/288111.html">https://www.aiweibk.com/288111.html</a></p><h2 id="🔗-相关阅读"><a href="#🔗-相关阅读" class="headerlink" title="🔗 相关阅读"></a>🔗 相关阅读</h2><ul><li><a href="/posts/4b7e2f9c.html">【资源·工具】虚拟光驱· DAEMON Tools Ultra</a></li><li><a href="/posts/9d4e2b7f.html">【资源·工具】虚拟光驱· Daemon Tools Lite</a></li><li><a href="/posts/a3f5c8e1.html">【资源·工具】虚拟光驱· PortableWinCDEmu</a></li><li><a href="/posts/0a6a8068.html">【资源·工具】虚拟光驱· UltraISO</a></li></ul>]]>
-    </content>
-    <id>https://ymqq127.github.io/posts/4f471c79.html</id>
-    <link href="https://ymqq127.github.io/posts/4f471c79.html"/>
-    <published>2026-11-14T08:00:00.000Z</published>
-    <summary>汇总AVG/ADV文字冒险类游戏通用的虚拟光驱工具合集：UltraISO、PowerISO、Daemon Tools Lite、PortableWinCDEmu、DAEMON Tools Ultra，附正版订购与资源下载链接。</summary>
-    <title>【资源·工具】AVGADV通用工具『虚拟光驱』合集</title>
-    <updated>2026-12-10T05:20:09.572Z</updated>
+    <updated>2026-12-10T08:16:20.442Z</updated>
   </entry>
 </feed>
