@@ -1,6 +1,6 @@
 {
-  "site_uv": 364,
-  "site_pv": 983,
+  "site_uv": 366,
+  "site_pv": 985,
   "pages": {
     "/": 403,
     "/about/": 2,
@@ -34,7 +34,7 @@
     "/page/8/": 1,
     "/posts/02c24c07.html": 3,
     "/posts/0a6a8068.html": 1,
-    "/posts/10615ddc.html": 3,
+    "/posts/10615ddc.html": 4,
     "/posts/128bde77.html": 1,
     "/posts/128ef5d7.html": 13,
     "/posts/131fd887.html": 3,
@@ -78,7 +78,7 @@
     "/posts/a558fd43.html": 1,
     "/posts/a9a31d71.html": 7,
     "/posts/aadb6cd3.html": 4,
-    "/posts/ad566b12.html": 1,
+    "/posts/ad566b12.html": 2,
     "/posts/ae5642aa.html": 5,
     "/posts/aea85ce9.html": 7,
     "/posts/b4ed21f4.html": 3,
@@ -208,6 +208,7 @@
     "/tags/sweet-pool/": 1
   },
   "domains": {
+    "google.com": 1,
     "tongji.baidu.com": 3,
     "ymqq127-github-ob43xlnqv-limyu.vercel.app": 1,
     "ymqq127-github-oww7k4vxh-limyu.vercel.app": 1
@@ -216,7 +217,7 @@
   "geo": {
     "HK": 11,
     "JP": 4,
-    "US": 5
+    "US": 7
   },
-  "updated": "2026-12-10T12:55:52.655Z"
+  "updated": "2026-12-11T08:51:10.859Z"
 }
