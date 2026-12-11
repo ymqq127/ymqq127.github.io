@@ -10,7 +10,26 @@
   <rights>All rights reserved 2026, Li_Myu</rights>
   <subtitle>菠萝海存诗录</subtitle>
   <title>花与玻璃的旅人</title>
-  <updated>2026-12-11T13:11:35.930Z</updated>
+  <updated>2026-12-11T14:28:13.618Z</updated>
+  <entry>
+    <author>
+      <name>Li_Myu</name>
+    </author>
+    <category term="其他BL游戏" scheme="https://ymqq127.github.io/categories/%E5%85%B6%E4%BB%96BL%E6%B8%B8%E6%88%8F/"/>
+    <category term="手机运行" scheme="https://ymqq127.github.io/tags/%E6%89%8B%E6%9C%BA%E8%BF%90%E8%A1%8C/"/>
+    <category term="模拟器" scheme="https://ymqq127.github.io/tags/%E6%A8%A1%E6%8B%9F%E5%99%A8/"/>
+    <category term="沉默的法则" scheme="https://ymqq127.github.io/tags/%E6%B2%89%E9%BB%98%E7%9A%84%E6%B3%95%E5%88%99/"/>
+    <category term="破解补丁" scheme="https://ymqq127.github.io/tags/%E7%A0%B4%E8%A7%A3%E8%A1%A5%E4%B8%81/"/>
+    <content>
+      <![CDATA[<blockquote><p>《オメルタ CODE：TY》破解补丁运行教程。电脑端直接双击输入密码即可；模拟器端需要先用启动密码命名文件夹，再在模拟器里重命名复制、粘贴密码。</p></blockquote><p><img src="/img/omerta-code-ty/image1.webp" alt="オメルタ CODE：TY"></p><h2 id="一、两种运行方式"><a href="#一、两种运行方式" class="headerlink" title="一、两种运行方式"></a>一、两种运行方式</h2><ol><li><p>如果你是电脑运行，只需要双击破解补丁输入密码运行就可以了。</p></li><li><p>如果是模拟器运行，需要在手机文件管理里面新建一个文件夹，重命名为破解补丁的启动密码，楼主这里是直接在游戏目录下新建了一个文件夹。</p></li></ol><p><img src="/img/omerta-code-ty/image2.webp" alt="手机文件管理中以启动密码命名的文件夹"></p><h2 id="二、模拟器里重命名并复制"><a href="#二、模拟器里重命名并复制" class="headerlink" title="二、模拟器里重命名并复制"></a>二、模拟器里重命名并复制</h2><ol start="3"><li>进入模拟器之后选中密码的文件夹，点重命名，点全选，再点复制。</li></ol><p><img src="/img/omerta-code-ty/image3.webp" alt="模拟器内选中文件夹点重命名"></p><p><img src="/img/omerta-code-ty/image4.webp" alt="点全选"></p><p><img src="/img/omerta-code-ty/image5.webp" alt="点复制"></p><h2 id="三、运行破解补丁并粘贴密码"><a href="#三、运行破解补丁并粘贴密码" class="headerlink" title="三、运行破解补丁并粘贴密码"></a>三、运行破解补丁并粘贴密码</h2><ol start="4"><li>然后运行破解补丁的启动程序，点手机返回键调出手机键盘，点编辑，粘贴。</li></ol><p><img src="/img/omerta-code-ty/image6.webp" alt="运行破解补丁启动程序"></p><p><img src="/img/omerta-code-ty/image7.webp" alt="调出手机键盘点编辑粘贴密码"></p><h2 id="四、开始游戏"><a href="#四、开始游戏" class="headerlink" title="四、开始游戏"></a>四、开始游戏</h2><ol start="5"><li>然后就能运行游戏了。</li></ol><p><img src="/img/omerta-code-ty/image8.webp" alt="解密成功，开始运行游戏"></p><h2 id="🔗-相关阅读"><a href="#🔗-相关阅读" class="headerlink" title="🔗 相关阅读"></a>🔗 相关阅读</h2><ul><li><a href="/posts/8be5eafc.html">手机啃机翻玩沉默的法则戒教程</a></li><li><a href="/posts/67e86a86.html">［CN］沉默的法则FD手机运行教程</a></li><li><a href="/posts/131fd887.html">手机啃机翻玩咎狗の血True Blood教程</a></li><li><a href="/posts/56950e97.html">AVG资源汇总指路站（文游+单机+工具）</a></li></ul>]]>
+    </content>
+    <id>https://ymqq127.github.io/posts/d0fee1c1.html</id>
+    <link href="https://ymqq127.github.io/posts/d0fee1c1.html"/>
+    <published>2026-12-11T14:30:00.000Z</published>
+    <summary>《オメルタ CODE：TY》破解补丁的运行教程，分别说明电脑与模拟器（Winlator）两种环境下的使用方法，含以密码命名文件夹、模拟器内重命名复制、调出手机键盘粘贴密码的完整图文步骤。</summary>
+    <title>オメルタ CODE：TY破解补丁运行教程</title>
+    <updated>2026-12-11T14:28:13.618Z</updated>
+  </entry>
   <entry>
     <author>
       <name>Li_Myu</name>
@@ -28,7 +47,7 @@
     <published>2026-12-10T08:15:00.000Z</published>
     <summary>手机通过 winlator 模拟器 + PPSSPP + Luna 翻译器啃机翻玩《沉默的法则 戒》（オメルタ 沈黙の掟 THE LEGACY）的图文教程，含容器配置、载入游戏与翻译源设置。</summary>
     <title>手机啃机翻玩沉默的法则戒教程</title>
-    <updated>2026-12-11T13:11:35.930Z</updated>
+    <updated>2026-12-11T14:28:13.618Z</updated>
   </entry>
   <entry>
     <author>
@@ -45,7 +64,7 @@
     <published>2026-12-01T11:00:00.000Z</published>
     <summary>BLG 菠萝干吧 2.0 入吧指南：吧务告示、月笺/魔曰等密语的使用说明、战略据点与避雷名单、简规、辩诬，以及为什么一直请大家关注本吧。</summary>
     <title>【入吧必看】向导告示2.0——绝赞菠萝干精致餐具+用餐指南</title>
-    <updated>2026-12-11T13:11:35.928Z</updated>
+    <updated>2026-12-11T14:28:13.617Z</updated>
   </entry>
   <entry>
     <author>
@@ -65,7 +84,7 @@
       <![CDATA[PSV 版 DMMd re:code 新增 CG 鉴赏与版本说明：re:code 介绍、价格参考、性价比评估，以及红雀、敏克、库利亚、莲、V&T、水纪线与全通关彩蛋的新增 CG 图集。]]>
     </summary>
     <title>【资源+鉴赏】PSV版DMMd re：code 新增CG鉴赏</title>
-    <updated>2026-12-11T13:11:35.929Z</updated>
+    <updated>2026-12-11T14:28:13.618Z</updated>
   </entry>
   <entry>
     <author>
@@ -83,7 +102,7 @@
     <published>2026-12-01T09:00:00.000Z</published>
     <summary>Steam 与 JASTUSA 搜不到 N+C 社作品的原因与直达方式：JAST/Steam 作品列表与直达链接、平台语言说明、Steam 版和 JAST 一体版的区别与性价比，并汇总入正、补丁、下载、攻略、运行等教程索引。</summary>
     <title>【解疑】关于在Steam与JASTUSA官网搜索不到Nitro+CHiRAL社的作品</title>
-    <updated>2026-12-11T13:11:35.929Z</updated>
+    <updated>2026-12-11T14:28:13.618Z</updated>
   </entry>
   <entry>
     <author>
@@ -101,7 +120,7 @@
     <published>2026-12-01T08:00:00.000Z</published>
     <summary>DMMd 本篇 DLC 补丁与 fd 的关系说明：fd 是独立作品而不是本篇补丁、JAST 的 dlc 只补 Steam 阉割的剧情与 CG；附 fd 内容简介、水纪线与 re:code 的关系、系列入坑顺序推荐与入正提醒。</summary>
     <title>【解疑】关于DMMd本篇dlc补丁、fd、入坑顺序的强调说明</title>
-    <updated>2026-12-11T13:11:35.929Z</updated>
+    <updated>2026-12-11T14:28:13.618Z</updated>
   </entry>
   <entry>
     <author>
@@ -118,7 +137,7 @@
     <published>2026-12-01T07:30:00.000Z</published>
     <summary>sweet pool（甜池子/甜池）全版本通用攻略：6 个结局达成条件、本能/理性的红蓝选项机制、哲雄/睦/善弥三条路线的逐项选择表、隐藏结局「失忆」的开启条件，附注释版攻略图与基础操作指南。</summary>
     <title>【攻略+指南】sweet pool（甜池子/甜池）通用攻略、游戏指南</title>
-    <updated>2026-12-11T13:11:35.929Z</updated>
+    <updated>2026-12-11T14:28:13.617Z</updated>
   </entry>
   <entry>
     <author>
@@ -134,7 +153,7 @@
     <published>2026-11-30T04:00:00.000Z</published>
     <summary>花璃匣收录的 BL 游戏戏单，点击游戏名展开查看原文标题、中文标题、社团、简介与图片。</summary>
     <title>花璃戏单</title>
-    <updated>2026-12-11T13:11:35.930Z</updated>
+    <updated>2026-12-11T14:28:13.619Z</updated>
   </entry>
   <entry>
     <author>
@@ -151,7 +170,7 @@
     <published>2026-11-26T15:40:00.000Z</published>
     <summary>个人收藏的 AVG（视觉小说）常用网站：VNDB、月幕 Galgame、批评空间、Bangumi 等资料站， 以及 Steam、DLsite、JASTUSA、Getchu 等购买渠道，附每站用途说明。</summary>
     <title>【资源】AVG游戏个人常用网站汇总</title>
-    <updated>2026-12-11T13:11:35.930Z</updated>
+    <updated>2026-12-11T14:28:13.618Z</updated>
   </entry>
   <entry>
     <author>
@@ -169,7 +188,7 @@
     <published>2026-11-23T13:30:00.000Z</published>
     <summary>整理自贴吧的 sweet pool（甜池子）手机版运行教程，用 ONS 模拟器在安卓手机上游玩移植版，附资源、解压密码、补档地址与常见问题解答。</summary>
     <title>用手机游玩甜池子！</title>
-    <updated>2026-12-11T13:11:35.930Z</updated>
+    <updated>2026-12-11T14:28:13.619Z</updated>
   </entry>
   <entry>
     <author>
@@ -187,7 +206,7 @@
     <published>2026-11-23T13:25:00.000Z</published>
     <summary>从一则 DLsite 正版 DMMd 密钥认证失败的求助帖整理，记录从排查安装档、网络、驱动到定位 Win11 24H2 版本认证问题的完整过程，附官方公告的更新补丁解决方案。</summary>
     <title>【教程】DLsite正版游戏密钥认证失败排查与解决·Win11 24H2</title>
-    <updated>2026-12-11T13:11:35.929Z</updated>
+    <updated>2026-12-11T14:28:13.617Z</updated>
   </entry>
   <entry>
     <author>
@@ -205,7 +224,7 @@
     <published>2026-11-23T13:15:00.000Z</published>
     <summary>在安卓手机上用 ExaGear、winlator 运行咎狗之血古早简中汉化版的完整教程，涵盖模拟器、台版繁中、攻略与免责声明，并附常见问答。</summary>
     <title>【资源】咎狗之血手机版★汉化简体中文旧版本</title>
-    <updated>2026-12-11T13:11:35.930Z</updated>
+    <updated>2026-12-11T14:28:13.618Z</updated>
   </entry>
   <entry>
     <author>
@@ -225,7 +244,7 @@
     <title>
       <![CDATA[【资源】JASTUSA&Steam&杂物·咎狗入正翻译资料向导]]>
     </title>
-    <updated>2026-12-11T13:11:35.930Z</updated>
+    <updated>2026-12-11T14:28:13.618Z</updated>
   </entry>
   <entry>
     <author>
@@ -243,7 +262,7 @@
     <published>2026-11-23T12:45:00.000Z</published>
     <summary>DMMd（戏剧性谋杀）吧务组整理的手机版 ONS 移植版指路：下载与模拟器教程传送、用爱发电的移植说明、立绘缺失与专属攻略提醒、没有手机版续篇 fd 的澄清，以及 ExaGear 运行电脑版完整篇的替代方案。</summary>
     <title>【游戏教程】DMMd手机版_戏剧性谋杀手机版·ONS移植版</title>
-    <updated>2026-12-11T13:11:35.929Z</updated>
+    <updated>2026-12-11T14:28:13.618Z</updated>
   </entry>
   <entry>
     <author>
@@ -261,7 +280,7 @@
     <published>2026-11-23T11:20:00.000Z</published>
     <summary>针对 MacOS Big Sur 及更新系统，用 Parallels Desktop 模拟器（双机共屏的「win 模拟器」）安装 Windows 并运行 SLDM、DMMd 等游戏的亲测教程，含 PD 与 Win10 安装、联网/激活/运行报错的问题汇总，以及楼中楼里吧友补充的下载、M1 兼容与终端命令解决方案。</summary>
     <title>【游戏】MacOS Big Sur版模拟器安装游玩教程</title>
-    <updated>2026-12-11T13:11:35.929Z</updated>
+    <updated>2026-12-11T14:28:13.617Z</updated>
   </entry>
   <entry>
     <author>
@@ -279,7 +298,7 @@
     <published>2026-11-23T04:50:00.000Z</published>
     <summary>苹果 Mac 电脑运行 DMMd 及其他 Windows 系游戏的集中教程：双系统与虚拟机的对比、四份详细操作教程传送，以及 CrossOver 方案的吧友实测反馈与报错截图。</summary>
     <title>【教程向】苹果电脑Mac OS系统运行DMMd以及类似游戏方法</title>
-    <updated>2026-12-11T13:11:35.929Z</updated>
+    <updated>2026-12-11T14:28:13.617Z</updated>
   </entry>
   <entry>
     <author>
@@ -297,7 +316,7 @@
     <published>2026-11-22T15:10:00.000Z</published>
     <summary>用 ExaGear 模拟器在安卓手机上运行电脑版 DMMd 本篇与续篇 FD，规避 ONS 移植版的立绘缺失； 含模拟器安装、环境创建、声音驱动切换、常见报错答疑与兼容机型说明。</summary>
     <title>【教程】在手机上运行DMMd本篇与续篇·解决立绘问题</title>
-    <updated>2026-12-11T13:11:35.929Z</updated>
+    <updated>2026-12-11T14:28:13.617Z</updated>
   </entry>
   <entry>
     <author>
@@ -315,7 +334,7 @@
     <published>2026-11-22T14:30:00.000Z</published>
     <summary>DMMd（戏剧性谋杀）吧务组与吧友共建的全系列综合索引：游戏、动漫、攻略答疑、教程、CG 图集、 公式书壁纸、特典抓马、Steam/JAST 入正、PSV/NS re:code、生日资源等分门别类，按楼直达。</summary>
     <title>【汇总】DMMd全系列资源·教程·攻略综合索引</title>
-    <updated>2026-12-11T13:11:35.929Z</updated>
+    <updated>2026-12-11T14:28:13.617Z</updated>
   </entry>
   <entry>
     <author>
@@ -333,7 +352,7 @@
     <published>2026-11-14T09:00:00.000Z</published>
     <summary>汇总日系DVD/CD通用（专用）播放器工具合集：CyberLink PowerDVD ultra、完美解码·PotPlayer、MPC-BE，附正版官网与资源下载链接。</summary>
     <title>【资源·工具】日系DVDCD通用工具『（专用）播放器』合集</title>
-    <updated>2026-12-11T13:11:35.930Z</updated>
+    <updated>2026-12-11T14:28:13.618Z</updated>
   </entry>
   <entry>
     <author>
@@ -351,24 +370,6 @@
     <published>2026-11-14T09:00:00.000Z</published>
     <summary>win11下咎狗之血存档卡死的解决方案：使用VMware虚拟机安装WindowsXP系统运行游戏，附详细安装步骤与注意事项。</summary>
     <title>在win11游玩咎狗之血！</title>
-    <updated>2026-12-11T13:11:35.930Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>Li_Myu</name>
-    </author>
-    <category term="工具与系统" scheme="https://ymqq127.github.io/categories/%E5%B7%A5%E5%85%B7%E4%B8%8E%E7%B3%BB%E7%BB%9F/"/>
-    <category term="工具" scheme="https://ymqq127.github.io/tags/%E5%B7%A5%E5%85%B7/"/>
-    <category term="解压" scheme="https://ymqq127.github.io/tags/%E8%A7%A3%E5%8E%8B/"/>
-    <category term="MacOS" scheme="https://ymqq127.github.io/tags/MacOS/"/>
-    <content>
-      <![CDATA[<p><img src="/img/mac-unarchiver/image1.webp" alt="封面图"></p><p>本文整理自贴吧帖子 <a href="https://tieba.baidu.com/p/10260983899">【资源·工具】解压软件 苹果电脑 Mac-Unarchiver</a>（原作者：L默伯）。</p><p>🔴所有正版游戏安装包也好、各类资源也好，都需【解压】后再安装&#x2F;运行&#x2F;使用-请勿不解压就直接预览使用‼️否则程序类的很大概率会出现各类bug&#x2F;报错‼️</p><p>🔴苹果Mac电脑各种东西都比win系统电脑更麻烦些，运行类似的文字冒险游戏请先参考：【教程】Steam版正版DMMd本篇·…（链接：<a href="https://tieba.baidu.com/p/7418503602">https://tieba.baidu.com/p/7418503602</a>）<br>（↑主要看主楼的传送与2楼楼中楼的补充）</p><p>🔴本帖将复制搬运苹果电脑可用的免费解压软件Unarchiver直装版本，各位也可自行寻找安装包资源，或使用别的专用解压软件——有能力请支持正版</p><h2 id="Download"><a href="#Download" class="headerlink" title="Download"></a>Download</h2><p>🛠️下载+教程：<a href="https://mp.weixin.qq.com/s/cFUDqrXqEUGfSsUPT7X2gw">https://mp.weixin.qq.com/s/cFUDqrXqEUGfSsUPT7X2gw</a></p><h2 id="注意事项"><a href="#注意事项" class="headerlink" title="注意事项"></a>注意事项</h2><p>✅相关教程、解疑等等都请直接自行百度<br>❓主楼的链接失效不补，若失效了有空的话会重新抓取&#x2F;搬运—各类论坛&#x2F;g💤h都有很多分享，也可自行寻找。</p><h2 id="🔗-相关阅读"><a href="#🔗-相关阅读" class="headerlink" title="🔗 相关阅读"></a>🔗 相关阅读</h2><ul><li><a href="/posts/02c24c07.html">【资源·工具】解压软件 7-Zip FreeDownload</a></li><li><a href="/posts/b4ed21f4.html">关于压缩包及游戏安装那些事</a></li><li><a href="/posts/aea85ce9.html">【教程向】苹果电脑Mac OS系统运行DMMd以及类似游戏方法</a></li></ul>]]>
-    </content>
-    <id>https://ymqq127.github.io/posts/da105c63.html</id>
-    <link href="https://ymqq127.github.io/posts/da105c63.html"/>
-    <published>2026-11-14T08:00:00.000Z</published>
-    <summary>苹果Mac电脑可用的免费解压软件Unarchiver直装版本分享。所有正版游戏安装包、各类资源都需解压后再安装运行，请勿不解压直接预览使用。</summary>
-    <title>【资源·工具】解压软件 苹果电脑 Mac-Unarchiver</title>
-    <updated>2026-12-11T13:11:35.928Z</updated>
+    <updated>2026-12-11T14:28:13.618Z</updated>
   </entry>
 </feed>
