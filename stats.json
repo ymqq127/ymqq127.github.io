@@ -1,8 +1,8 @@
 {
-  "site_uv": 376,
-  "site_pv": 1009,
+  "site_uv": 382,
+  "site_pv": 1017,
   "pages": {
-    "/": 404,
+    "/": 406,
     "/about/": 2,
     "/archives/": 4,
     "/archives/page/2/": 2,
@@ -79,7 +79,7 @@
     "/posts/a3f8c2d1.html": 1,
     "/posts/a4f22720.html": 1,
     "/posts/a558fd43.html": 1,
-    "/posts/a9a31d71.html": 7,
+    "/posts/a9a31d71.html": 8,
     "/posts/aadb6cd3.html": 4,
     "/posts/ad566b12.html": 2,
     "/posts/ae5642aa.html": 5,
@@ -92,10 +92,11 @@
     "/posts/bddd1214.html": 1,
     "/posts/c79e2389.html": 3,
     "/posts/c7e9a3f1.html": 1,
-    "/posts/c8461168.html": 5,
+    "/posts/c8461168.html": 7,
     "/posts/ce4687b7.html": 2,
     "/posts/cec69158.html": 6,
     "/posts/d028c2c3.html": 3,
+    "/posts/d0fee1c1.html": 1,
     "/posts/d2a8ecfe.html": 6,
     "/posts/d829aeec.html": 1,
     "/posts/d95d7e09.html": 4,
@@ -176,6 +177,8 @@
     "/tags/CG/": 1,
     "/tags/DLsite/": 1,
     "/tags/DMMd/": 2,
+    "/tags/DMMd/page/2/": 1,
+    "/tags/DMMd/page/3/": 1,
     "/tags/DVD/": 1,
     "/tags/ExaGear/": 1,
     "/tags/Galgame/": 1,
@@ -218,10 +221,10 @@
   },
   "keywords": {},
   "geo": {
-    "DE": 16,
+    "DE": 18,
     "HK": 15,
     "JP": 4,
-    "US": 12
+    "US": 18
   },
-  "updated": "2026-12-13T07:17:48.459Z"
+  "updated": "2026-12-14T07:21:54.790Z"
 }
