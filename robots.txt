@@ -1,3 +1,25 @@
+# 正常搜索引擎：允许索引
 User-agent: *
 Allow: /
+Disallow: /api/
+
+# Meta / Facebook 全系爬虫：禁止索引与 AI 训练采集
+User-agent: meta-externalagent
+User-agent: meta-externalfetcher
+User-agent: meta-webindexer
+User-agent: meta-externalads
+User-agent: facebookexternalhit
+User-agent: FacebookBot
+User-agent: InstagramBot
+Disallow: /
+
+# 其他 AI 训练爬虫
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: CCBot
+User-agent: Bytespider
+User-agent: PerplexityBot
+User-agent: Amazonbot
+Disallow: /
+
 Sitemap: https://ymqq127.github.io/sitemap.xml
