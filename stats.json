@@ -1,6 +1,6 @@
 {
-  "site_uv": 419,
-  "site_pv": 1113,
+  "site_uv": 423,
+  "site_pv": 1117,
   "pages": {
     "/": 424,
     "/about/": 2,
@@ -23,12 +23,12 @@
     "/categories/%E6%B8%B8%E6%88%8F%E6%95%99%E7%A8%8B/page/6/": 1,
     "/categories/%E6%B8%B8%E6%88%8F/": 4,
     "/categories/%E7%94%9F%E6%B4%BB/": 1,
-    "/categories/%E8%B5%84%E6%BA%90%E7%B4%A2%E5%BC%95/": 2,
+    "/categories/%E8%B5%84%E6%BA%90%E7%B4%A2%E5%BC%95/": 3,
     "/categories/DMMd%E7%B3%BB%E5%88%97/": 1,
     "/categories/Lucky-dog/": 1,
     "/categories/Slow-Damage/": 7,
     "/flink/": 13,
-    "/index.html": 55,
+    "/index.html": 56,
     "/page/2/": 20,
     "/page/3/": 10,
     "/page/4/": 7,
@@ -75,7 +75,7 @@
     "/posts/9299fbd0.html": 4,
     "/posts/9b4e7c3f.html": 1,
     "/posts/9d4e2b7f.html": 1,
-    "/posts/a253deb3.html": 3,
+    "/posts/a253deb3.html": 4,
     "/posts/a3f5c8e1.html": 1,
     "/posts/a3f5e2c1.html": 2,
     "/posts/a3f8c2d1.html": 1,
@@ -97,7 +97,7 @@
     "/posts/c8461168.html": 7,
     "/posts/ce4687b7.html": 2,
     "/posts/cec69158.html": 6,
-    "/posts/d028c2c3.html": 3,
+    "/posts/d028c2c3.html": 4,
     "/posts/d0fee1c1.html": 2,
     "/posts/d2a8ecfe.html": 6,
     "/posts/d829aeec.html": 1,
@@ -228,13 +228,14 @@
   "geo": {
     "DE": 23,
     "HK": 33,
+    "ID": 1,
     "JP": 5,
     "KR": 1,
     "PE": 1,
     "PL": 6,
     "SG": 23,
     "TW": 2,
-    "US": 48
+    "US": 51
   },
-  "updated": "2026-12-20T21:02:34.674Z"
+  "updated": "2026-12-22T00:00:01.110Z"
 }
