@@ -68,7 +68,8 @@
           titleEl.classList.add('aplayer-title-scroll');
           if (!titleEl.querySelector('.scroll-inner')) {
             var txt = titleEl.textContent;
-            titleEl.innerHTML = '<span class="scroll-inner">' + txt + '</span>';
+            var sc = document.createElement('span'); sc.className = 'scroll-inner'; sc.textContent = txt;
+            titleEl.textContent = ''; titleEl.appendChild(sc);
           }
         } else {
           titleEl.classList.remove('aplayer-title-scroll');

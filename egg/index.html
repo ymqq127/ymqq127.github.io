@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-<meta charset="utf-8">
+<meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://www.googletagmanager.com https://hm.baidu.com https://www.clarity.ms https://sweet-kangaroo-71b5b8.netlify.app; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https: http:; font-src 'self' data:; media-src 'self' https:; connect-src 'self' https://sweet-kangaroo-71b5b8.netlify.app https://blog-stats.ymqq127.workers.dev https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com https://hm.baidu.com https://*.clarity.ms; object-src 'none'; base-uri 'self'">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <meta name="theme-color" content="#FFB6C1">
@@ -304,7 +304,7 @@ h1{
       </header>
       <p class="cipher">Z2xhc3M=</p>
       <p class="hint">这串东西像是搬家时被包了一层。Base64 是最常见的打包纸——浏览器控制台里的 <code>atob()</code> 也能帮忙。</p>
-      <form class="key-form" data-answer="glass" data-index="1" data-extra="解出来是一个英文单词。">
+      <form class="key-form" data-hash="132a1a391cce181c490a2c4350597221fad9ae207714d1f9a10f67bcb1c8288d" data-index="1" data-extra="解出来是一个英文单词。">
         <label class="sr-only" for="k1">第一把钥匙</label>
         <input id="k1" name="k1" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="输入第一把钥匙">
         <button type="submit">开锁</button>
@@ -320,7 +320,7 @@ h1{
       </header>
       <p class="cipher">67 61 72 64 65 6e</p>
       <p class="hint">十六进制写成的花名，两个一组，查一查 ASCII 表。</p>
-      <form class="key-form" data-answer="garden" data-index="2" data-extra="同样是英文单词，和花园有关。">
+      <form class="key-form" data-hash="23eeb69c681dfdb8eacc7ce9e55ea007d41c2dd5273848c597f1b3e49dbd86e1" data-index="2" data-extra="同样是英文单词，和花园有关。">
         <label class="sr-only" for="k2">第二把钥匙</label>
         <input id="k2" name="k2" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="输入第二把钥匙">
         <button type="submit">开锁</button>
@@ -335,7 +335,7 @@ h1{
         <span class="state" aria-hidden="true">🔒</span>
       </header>
       <p class="hint">两把钥匙一前一后拼起来，就是这只信箱的门牌。中间不要空格。</p>
-      <form class="key-form" data-answer="glassgarden" data-index="3" data-extra="把前两把钥匙连在一起。">
+      <form class="key-form" data-hash="d591cfb26b58033806a2ee4863961c293affe2ccf190c12310b646cac25ec3e8" data-index="3" data-extra="把前两把钥匙连在一起。">
         <label class="sr-only" for="k3">第三把钥匙</label>
         <input id="k3" name="k3" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="输入门牌号">
         <button type="submit">开锁</button>
@@ -392,6 +392,13 @@ h1{
     return v.toLowerCase().replace(/[\s\-_]+/g, '');
   }
 
+  async function sha256Hex(str) {
+    var buf = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(str));
+    return Array.prototype.map.call(new Uint8Array(buf), function (b) {
+      return ('0' + b.toString(16)).slice(-2);
+    }).join('');
+  }
+
   function unlock(lock, form) {
     lock.classList.add('open');
     lock.querySelector('.state').textContent = '🔓';
@@ -443,13 +450,14 @@ h1{
   locks.forEach(function (lock) {
     var form = lock.querySelector('.key-form');
     if (!form) return;
-    var answer = normalize(form.dataset.answer);
+    var answer = form.dataset.answer ? normalize(form.dataset.answer) : '';
+    var expectHash = (form.dataset.hash || '').toLowerCase();
     var extra = form.dataset.extra || '';
     var tries = 0;
     var input = form.querySelector('input');
     var msg = lock.querySelector('.msg');
 
-    form.addEventListener('submit', function (e) {
+    form.addEventListener('submit', async function (e) {
       e.preventDefault();
       if (lock.classList.contains('open')) return;
       var value = normalize(input.value);
@@ -458,7 +466,10 @@ h1{
         msg.classList.add('bad');
         return;
       }
-      if (value === answer) {
+      var ok = false;
+      if (answer) ok = (value === answer);
+      else if (expectHash && window.crypto && crypto.subtle) ok = (await sha256Hex(value)) === expectHash;
+      if (ok) {
         unlock(lock, form);
         return;
       }

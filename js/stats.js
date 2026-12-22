@@ -80,7 +80,7 @@
 
       // 来源页：只把 URL 传给 Worker 解析域名/关键词，Worker 端不存完整 URL
       var ref = ''
-      try { ref = (document.referrer || '').slice(0, 500) } catch (e) {}
+      try { ref = document.referrer ? new URL(document.referrer).origin : '' } catch (e) {}
       var qs = '?path=' + encodeURIComponent(location.pathname)
       if (ref) qs += '&ref=' + encodeURIComponent(ref)
 
