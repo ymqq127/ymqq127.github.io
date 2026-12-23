@@ -1,0 +1,660 @@
+<!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><meta charset="UTF-8"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://www.googletagmanager.com https://hm.baidu.com https://www.clarity.ms https://sweet-kangaroo-71b5b8.netlify.app; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https: http:; font-src 'self' data:; media-src 'self' https:; connect-src 'self' https://sweet-kangaroo-71b5b8.netlify.app https://blog-stats.ymqq127.workers.dev https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com https://hm.baidu.com https://*.clarity.ms; object-src 'none'; base-uri 'self'"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="viewport" content="width=device-width, initial-scale=1.0,viewport-fit=cover"><meta name="referrer" content="strict-origin-when-cross-origin"><script>!function(){try{var d=Object.getOwnPropertyDescriptor(Document.prototype,"cookie")||Object.getOwnPropertyDescriptor(HTMLDocument.prototype,"cookie");if(d&&d.set){Object.defineProperty(document,"cookie",{get:function(){return d.get.call(document)},set:function(v){d.set.call(document,v.replace(/;\s*domain\s*=\s*[^;]+/gi,""))},configurable:!0})}}catch(e){}}();</script><title>【汇总】手机运行 BLG 游戏总目录 + 报错速查 | 花与玻璃的旅人</title><meta name="author" content="Li_Myu"><meta name="copyright" content="Li_Myu"><meta name="format-detection" content="telephone=no"><meta name="theme-color" media="(prefers-color-scheme: light)" content="#FF85A2"><meta name="theme-color" media="(prefers-color-scheme: dark)" content="#E8899A"><meta name="description" content="把站内散落的手机运行教程按作品、模拟器和报错现象整合成一张总表：先选路线再查游戏，覆盖 ONS、ExaGear、winlator、盖世、krkr2 与 PSP 模拟器，附常见报错速查与提问自查清单。">
+<meta property="og:type" content="article">
+<meta property="og:title" content="【汇总】手机运行 BLG 游戏总目录 + 报错速查">
+<meta property="og:url" content="https://ymqq127.github.io/posts/7a3d9c21.html">
+<meta property="og:site_name" content="花与玻璃的旅人">
+<meta property="og:description" content="把站内散落的手机运行教程按作品、模拟器和报错现象整合成一张总表：先选路线再查游戏，覆盖 ONS、ExaGear、winlator、盖世、krkr2 与 PSP 模拟器，附常见报错速查与提问自查清单。">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="https://ymqq127.github.io/img/bg.webp">
+<meta property="article:published_time" content="2026-12-23T10:45:00.000Z">
+<meta property="article:modified_time" content="2026-12-23T10:46:12.638Z">
+<meta property="article:author" content="Li_Myu">
+<meta property="article:tag" content="手机运行">
+<meta property="article:tag" content="模拟器">
+<meta property="article:tag" content="解疑">
+<meta property="article:tag" content="资源汇总">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://ymqq127.github.io/img/bg.webp"><script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "【汇总】手机运行 BLG 游戏总目录 + 报错速查",
+  "url": "https://ymqq127.github.io/posts/7a3d9c21.html",
+  "image": "https://ymqq127.github.io/img/emulator-tools/image1.webp",
+  "datePublished": "2026-12-23T10:45:00.000Z",
+  "dateModified": "2026-12-23T10:46:12.638Z",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Li_Myu",
+      "url": "https://ymqq127.github.io"
+    }
+  ]
+}</script><link rel="shortcut icon" href="/img/favicon-32.png"><link rel="canonical" href="https://ymqq127.github.io/posts/7a3d9c21.html"><link rel="preconnect" href="https://registry.npmmirror.com"/><link rel="preconnect" href="//www.google-analytics.com" crossorigin=""/><link rel="preconnect" href="//hm.baidu.com"/><link rel="preconnect" href="//www.clarity.ms"/><link rel="manifest" href="/manifest.json"/><link rel="apple-touch-icon" sizes="180x180" href="/img/apple-touch-icon.png"/><link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32.png"/><link rel="icon" type="image/png" sizes="16x16" href="/img/favicon-16.png"/><link rel="stylesheet" href="/fonts/lxgw-regular.css"><link rel="stylesheet" href="/fonts/lxgw-bold.css"><link rel="stylesheet" href="/fonts/fira/fira_code.css"><link rel="stylesheet" href="/css/index.css?v=5.5.4"><link rel="stylesheet" href="/css/vendor/all.min.css?v=20261210"><link rel="stylesheet" href="/css/vendor/snackbar.min.css" media="print" onload="this.media='all'"><link rel="stylesheet" href="/css/vendor/fancybox.css" media="print" onload="this.media='all'"><script>
+    (() => {
+      
+    const saveToLocal = {
+      set: (key, value, ttl) => {
+        if (!ttl) return
+        const expiry = Date.now() + ttl * 86400000
+        localStorage.setItem(key, JSON.stringify({ value, expiry }))
+      },
+      get: key => {
+        const itemStr = localStorage.getItem(key)
+        if (!itemStr) return undefined
+        const { value, expiry } = JSON.parse(itemStr)
+        if (Date.now() > expiry) {
+          localStorage.removeItem(key)
+          return undefined
+        }
+        return value
+      }
+    }
+
+    window.btf = {
+      saveToLocal,
+      getScript: (url, attr = {}) => new Promise((resolve, reject) => {
+        const script = document.createElement('script')
+        script.src = url
+        script.async = true
+        Object.entries(attr).forEach(([key, val]) => script.setAttribute(key, val))
+        script.onload = script.onreadystatechange = () => {
+          if (!script.readyState || /loaded|complete/.test(script.readyState)) resolve()
+        }
+        script.onerror = reject
+        document.head.appendChild(script)
+      }),
+      getCSS: (url, id) => new Promise((resolve, reject) => {
+        const link = document.createElement('link')
+        link.rel = 'stylesheet'
+        link.href = url
+        if (id) link.id = id
+        link.onload = link.onreadystatechange = () => {
+          if (!link.readyState || /loaded|complete/.test(link.readyState)) resolve()
+        }
+        link.onerror = reject
+        document.head.appendChild(link)
+      }),
+      addGlobalFn: (key, fn, name = false, parent = window) => {
+        if (!true && key.startsWith('pjax')) return
+        const globalFn = parent.globalFn || {}
+        globalFn[key] = globalFn[key] || {}
+        globalFn[key][name || Object.keys(globalFn[key]).length] = fn
+        parent.globalFn = globalFn
+      }
+    }
+  
+      
+      const activateDarkMode = () => {
+        document.documentElement.setAttribute('data-theme', 'dark')
+        document.querySelectorAll('meta[name="theme-color"]').forEach(m => m.setAttribute('content', '#E8899A'))
+      }
+      const activateLightMode = () => {
+        document.documentElement.setAttribute('data-theme', 'light')
+        document.querySelectorAll('meta[name="theme-color"]').forEach(m => m.setAttribute('content', '#FF85A2'))
+      }
+
+      btf.activateDarkMode = activateDarkMode
+      btf.activateLightMode = activateLightMode
+
+      const theme = saveToLocal.get('theme')
+    
+          const mediaQueryDark = window.matchMedia('(prefers-color-scheme: dark)')
+
+          if (theme === undefined) {
+            mediaQueryDark.matches ? activateDarkMode() : activateLightMode()
+            mediaQueryDark.addEventListener('change', (e) => {
+              if (saveToLocal.get('theme') === undefined) {
+                e.matches ? activateDarkMode() : activateLightMode()
+              }
+            })
+          } else {
+            theme === 'light' ? activateLightMode() : activateDarkMode()
+          }
+        
+      
+      const asideStatus = saveToLocal.get('aside-status')
+      if (asideStatus !== undefined) {
+        document.documentElement.classList.toggle('hide-aside', asideStatus === 'hide')
+      }
+    
+      
+    const detectApple = () => {
+      if (/iPad|iPhone|iPod|Macintosh/.test(navigator.userAgent)) {
+        document.documentElement.classList.add('apple')
+      }
+    }
+    detectApple()
+  
+    })()
+  </script><script>var _hmt = _hmt || [];
+(function() {
+  var hm = document.createElement("script");
+  hm.src = "https://hm.baidu.com/hm.js?e6b59565974eebe5ef9e3d2a07797a6e";
+  var s = document.getElementsByTagName("script")[0];
+  s.parentNode.insertBefore(hm, s);
+})();
+btf.addGlobalFn('pjaxComplete', () => {
+  _hmt.push(['_trackPageview',window.location.pathname])
+}, 'baidu_analytics')
+</script><script async="async" src="https://www.googletagmanager.com/gtag/js?id=G-S5TRZMPTT8" crossorigin="anonymous"></script><script>window.dataLayer = window.dataLayer || []
+function gtag(){dataLayer.push(arguments)}
+//- GTM 脚本被墙/加载失败时，gtag 调用会静默入队，不会抛错；此处仅做兜底
+gtag('js', new Date())
+gtag('config', 'G-S5TRZMPTT8', {cookie_domain: 'none'})
+btf.addGlobalFn('pjaxComplete', () => {
+  gtag('config', 'G-S5TRZMPTT8', {'page_path': window.location.pathname, cookie_domain: 'none'})
+}, 'google_analytics')
+</script><script>(function(c,l,a,r,i,t,y){
+    c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+    t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+    y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+})(window, document, "clarity", "script", "yrfacjr311");
+</script><script>const GLOBAL_CONFIG = {
+  root: '/',
+  algolia: undefined,
+  localSearch: {"path":"/search.json","preload":false,"top_n_per_article":1,"unescape":false,"pagination":{"enable":false,"hitsPerPage":8},"languages":{"hits_empty":"未找到符合您查询的内容：${query}","hits_stats":"共找到 ${hits} 篇文章"}},
+  translate: undefined,
+  highlight: {"plugin":"highlight.js","highlightCopy":true,"highlightLang":true,"highlightHeightLimit":false,"highlightFullpage":false,"highlightMacStyle":true},
+  copy: {
+    success: '复制成功',
+    error: '复制失败',
+    noSupport: '浏览器不支持'
+  },
+  relativeDate: {
+    homepage: false,
+    post: false
+  },
+  runtime: '',
+  dateSuffix: {
+    just: '刚刚',
+    min: '分钟前',
+    hour: '小时前',
+    day: '天前',
+    month: '个月前'
+  },
+  copyright: {"limitCount":150,"languages":{"author":"作者: Li_Myu","link":"链接: ","source":"来源: 花与玻璃的旅人","info":"著作权归作者所有。商业转载请联系作者获得授权，非商业转载请注明出处。"}},
+  lightbox: 'fancybox',
+  Snackbar: {"chs_to_cht":"已切换为繁体中文","cht_to_chs":"已切换为简体中文","day_to_night":"已切换为深色模式","night_to_day":"已切换为浅色模式","bgLight":"#FF85A2","bgDark":"#E8899A","position":"bottom-left"},
+  infinitegrid: {
+    js: '/js/vendor/infinitegrid.min.js',
+    buttonText: '加载更多'
+  },
+  isPhotoFigcaption: false,
+  islazyloadPlugin: true,
+  isAnchor: false,
+  percent: {
+    toc: true,
+    rightside: false,
+  },
+  autoDarkmode: true
+}</script><script id="config-diff">var GLOBAL_CONFIG_SITE = {
+  title: '【汇总】手机运行 BLG 游戏总目录 + 报错速查',
+  isHighlightShrink: false,
+  isToc: true,
+  pageType: 'post'
+}</script><meta name="google-site-verification" content="6da9jlz7umOR8f1JuhxSVhG6g76peOClBTjMhsQG0eM" /><link rel="preload" as="image" href="/img/first-post/cover.webp" type="image/webp" /><link rel="preconnect" href="https://www.googletagmanager.com" crossorigin><link rel="dns-prefetch" href="https://www.googletagmanager.com"><style>#pagination.pagination-post .pagination-related .info{position:absolute!important;top:0!important;left:0!important;width:100%!important;height:100%!important;z-index:2!important}#pagination.pagination-post .pagination-related .info-1 .info-item-2,#pagination.pagination-post .info-item-2,.pagination-related .info .info-1 .info-item-2{display:block!important;opacity:1!important;visibility:visible!important;color:#fff!important;text-shadow:0 1px 3px rgba(0,0,0,.3)!important;font-weight:700!important;font-size:1.1em!important;line-height:1.4!important;margin-top:8px!important;white-space:nowrap!important;overflow:hidden!important;text-overflow:ellipsis!important;-webkit-line-clamp:unset!important;-webkit-box-orient:unset!important;max-height:none!important;height:auto!important}#pagination.pagination-post .limit-more-line{display:block!important;-webkit-box-orient:unset!important;-webkit-line-clamp:unset!important}[data-theme=dark] #pagination.pagination-post .info-item-2,[data-theme=dark] .pagination-related .info .info-1 .info-item-2{color:#E8899A!important;text-shadow:none!important}.pagination-related .info .info-1,.pagination-related .info .info-2,#pagination .pagination-related .info-1{position:absolute!important;top:50%!important;width:100%!important;opacity:1!important;transform:translate(0,-50%)!important;transition:none!important}.pagination-related .info-2,.pagination-related:hover .info-2,#pagination .pagination-related .info-2,#pagination .pagination-related:hover .info-2{display:none!important;opacity:0!important;visibility:hidden!important}.pagination-related:not(.no-desc):hover .info-1,#pagination .pagination-related:hover .info-1{position:absolute!important;top:50%!important;width:100%!important;opacity:1!important;transform:translate(0,-50%)!important}.pagination-related .info .info-1 .info-item-1,#pagination .pagination-related .info-1 .info-item-1,#pagination.pagination-post .info-item-1{color:#fff!important;text-shadow:0 1px 2px rgba(0,0,0,.2)!important;font-size:.8em!important;letter-spacing:2px!important;text-transform:uppercase!important}[data-theme=dark] .pagination-related .info .info-1 .info-item-1,[data-theme=dark] #pagination .pagination-related .info-1 .info-item-1,[data-theme=dark] #pagination.pagination-post .info-item-1{color:#E8899A!important;text-shadow:none!important}</style><script>!function(){var a=["ymqq127.github.io","localhost","127.0.0.1"];function b(h){for(var i=0;i<a.length;i++)if(h===a[i]||h.endsWith("."+a[i]))return!0;return!1}window.location.hostname&&!b(window.location.hostname)&&window.location.replace("https://ymqq127.github.io"+window.location.pathname+window.location.search+window.location.hash),window.top!==window.self&&window.top.location.replace(window.self.location.href)}();</script><style>#page-header{background-color:#ffe4ec}.full_page{background-color:#ffe4ec}body,header,main,aside,nav,.card-widget,.recent-post-item,.article-container,#page-header,#sidebar,#content-inner,.layout,#aside-content,.post-content,.article-meta-wrap,#site-info,#site-title,#site-subtitle,#nav,.menus_item,.search-dialog,.local-search-input,#local-search-results,#search-mask,.category-lists,.tag-cloud,.archive-container,.author-info-name,.author-info-description,.card-announcement,.announcement_content,.card-recent-post,.aside-list-item,.headline,.length-num,#card-info-btn,.social-icon,.scroll-down-effects,.article-title,.article-meta-wrap,.post-copyright,.post-reward,.post-pagination,.relatedPosts,.relatedPosts_headline,.relatedPosts_item,.relatedPosts_link,.relatedPosts_title,.relatedPosts_time,.relatedPosts_img{transition:background-color .4s ease,color .4s ease,border-color .4s ease,box-shadow .4s ease,opacity .4s ease!important}</style><style>::-webkit-scrollbar{width:6px;height:6px}::-webkit-scrollbar-track{background:transparent}::-webkit-scrollbar-thumb{background:#FFB6C1;border-radius:3px}::-webkit-scrollbar-thumb:hover{background:#FF85A2}::-webkit-scrollbar-corner{background:transparent}[data-theme=dark] ::-webkit-scrollbar-thumb{background:#C97080}[data-theme=dark] ::-webkit-scrollbar-thumb:hover{background:#E8899A}</style><link rel="stylesheet" href="/css/pink-critical.min.css?v=20261011b"><link rel="preload" as="style" href="/css/pink-async.min.css?v=20261130a" onload="this.rel='stylesheet'"><noscript><link rel="stylesheet" href="/css/pink-async.min.css?v=20261130a"></noscript><link rel="stylesheet" href="/css/tagcloud-3d-pink.css"><style>.card-announcement .item-headline i.fa-star{color:#FF85A2!important}[data-theme=dark] .card-announcement .item-headline i.fa-star{color:#E8899A!important}.apology-link{display:inline-flex;align-items:center;gap:6px;color:#FF85A2!important;text-decoration:none;font-weight:600;margin-top:2px}.apology-link:hover{text-decoration:underline}[data-theme=dark] .apology-link{color:#E8899A!important}</style><style>#site-notice-bar{width:100%;overflow:hidden;background:linear-gradient(90deg,#FF85A2,#FFB6C1);color:#fff;font-size:13px;line-height:30px;height:30px;position:relative;z-index:999}#site-notice-bar .ntrack{display:inline-flex;white-space:nowrap;will-change:transform;animation:nsiteScroll 60s linear infinite}#site-notice-bar .ntrack span{padding:0 24px}@keyframes nsiteScroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}[data-theme=dark] #site-notice-bar{background:linear-gradient(90deg,#C97080,#E8899A)}</style><script>!function(){function n(){var p=location.pathname;if(p!=='/'&&p!=='/index.html')return;var t="本站为非营利性个人博客，所有内容仅供学习交流使用。所涉资源版权归原作者所有，如有侵权请联系删除；站内教程仅作参考，操作风险自行承担。　";var d=document.createElement('div');d.id='site-notice-bar';d.innerHTML='<div class="ntrack"><span>'+t+'</span><span>'+t+'</span></div>';var h=document.getElementById('page-header');h&&h.parentNode?h.parentNode.insertBefore(d,h.nextSibling):document.body.insertBefore(d,document.body.firstChild)}document.readyState==='loading'?document.addEventListener('DOMContentLoaded',n):n()}();</script><meta name="generator" content="Hexo 8.1.1"><link rel="alternate" href="/atom.xml" title="花与玻璃的旅人" type="application/atom+xml">
+</head><body><div id="sidebar"><div id="menu-mask"></div><div id="sidebar-menus"><div class="avatar-img text-center"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="/img/butterfly-icon.webp" onerror="this.onerror=null;this.src='/img/friend_404.gif'" alt="avatar"/></div><div class="site-data text-center"><a href="/archives/"><div class="headline">文章</div><div class="length-num">78</div></a><a href="/tags/"><div class="headline">标签</div><div class="length-num">28</div></a><a href="/categories/"><div class="headline">分类</div><div class="length-num">9</div></a></div><div class="menus_items"><div class="menus_item"><a class="site-page" href="/"><i class="fa-fw fas fa-home"></i><span> 首页</span></a></div><div class="menus_item"><a class="site-page" href="/archives/"><i class="fa-fw fas fa-archive"></i><span> 归档</span></a></div><div class="menus_item"><a class="site-page" href="/tags/"><i class="fa-fw fas fa-tags"></i><span> 标签</span></a></div><div class="menus_item"><a class="site-page" href="/categories/"><i class="fa-fw fas fa-folder-open"></i><span> 分类</span></a></div><div class="menus_item"><a class="site-page" href="/about/"><i class="fa-fw fas fa-heart"></i><span> 关于</span></a></div><div class="menus_item"><a class="site-page" href="/flink/"><i class="fa-fw fas fa-link"></i><span> 友链</span></a></div></div></div></div><div class="post" id="body-wrap"><header class="post-bg fixed" id="page-header" style="background-image: url(/img/emulator-tools/image1.webp);"><nav id="nav"><span id="blog-info"><a class="nav-site-title" href="/"><span class="site-name">花与玻璃的旅人</span></a><a class="nav-page-title" href="/"><span class="site-name">【汇总】手机运行 BLG 游戏总目录 + 报错速查</span><span class="site-name"><i class="fa-solid fa-circle-arrow-left"></i><span>  返回首页</span></span></a></span><div id="menus"><div id="search-button"><span class="site-page social-icon search"><i class="fas fa-search fa-fw"></i><span> 搜索</span></span></div><div class="menus_items"><div class="menus_item"><a class="site-page" href="/"><i class="fa-fw fas fa-home"></i><span> 首页</span></a></div><div class="menus_item"><a class="site-page" href="/archives/"><i class="fa-fw fas fa-archive"></i><span> 归档</span></a></div><div class="menus_item"><a class="site-page" href="/tags/"><i class="fa-fw fas fa-tags"></i><span> 标签</span></a></div><div class="menus_item"><a class="site-page" href="/categories/"><i class="fa-fw fas fa-folder-open"></i><span> 分类</span></a></div><div class="menus_item"><a class="site-page" href="/about/"><i class="fa-fw fas fa-heart"></i><span> 关于</span></a></div><div class="menus_item"><a class="site-page" href="/flink/"><i class="fa-fw fas fa-link"></i><span> 友链</span></a></div></div><div id="toggle-menu"><span class="site-page"><i class="fas fa-bars fa-fw"></i></span></div></div></nav><div id="post-info"><h1 class="post-title">【汇总】手机运行 BLG 游戏总目录 + 报错速查</h1><div id="post-meta"><div class="meta-firstline"><span class="post-meta-date"><i class="far fa-calendar-alt fa-fw post-meta-icon"></i><span class="post-meta-label">发表于</span><time class="post-meta-date-created" datetime="2026-12-23T10:45:00.000Z" title="发表于 2026-12-23 18:45:00">2026-12-23</time><span class="post-meta-separator">|</span><i class="fas fa-history fa-fw post-meta-icon"></i><span class="post-meta-label">更新于</span><time class="post-meta-date-updated" datetime="2026-12-23T10:46:12.638Z" title="更新于 2026-12-23 18:46:12">2026-12-23</time></span><span class="post-meta-categories"><span class="post-meta-separator">|</span><i class="fas fa-inbox fa-fw post-meta-icon"></i><a class="post-meta-categories" href="/categories/%E8%B5%84%E6%BA%90%E7%B4%A2%E5%BC%95/">资源索引</a></span></div><div class="meta-secondline"><span class="post-meta-separator">|</span><span class="post-meta-wordcount"><i class="far fa-file-word fa-fw post-meta-icon"></i><span class="post-meta-label">总字数:</span><span class="word-count">2.8k</span><span class="post-meta-separator">|</span><i class="far fa-clock fa-fw post-meta-icon"></i><span class="post-meta-label">阅读时长:</span><span>9分钟</span></span><span class="post-meta-separator">|</span><span class="post-meta-pv-cv" id="" data-flag-title=""><i class="far fa-eye fa-fw post-meta-icon"></i><span class="post-meta-label">浏览量:</span><span id="busuanzi_value_page_pv"><i class="fa-solid fa-spinner fa-spin"></i></span></span></div></div></div></header><main class="layout" id="content-inner"><div id="post"><article class="container post-content" id="article-container"><p>手机跑 BLG 游戏，坑基本不在「下载」，而在<strong>选错路线</strong>：明明有现成的 ONS 移植版却去装 winlator，或者明明要保立绘却用了会丢立绘的 ONS 版。这篇把站内已有的手机运行教程按「路线 → 作品 → 报错」重新排一遍，先看路线再查表，能省掉大半折腾。</p>
+<blockquote>
+<p>资料来源：站内各作品教程、<a href="/posts/e4f8a2c6.html">【模拟器工具】手机平板安卓苹果PS系列等杂七杂八堆积传送</a>、<a href="/posts/d829aeec.html">【常见问题+解决方法】BLG相关AVG通用解疑教学向综合汇总</a> 及对应贴吧原帖。</p>
+</blockquote>
+<h2 id="一、先选路线：三条路别走混"><a href="#一、先选路线：三条路别走混" class="headerlink" title="一、先选路线：三条路别走混"></a>一、先选路线：三条路别走混</h2><table>
+<thead>
+<tr>
+<th>路线</th>
+<th>适用情况</th>
+<th>常用模拟器</th>
+<th>代价</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>移植版直跑</td>
+<td>已有 ONS &#x2F; krkr2 移植版的作品（DMMd 本篇、sweet pool）</td>
+<td>Mine、ONScripter、小鸡模拟器、krkr2（安卓）、xp3player（苹果）</td>
+<td>最省事，但移植版常有立绘缺失、无 FD、CG&#x2F;声音 bug</td>
+</tr>
+<tr>
+<td>PC 环境模拟器</td>
+<td>只有电脑版，或要完整立绘与剧情</td>
+<td>ExaGear（老游戏&#x2F;老汉化）、winlator（新游戏&#x2F;新汉化）、盖世模拟器</td>
+<td>需要装 DX、配容器与显卡驱动，看处理器和兼容性</td>
+</tr>
+<tr>
+<td>掌机模拟器</td>
+<td>本身有 PSP &#x2F; PSV 版本</td>
+<td>PPSSPP、小鸡模拟器、悟饭游戏厅、iOS 版 PSP 模拟器</td>
+<td>仅限对应掌机版本，不等于电脑版</td>
+</tr>
+</tbody></table>
+<p><strong>一句话判断</strong>：有 ONS&#x2F;krkr 移植版、只求能玩 → 走第一条；要求立绘完整、要玩 FD → 安卓走 ExaGear 或 winlator；只有 PSP 版 → 走第三条。苹果 iOS 没有 ExaGear &#x2F; winlator，优先找 ONS、krkr2 或 xp3player 版本；Mac 电脑端另见 <a href="/posts/aea85ce9.html">【教程向】苹果电脑Mac OS系统运行DMMd以及类似游戏方法</a> 与 <a href="/posts/efc92fcc.html">【游戏】MacOS Big Sur版模拟器安装游玩教程</a>。</p>
+<h2 id="二、游戏总目录"><a href="#二、游戏总目录" class="headerlink" title="二、游戏总目录"></a>二、游戏总目录</h2><p>按作品对照，点教程名进详情页；「关键设置」只列最容易卡住的那一项。</p>
+<table>
+<thead>
+<tr>
+<th>作品 &#x2F; 版本</th>
+<th>路线与模拟器</th>
+<th>关键设置与已知限制</th>
+<th>站内教程</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>DMMd 本篇（ONS 移植汉化版）</td>
+<td>ONS：Mine &#x2F; ONScripter &#x2F; 小鸡模拟器</td>
+<td>三个小孩出场后<strong>立绘全部缺失</strong>，属移植 bug 不可修；无手机版 FD；诺伊兹线花屏乱码属正常演出</td>
+<td><a href="/posts/259f3b9c.html">ONS 移植攻略</a>、<a href="/posts/2a8212c3.html">ONS 移植版教程</a>、<a href="/posts/b8e4d7a3.html">ONS 攻略答疑</a></td>
+</tr>
+<tr>
+<td>DMMd 本篇 + 续篇 FD（PC 版）</td>
+<td>ExaGear 跑电脑版</td>
+<td>必须装 DX，否则有声音但黑屏或直接黑屏；用电脑版包绕开 ONS 立绘问题</td>
+<td><a href="/posts/a253deb3.html">手机上运行 DMMd 本篇与续篇·解决立绘问题</a></td>
+</tr>
+<tr>
+<td>sweet pool（甜池子）</td>
+<td>ONS 移植版</td>
+<td>手机解压失败就换解压工具；存在移植缺失结局，攻略按手机版专属对照</td>
+<td><a href="/posts/d2a8ecfe.html">用手机游玩甜池子！</a></td>
+</tr>
+<tr>
+<td>Lamento</td>
+<td>ExaGear 跑电脑版</td>
+<td><strong>没有 ONS 版，也没有 krkr 版</strong>；NC 社除咎狗台版繁中外均无 xp3 文件，不能用 krkr 跑；存读档卡死靠试模拟器版本</td>
+<td><a href="/posts/7c3e9b1a.html">手机版Lamento运行教程与常见报错解疑</a></td>
+</tr>
+<tr>
+<td>Lucky dog1 + bad egg</td>
+<td>ExaGear</td>
+<td>建 <code>ExaGear</code> 文件夹对应模拟器 E 盘；图形驱动按处理器选；安装进度条卡在最后一点时退出重进即可</td>
+<td><a href="/posts/a4f22720.html">手机运行Lucky dog1+bad egg教程</a></td>
+</tr>
+<tr>
+<td>Slow Damage 中文版</td>
+<td>winlator（骁龙 Win 9.21）+ Luna</td>
+<td>安装时转日区，装完再转回；需搭载 Luna 翻译器</td>
+<td><a href="/posts/5921c594.html">手机运行［CN］Slow damage教程</a></td>
+</tr>
+<tr>
+<td>Room No.9 中文版</td>
+<td>winlator</td>
+<td>Win 9.13；骁龙选 Turnip + DXVK，天玑选 WinD3D + 背景音乐音频驱动；启动时弹 D3D&#x2F;GPU 报错点 OK 即可</td>
+<td><a href="/posts/30666ee5.html">手机运行［CN］Room No.9教程</a></td>
+</tr>
+<tr>
+<td>沉默的法则 FD（CODE:TYCOON）</td>
+<td>winlator + Luna + 免认证补丁</td>
+<td>容器 Win 9.13，图形加速 WinD3D 或 VKD3D；Luna 关闭传统翻译源、开 sqlite 翻译记录导入汉化补丁，可能需多次重启</td>
+<td><a href="/posts/67e86a86.html">［CN］沉默的法则FD手机运行教程</a></td>
+</tr>
+<tr>
+<td>沉默的法则 戒（THE LEGACY）</td>
+<td>winlator + PPSSPP(PC) + Luna</td>
+<td>手机文件管理先建 <code>Exagear</code> 文件夹统一放资源</td>
+<td><a href="/posts/8be5eafc.html">手机啃机翻玩沉默的法则戒教程</a></td>
+</tr>
+<tr>
+<td>オメルタ CODE：TY</td>
+<td>模拟器或电脑端 + 破解补丁</td>
+<td>模拟器端需先用启动密码给文件夹命名，再在模拟器内重命名复制、粘贴密码</td>
+<td><a href="/posts/d0fee1c1.html">オメルタ CODE：TY破解补丁运行教程</a></td>
+</tr>
+<tr>
+<td>咎狗之血 True Blood（PC 版）</td>
+<td>骁龙 winlator &#x2F; 天玑·麒麟盖世模拟器 + Luna</td>
+<td>winlator 可全屏但 Luna 可能要双击 ×5、不能播 OP；盖世能播 OP 但有声无画面，播完把兼容层切到 wine9.13 否则卡死；进 OP 前读跳过存档</td>
+<td><a href="/posts/131fd887.html">手机啃机翻玩咎狗の血True Blood教程</a></td>
+</tr>
+<tr>
+<td>咎狗之血（古早简中汉化版）</td>
+<td>ExaGear ED3.0.1 &#x2F; winlator</td>
+<td>古早简中版在 ExaGear 上不会卡死；winlator 更简便且性能更好；嫌麻烦直接跑台版繁中（krkr2 &#x2F; xp3player）</td>
+<td><a href="/posts/ec766966.html">咎狗之血手机版★汉化简体中文旧版本</a></td>
+</tr>
+<tr>
+<td>咎狗之血 TrueBloodPortable（PSP 版）</td>
+<td>安卓：悟饭游戏厅 &#x2F; 小鸡模拟器；iOS：PSP 模拟器</td>
+<td>库内搜「咎狗」可直装直玩，不必手动处理</td>
+<td><a href="/posts/e42606a0.html">【PSP游戏·日文】咎狗之血TrueBloodPortable</a></td>
+</tr>
+<tr>
+<td>模拟器与工具入口</td>
+<td>ONS &#x2F; krkr &#x2F; PS &#x2F; ExaGear &#x2F; winlator &#x2F; 盖世 &#x2F; yuzu</td>
+<td>各模拟器贴吧与 B 站教程入口汇总</td>
+<td><a href="/posts/e4f8a2c6.html">模拟器工具堆积传送</a></td>
+</tr>
+</tbody></table>
+<h2 id="三、按处理器选参数"><a href="#三、按处理器选参数" class="headerlink" title="三、按处理器选参数"></a>三、按处理器选参数</h2><p>模拟器的兼容性高度依赖芯片，同一份教程照抄参数不一定能跑，按自己的处理器对号入座：</p>
+<ul>
+<li><strong>骁龙</strong>：winlator 为主。图形驱动选 <code>Turnip</code>，图形加速 <code>DXVK</code> 或 <code>WinD3D</code>；Room No.9 用 Wine 9.13，Slow Damage 用 Win 9.21，咎狗 TB 与沉默的法则戒用 9.13。容量与分辨率按游戏内分辨率设（如 1920×1080），设置完务必点右下角对勾保存。</li>
+<li><strong>天玑</strong>：winlator 图形加速选 <code>WinD3D</code>，音频驱动选「背景音乐」那项，否则会爆音（Room No.9 实测）；咎狗 TB 推荐盖世模拟器。</li>
+<li><strong>麒麟</strong>：咎狗 TB 推荐盖世模拟器；Room No.9 教程作者无麒麟设备，未验证。</li>
+<li><strong>老设备 &#x2F; 古早简中汉化</strong>：ExaGear 资源与教程最多，咎狗简中版 ED3.0.1 即可；若出现音画延迟可打延迟补丁（咎狗本身一般不需要）。</li>
+</ul>
+<h2 id="四、报错速查"><a href="#四、报错速查" class="headerlink" title="四、报错速查"></a>四、报错速查</h2><p>按现象查，先做最上面的通用三板斧：<strong>重下重解压游戏包 → 换模拟器版本 → 确认游戏版本与攻略版本一致</strong>。手机模拟电脑本身不稳定，多数问题靠这三步能解决。</p>
+<table>
+<thead>
+<tr>
+<th>现象</th>
+<th>原因</th>
+<th>处置</th>
+<th>详见</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>三个小孩出场后立绘全没了</td>
+<td>DMMd ONS 移植版固有 bug，无法修复</td>
+<td>要完整立绘就改用 ExaGear 跑电脑版</td>
+<td><a href="/posts/2a8212c3.html">ONS 移植版教程</a>、<a href="/posts/a253deb3.html">ExaGear 立绘方案</a></td>
+</tr>
+<tr>
+<td>有声音但黑屏、闪黑屏、白屏又黑</td>
+<td>ExaGear 未安装 DX 或环境配置不对</td>
+<td>进环境管理手动装 DX；装完仍黑屏则重下重解压、换模拟器版本</td>
+<td><a href="/posts/a253deb3.html">ExaGear DMMd 教程</a></td>
+</tr>
+<tr>
+<td>启动弹 D3D 报错 + GPU 报错</td>
+<td>Room No.9 在 winlator 下的已知启动弹窗</td>
+<td>两个都点 OK，等待约 5 分钟；首次进入黑屏一段时间属正常</td>
+<td><a href="/posts/30666ee5.html">Room No.9 教程</a></td>
+</tr>
+<tr>
+<td>进 OP 卡死 &#x2F; 看不到 OP</td>
+<td>模拟器扛不住 OP 演出</td>
+<td>读跳过 OP 的存档；盖世模拟器 OP 有声无画面，播完把兼容层切 wine9.13</td>
+<td><a href="/posts/131fd887.html">咎狗 TB 教程</a></td>
+</tr>
+<tr>
+<td>存档 &#x2F; 读档卡死、读档界面转不出</td>
+<td>手机模拟 PC 的通病</td>
+<td>换最适合自己设备的模拟器版本；Room No.9 存档慢但不会卡死，耐心等；ONS 版 DMMd 存档别占人物分支位 6&#x2F;8&#x2F;10&#x2F;12&#x2F;14</td>
+<td><a href="/posts/7c3e9b1a.html">Lamento 报错解疑</a>、<a href="/posts/b8e4d7a3.html">ONS 攻略答疑</a></td>
+</tr>
+<tr>
+<td>诺伊兹线花屏乱码</td>
+<td>与电脑版一致的演出效果</td>
+<td>一直点击等选项出现即可，不是坏档</td>
+<td><a href="/posts/b8e4d7a3.html">ONS 攻略答疑</a></td>
+</tr>
+<tr>
+<td>找不到 exe、游戏没显示、npa 不会解</td>
+<td>分卷包没解压完或解压位置不对</td>
+<td>用支持分卷的解压工具完整解压 part1，把整个游戏目录放进模拟器对应的 E 盘文件夹</td>
+<td><a href="/posts/a253deb3.html">ExaGear DMMd 教程</a></td>
+</tr>
+<tr>
+<td>解压提示损坏 &#x2F; 文件太大导不出</td>
+<td>手机解压器能力不足或网盘在线解压出错</td>
+<td>改用手机本地解压软件，或在模拟器内用自带的 7z 解压</td>
+<td><a href="/posts/67e86a86.html">沉默的法则 FD 教程</a></td>
+</tr>
+<tr>
+<td>安装进度条卡在最后一点</td>
+<td>实际已经安装完，进度显示未刷新</td>
+<td>退出模拟器重新进入即可</td>
+<td><a href="/posts/a4f22720.html">Lucky dog1 教程</a></td>
+</tr>
+<tr>
+<td>FPS 卡死不动或游戏闪退</td>
+<td>模拟器后台状态异常</td>
+<td>退出模拟器、清理后台后重新进入；仍未恢复就换版本</td>
+<td><a href="/posts/131fd887.html">咎狗 TB 教程</a></td>
+</tr>
+<tr>
+<td>Luna 起不来、汉化补丁导不进</td>
+<td>手机与模拟器兼容性 + 容器状态</td>
+<td>退出容器重进，多次重复「开游戏 → 启动 Luna → 导入补丁」；winlator 启动 Luna 可能要双击 ×5；盖世下不能全屏；补丁导入前关闭传统翻译源、开启 sqlite 翻译记录</td>
+<td><a href="/posts/67e86a86.html">沉默的法则 FD 教程</a>、<a href="/posts/131fd887.html">咎狗 TB 教程</a></td>
+</tr>
+<tr>
+<td>声音卡顿、电音、爆音</td>
+<td>驱动或延迟问题</td>
+<td>ExaGear 可打声音延迟补丁；天玑在 winlator 里把音频驱动换成「背景音乐」</td>
+<td><a href="/posts/ec766966.html">咎狗手机版</a>、<a href="/posts/30666ee5.html">Room No.9 教程</a></td>
+</tr>
+<tr>
+<td>画面只显示一半、小人动不了</td>
+<td>容器分辨率与游戏内分辨率不匹配</td>
+<td>按游戏内分辨率重设容器分辨率（如 1920×1080）</td>
+<td><a href="/posts/a253deb3.html">ExaGear DMMd 教程</a></td>
+</tr>
+<tr>
+<td>提示「Windows 保护」、文件被秒删</td>
+<td>杀毒软件 &#x2F; 电脑管家拦截</td>
+<td>手动加白名单、加信任；倒卖盗卖包常夹带恶意脚本，别用</td>
+<td><a href="/posts/d829aeec.html">BLG 通用解疑汇总</a>、<a href="/posts/a558fd43.html">Windows 报错解决教程</a></td>
+</tr>
+<tr>
+<td>攻略对不上、缺选项缺剧情</td>
+<td>查错攻略版本，或模拟器运行 PC 版的通病</td>
+<td>先按对应版本核对攻略；确认无误仍缺内容就重下重装、换游戏包&#x2F;模拟器，台版繁中一般更稳</td>
+<td><a href="/posts/ec766966.html">咎狗手机版</a></td>
+</tr>
+</tbody></table>
+<h2 id="五、提问前自查清单"><a href="#五、提问前自查清单" class="headerlink" title="五、提问前自查清单"></a>五、提问前自查清单</h2><p>带问题去答疑帖或楼中楼之前，把这几项备齐，能少走很多来回：</p>
+<ol>
+<li>手机型号、芯片（骁龙 &#x2F; 天玑 &#x2F; 麒麟）、系统版本；</li>
+<li>模拟器名称与版本、容器 Win 版本、显卡驱动与图形加速选项；</li>
+<li>游戏的具体版本（PC 电脑版 &#x2F; ONS 移植版 &#x2F; 简中民汉 &#x2F; 日版 &#x2F; 台版繁中 &#x2F; PSP 版）；</li>
+<li>卡在第几步、完整报错文字或截图；</li>
+<li>已试过哪些排查（重下重解压、换模拟器、换版本）。</li>
+</ol>
+<p>答疑入口：站内汇总见 <a href="/posts/d829aeec.html">BLG 相关 AVG 通用解疑教学向综合汇总</a> 与 <a href="/posts/b8a46cef.html">DMMd 民间汉化版解疑汇总</a>；模拟器专门的教程与补丁去 <strong>ExaGear 吧</strong>、<strong>winlator 吧</strong>、<strong>ONS 模拟器吧</strong>、<strong>面包工坊吧</strong> 以及 B 站对应关键词查，比零散提问快得多。</p>
+<h2 id="相关阅读"><a href="#相关阅读" class="headerlink" title="相关阅读"></a>相关阅读</h2><ul>
+<li><a href="/posts/128ef5d7.html">【汇总】DMMd全系列资源·教程·攻略综合索引</a></li>
+<li><a href="/posts/56950e97.html">AVG资源汇总指路站（文游+单机+工具）</a></li>
+<li><a href="/posts/10615ddc.html">【资源·工具】AVG&#x2F;ADV通用机翻工具（文本翻译器）汇总</a></li>
+<li><a href="/posts/a3f8c2d1.html">AI汉化版游戏制作教程</a></li>
+<li><a href="/posts/1eeaa783.html">花璃戏单</a></li>
+</ul>
+</article><div class="post-copyright"><div class="post-copyright__author"><span class="post-copyright-meta"><i class="fas fa-circle-user fa-fw"></i>文章作者: </span><span class="post-copyright-info"><a href="https://ymqq127.github.io">Li_Myu</a></span></div><div class="post-copyright__type"><span class="post-copyright-meta"><i class="fas fa-square-arrow-up-right fa-fw"></i>文章链接: </span><span class="post-copyright-info"><a href="https://ymqq127.github.io/posts/7a3d9c21.html">https://ymqq127.github.io/posts/7a3d9c21.html</a></span></div><div class="post-copyright__notice"><span class="post-copyright-meta"><i class="fas fa-circle-exclamation fa-fw"></i>版权声明: </span><span class="post-copyright-info">本博客所有文章除特别声明外，均采用 <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank">CC BY-NC-SA 4.0</a> 许可协议。转载请注明来源 <a href="https://ymqq127.github.io" target="_blank">花与玻璃的旅人</a>！</span></div></div><div class="tag_share"><div class="post-meta__tag-list"><a class="post-meta__tags" href="/tags/%E8%B5%84%E6%BA%90%E6%B1%87%E6%80%BB/">资源汇总</a><a class="post-meta__tags" href="/tags/%E8%A7%A3%E7%96%91/">解疑</a><a class="post-meta__tags" href="/tags/%E6%89%8B%E6%9C%BA%E8%BF%90%E8%A1%8C/">手机运行</a><a class="post-meta__tags" href="/tags/%E6%A8%A1%E6%8B%9F%E5%99%A8/">模拟器</a></div><div class="post-share"><div class="social-share" data-image="/img/emulator-tools/image1.webp" data-sites="facebook,twitter,wechat,weibo,qq"></div><link rel="stylesheet" href="/css/vendor/share.min.css" media="print" onload="this.media='all'"><script src="/js/vendor/social-share.min.js" defer></script></div></div><nav class="pagination-post" id="pagination"><a class="pagination-related full-width" href="/posts/3c370aaa.html" title="DL上购买Lucky dog系列作品教程"><img class="cover" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="/img/luckydog-buy/image1.webp" onerror="onerror=null;src='/img/404.jpg'" alt="cover of next post"><div class="info text-right"><div class="info-1"><div class="info-item-1">下一篇</div><div class="info-item-2">DL上购买Lucky dog系列作品教程</div></div><div class="info-2"><div class="info-item-1"> 本文整理自贴吧帖子《DL上购买Lucky dog系列作品教程》（原作者：離宵），讲的是用 Bitcash 购买 DL 点数、再到 DLSite 购买 Lucky dog 系列作品的完整流程。教程电脑手机通用，楼主电脑会员过期，以下用手机操作演示。  为什么用 Bitcash 买点数至于为什么是 Bitcash 购买 DL 点数然后再去 DL 上买游戏，因为楼主 Bitcash 上购买 3000 点花了 147.9，DL 上直接买 5000 点花了 280。3000 点的话 Bitcash 上买会比 DL 上直接购买便宜 20.1。（20 块好歹能买杯奶茶呢） 需要注意的一点，如果你 DL 是新注册账号的话，新账号 DL 会给你 30% 的优惠券，这个优惠券不能和 Bitcash 支付同时使用。所以需要考虑清楚是在 Bitcash 上充值还是 DL 上充值。 准备工作所需要的工具：网易邮箱（邮箱收不到 DL 发的邮件），浏览器推荐 edge（不用网易邮箱的话收不到 Bitcash 和 DL 发的邮件）。 网址：  Bitcash 官网：bitcash.jp DL 官网：www.d...</div></div></div></a></nav><div class="relatedPosts"><div class="headline"><i class="fas fa-thumbs-up fa-fw"></i><span>相关推荐</span></div><div class="relatedPosts-list"><a class="pagination-related" href="/posts/7c3e9b1a.html" title="手机版Lamento运行教程与常见报错解疑"><img class="cover" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="/img/lamento-mobile/image1.gif" alt="cover"><div class="info text-center"><div class="info-1"><div class="info-item-1"><i class="far fa-calendar-alt fa-fw"></i> 2026-11-14</div><div class="info-item-2">手机版Lamento运行教程与常见报错解疑</div></div><div class="info-2"><div class="info-item-1"> 本文整理自贴吧帖子 【手机版Lamento】运行教程+常见报错解疑+指南等等（原作者：桦槡🌼）。  主楼图2吐黑泥 可以不看 咸鱼护体别屏别吞我[阴险]   说明吸取前几次的经验教训 这次可是不敢把老家的原贴直接搬来了[阴险]（哇视奸的小小姐们你们真的很棒棒哦👍 说明部分以截图的形式搬运 务必看完看全 实在不明白的再来问 我寻思教程那么明白就差隔空操控帮着直接安装了 为什么还是不看看？？？ 说到底谁都没义务回答帮助你 教程都写那么明白了还不看那我只能说句活该[太开心] Lamento的话（以及别的这种游戏、通俗来说就是所有这种电脑版游戏）类比参考运行就行！只不过换了个游戏教程之类的均通用！别再问一些”你这不是Lamento啊”这样的话了我会当场去世[阴险] 什么是”手机版Lamento”咱们Lamento没有手机移植的ONS版 因此”手机版Lamento”&#x3D;在手机上用【exagear模拟器】来运行电脑版Lamento。 exagear是一款可以在（安卓）手机上模拟电脑环境的模拟器，借助它我们就可以在手机上运行Lamento以及同类游戏了！ 苹果系统也提供了可参考的...</div></div></div></a><a class="pagination-related" href="/posts/e4f8a2c6.html" title="【模拟器工具】手机平板安卓苹果PS系列等杂七杂八堆积传送"><img class="cover" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="/img/emulator-tools/image1.webp" alt="cover"><div class="info text-center"><div class="info-1"><div class="info-item-1"><i class="far fa-calendar-alt fa-fw"></i> 2026-11-14</div><div class="info-item-2">【模拟器工具】手机平板安卓苹果PS系列等杂七杂八堆积传送</div></div><div class="info-2"><div class="info-item-1"> 本文整理自贴吧帖子 【模拟器工具】手机平板安卓苹果PS系列等杂七杂八堆积传送（原作者：吧务组🔥）。 【分享】手机版咎狗之血、甜池子、戏剧性…（https://tieba.baidu.com/p/9054224109） 【资源】dmmd手机版安卓手机资源补充…（https://tieba.baidu.com/p/9326686003） 是比较全乎的一个手机工具资料库，整理d吧精品补档时顺手搬来这边建设活跃度考核。 ——此处仅限ons、krkr、PS系。 🔗 相关阅读 【攻略】DMMd戏剧性谋杀手机版ONS移植汉化版 【资源】咎狗之血手机版★汉化简体中文旧版本 手机版Lamento运行教程与常见报错解疑   除此之外的模拟器： [礼物]exagear可至「exagear」吧查看网页链接（https://tieba.baidu.com/wxf/15080113?kw=exagear） [礼物]yuzu可至「yuzu模拟器」吧查看网页链接（https://tieba.baidu.com/wxf/26001728?kw=yuzu%E6%A8%A1%E6%8B%9F%E5%99%A8）...</div></div></div></a><a class="pagination-related" href="/posts/ec766966.html" title="【资源】咎狗之血手机版★汉化简体中文旧版本"><img class="cover" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="/img/togainu-mobile/image1.webp" alt="cover"><div class="info text-center"><div class="info-1"><div class="info-item-1"><i class="far fa-calendar-alt fa-fw"></i> 2026-11-23</div><div class="info-item-2">【资源】咎狗之血手机版★汉化简体中文旧版本</div></div><div class="info-2"><div class="info-item-1">![资源】咎狗之血手机版★汉化简体中文旧版本 本文整理自贴吧帖子 【资源】咎狗之血手机版★汉化简体中文旧版本（原作者：桦槡🌼）。讲解如何在移动设备上用模拟器运行咎狗之血的古早简中汉化版，并对比几种不同方案。 被召唤回来后协助默伯桑建设一下情怀作乀(ˉεˉ乀) 之前在眼镜拉面等吧都开过 exa 模拟器的贴，但是因为种种原因已经不是很适用了(っ˘̩╭╮˘̩)っ，这次就一并更新一下讯息。具体内容看楼内，小狗小猫镇楼。  重要讯息会补充在楼内，请注意查看楼中楼和楼主＋吧务所在的楼层。  🎉 PART 1 【模拟器 ExaGear】先搬运一下之前写过的旧贴，说明部分现在也可通用，先看这个：【手机版 Lamento】运行教程 常见问题 🐾Q：硬件设备——安卓系统的移动设备，手机平板都可。 🐾Q：运行的版本——早年的简体中文汉化版。（就是新系统电脑运行不能存读档快进的那个版，用此模拟器在移动设备运行不会有卡死问题。） 🐾Q：使用的模拟器——ExaGear 模拟器 🐾Q：游戏资源——路奇路桑有分享过，精品区就可以找得到，晚些时候默伯桑也会抓取一份放楼中楼，失效理论上不补，可自行使用搜...</div></div></div></a><a class="pagination-related" href="/posts/a4f22720.html" title="手机运行Lucky dog1+bad egg教程"><img class="cover" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="/img/luckydog/image1.webp" alt="cover"><div class="info text-center"><div class="info-1"><div class="info-item-1"><i class="far fa-calendar-alt fa-fw"></i> 2026-10-15</div><div class="info-item-2">手机运行Lucky dog1+bad egg教程</div></div><div class="info-2"><div class="info-item-1"> 本教程教大家在手机上通过模拟器运行《Lucky dog1 + bad egg》。  一、准备工作首先建一个 exagear 文件夹，到时候就是模拟器内的 E 盘。 然后安装模拟器，这是我的模拟器的参数。图形驱动那里，楼主的手机上骁龙处理器，选的就是骁龙的。  如果打开 E 盘里面没有文件，就在「编辑容器」里的设置文件夹 E 那里选择 exagear 文件夹。  注：模拟器参数都设置好后记得打右下角的 ✓ 保存。  二、解压游戏然后返回点 ▶️ 进入模拟器，E 盘 &#x2F;exagear，找到游戏压缩包，解压 part1。 这里会显示要你进行安装，直接安装，在安装好后解压 part1，解压路径选 E 盘。 解压好后要刷新，到时候就能看到解压好的文件夹。    解压好之后用解压软件解压汉化补丁和 ISO 文件。  注：不要用手机自带的功能解压。   三、安装游戏然后再回到模拟器 E 盘 &#x2F;Luckydog1+badegg 文件夹，点击 setup 打开。 安装路径就用默认的 C 盘安装。安装会很慢，要等一会。 进度条到快要安装完成、但是还差一点的时候，其实已经安装完了...</div></div></div></a><a class="pagination-related" href="/posts/259f3b9c.html" title="【攻略】DMMd戏剧性谋杀手机版ONS移植汉化版"><img class="cover" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="/img/dmmd-ons/image1.webp" alt="cover"><div class="info text-center"><div class="info-1"><div class="info-item-1"><i class="far fa-calendar-alt fa-fw"></i> 2026-11-11</div><div class="info-item-2">【攻略】DMMd戏剧性谋杀手机版ONS移植汉化版</div></div><div class="info-2"><div class="info-item-1">  本文整理自贴吧帖子：【攻略】dmmd戏剧性谋杀手机版ons移植汉化版，原作者 Namin娜玟，整理发布。  吧里的旧攻略需要跳转查看，自己打完ons移植的dmmd手机汉化版也发现了一些令自己苦恼的地方：剧情差异，形式差异等，自己整理了一份攻略，列了一些自己遇到的问题，分享给同样苦恼于ons手机版的吧友。 如果不知道模拟器去哪里下载可以看我之前发的分享贴，苹果安卓都有分享过。 这个版本bug很多，总体体验不很好，非常介意的可以去参考吧里exagear运行电脑版的教程，或是直接观看dmmd游戏实况录屏。 #dmmd# #戏剧性谋杀# 📱 dmmd手机汉化版常识与常见问题 💻 设备、系统、游戏的说明 ❓ 一些常见问题和简易教学   🔄 dmmdons手机移植汉化版和电脑版的区别汇总 📖 需要补全的剧情的介绍 &amp; 鸣谢与本攻略的资料、素材说明 🎮 dmmd手机汉化版ons移植版本 完全对应攻略     🥚 全通彩蛋说明 🙏 鸣谢与参考资料罗列 ▶ 【手机版·攻略 答疑】手机版DMMd（ONS移…） ▶ 【手机版·攻略 答疑】手机版DMMd（ONS移…） ▶ 【攻...</div></div></div></a><a class="pagination-related" href="/posts/5921c594.html" title="手机运行［CN］Slow damage教程"><img class="cover" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="/img/slowdamage/image1.webp" alt="cover"><div class="info text-center"><div class="info-1"><div class="info-item-1"><i class="far fa-calendar-alt fa-fw"></i> 2026-10-19</div><div class="info-item-2">手机运行［CN］Slow damage教程</div></div><div class="info-2"><div class="info-item-1"> 本教程教大家在手机上通过模拟器运行《Slow Damage》中文版。 注：需要搭载 Luna 使用，安装的时候要转区，就是将语言环境等转成日文的，安装完成之后再转回去。  一、安装游戏  二、模拟器设置手机是骁龙的推荐用 winlator，win 版本选 9.21 那个，系统服务选正常。   三、补丁获取方式 🔗 相关阅读 手机版Lamento运行教程与常见报错解疑 手机运行［CN］Room No.9教程 ［CN］沉默的法则FD手机运行教程 Slow Damage DL版AI汉化补丁入正辅助指南  </div></div></div></a></div></div><hr class="custom-hr"/><div id="post-comment"><div class="comment-head"><div class="comment-headline"><i class="fas fa-comments fa-fw"></i><span> 旅人笺</span></div></div><div class="comment-wrap"><div><div id="twikoo-wrap"></div></div></div></div></div><div class="aside-content" id="aside-content"><div class="card-widget card-info text-center"><div class="avatar-img"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="/img/butterfly-icon.webp" onerror="this.onerror=null;this.src='/img/friend_404.gif'" alt="avatar"/></div><div class="author-info-name">Li_Myu</div><div class="author-info-description">🌸 菠萝海存诗录 🌸</div><div class="site-data"><a href="/archives/"><div class="headline">文章</div><div class="length-num">78</div></a><a href="/tags/"><div class="headline">标签</div><div class="length-num">28</div></a><a href="/categories/"><div class="headline">分类</div><div class="length-num">9</div></a></div><a id="card-info-btn" target="_blank" rel="noopener" href="https://tieba.baidu.com/f?kw=blg%E8%8F%A0%E8%90%9D%E5%B9%B2"><i class="fas fa-comments"></i><span>Follow Us</span></a><div class="card-info-social-icons"><a class="social-icon" href="https://github.com/ymqq127" target="_blank" title="Github"><i class="fab fa-github" style="color: #FF85A2;"></i></a><a class="social-icon" href="mailto:limyu@tutamail.com" target="_blank" title="邮箱"><i class="fas fa-envelope" style="color: #FF85A2;"></i></a><a class="social-icon" href="https://tieba.baidu.com/f?kw=blg%E8%8F%A0%E8%90%9D%E5%B9%B2&amp;fr=frs" target="_blank" title="贴吧"><i class="fas fa-fire" style="color: #FF85A2;"></i></a></div></div><div class="card-widget card-announcement"><div class="item-headline"><i class="fas fa-star"></i><span>公告</span></div><div class="announcement_content">这一页故事刚好等到你。<br>欢迎来到「花与玻璃的旅人」，<br>小站正在建设中，<br>可以随意坐一坐，歇一歇。<br><a class="apology-link" href="/apology/"><i class="fas fa-envelope"></i> 致歉声明</a></div></div><div class="sticky_layout"><div class="card-widget" id="card-toc"><div class="item-headline"><i class="fas fa-stream"></i><span>目录</span><span class="toc-percentage"></span></div><div class="toc-content is-expand"><ol class="toc"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%B8%80%E3%80%81%E5%85%88%E9%80%89%E8%B7%AF%E7%BA%BF%EF%BC%9A%E4%B8%89%E6%9D%A1%E8%B7%AF%E5%88%AB%E8%B5%B0%E6%B7%B7"><span class="toc-text">一、先选路线：三条路别走混</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%BA%8C%E3%80%81%E6%B8%B8%E6%88%8F%E6%80%BB%E7%9B%AE%E5%BD%95"><span class="toc-text">二、游戏总目录</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%B8%89%E3%80%81%E6%8C%89%E5%A4%84%E7%90%86%E5%99%A8%E9%80%89%E5%8F%82%E6%95%B0"><span class="toc-text">三、按处理器选参数</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%9B%9B%E3%80%81%E6%8A%A5%E9%94%99%E9%80%9F%E6%9F%A5"><span class="toc-text">四、报错速查</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%BA%94%E3%80%81%E6%8F%90%E9%97%AE%E5%89%8D%E8%87%AA%E6%9F%A5%E6%B8%85%E5%8D%95"><span class="toc-text">五、提问前自查清单</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%9B%B8%E5%85%B3%E9%98%85%E8%AF%BB"><span class="toc-text">相关阅读</span></a></li></ol></div></div><div class="card-widget card-hot-post"><div class="item-headline"><i class="fas fa-fire"></i><span>热门文章</span></div><div class="aside-list"><div class="aside-list-item"><div class="hot-rank hot-rank-top">1</div><div class="content"><a class="title" href="/posts/56950e97.html" title="AVG资源汇总指路站（文游+单机+工具）">AVG资源汇总指路站（文游+单机+工具）</a><div class="hot-pv"><i class="fas fa-eye"></i><span>88</span></div></div></div><div class="aside-list-item"><div class="hot-rank hot-rank-top">2</div><div class="content"><a class="title" href="/posts/ba648209.html" title="【资源】AVG游戏个人常用网站汇总">【资源】AVG游戏个人常用网站汇总</a><div class="hot-pv"><i class="fas fa-eye"></i><span>24</span></div></div></div><div class="aside-list-item"><div class="hot-rank hot-rank-top">3</div><div class="content"><a class="title" href="/posts/128ef5d7.html" title="【汇总】DMMd全系列资源·教程·攻略综合索引">【汇总】DMMd全系列资源·教程·攻略综合索引</a><div class="hot-pv"><i class="fas fa-eye"></i><span>14</span></div></div></div><div class="aside-list-item"><div class="hot-rank">4</div><div class="content"><a class="title" href="/posts/3c370aaa.html" title="DL上购买Lucky dog系列作品教程">DL上购买Lucky dog系列作品教程</a><div class="hot-pv"><i class="fas fa-eye"></i><span>13</span></div></div></div><div class="aside-list-item"><div class="hot-rank">5</div><div class="content"><a class="title" href="/posts/10615ddc.html" title="【资源·工具】AVG/ADV通用机翻工具（文本翻译器）汇总">【资源·工具】AVG/ADV通用机翻工具（文本翻译器）汇总</a><div class="hot-pv"><i class="fas fa-eye"></i><span>9</span></div></div></div></div></div><div class="card-widget card-recent-post"><div class="item-headline"><i class="fas fa-history"></i><span>最新文章</span></div><div class="aside-list"><div class="aside-list-item"><a class="thumbnail" href="/posts/7a3d9c21.html" title="【汇总】手机运行 BLG 游戏总目录 + 报错速查"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="/img/emulator-tools/image1.webp" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="【汇总】手机运行 BLG 游戏总目录 + 报错速查"/></a><div class="content"><a class="title" href="/posts/7a3d9c21.html" title="【汇总】手机运行 BLG 游戏总目录 + 报错速查">【汇总】手机运行 BLG 游戏总目录 + 报错速查</a><time datetime="2026-12-23T10:45:00.000Z" title="发表于 2026-12-23 18:45:00">2026-12-23</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/posts/3c370aaa.html" title="DL上购买Lucky dog系列作品教程"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="/img/luckydog-buy/image1.webp" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="DL上购买Lucky dog系列作品教程"/></a><div class="content"><a class="title" href="/posts/3c370aaa.html" title="DL上购买Lucky dog系列作品教程">DL上购买Lucky dog系列作品教程</a><time datetime="2026-12-12T13:40:00.000Z" title="发表于 2026-12-12 21:40:00">2026-12-12</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/posts/d0fee1c1.html" title="オメルタ CODE：TY破解补丁运行教程"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="/img/omerta-code-ty/image1.webp" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="オメルタ CODE：TY破解补丁运行教程"/></a><div class="content"><a class="title" href="/posts/d0fee1c1.html" title="オメルタ CODE：TY破解补丁运行教程">オメルタ CODE：TY破解补丁运行教程</a><time datetime="2026-12-11T14:30:00.000Z" title="发表于 2026-12-11 22:30:00">2026-12-11</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/posts/8be5eafc.html" title="手机啃机翻玩沉默的法则戒教程"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="/img/omerta-jie/image1.webp" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="手机啃机翻玩沉默的法则戒教程"/></a><div class="content"><a class="title" href="/posts/8be5eafc.html" title="手机啃机翻玩沉默的法则戒教程">手机啃机翻玩沉默的法则戒教程</a><time datetime="2026-12-10T08:15:00.000Z" title="发表于 2026-12-10 16:15:00">2026-12-10</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/posts/faf58639.html" title="【入吧必看】向导告示2.0——绝赞菠萝干精致餐具+用餐指南"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="/img/blg-guide2/image1.webp" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="【入吧必看】向导告示2.0——绝赞菠萝干精致餐具+用餐指南"/></a><div class="content"><a class="title" href="/posts/faf58639.html" title="【入吧必看】向导告示2.0——绝赞菠萝干精致餐具+用餐指南">【入吧必看】向导告示2.0——绝赞菠萝干精致餐具+用餐指南</a><time datetime="2026-12-01T11:00:00.000Z" title="发表于 2026-12-01 19:00:00">2026-12-01</time></div></div></div></div></div></div></main><footer id="footer"><div class="footer-other"><div class="footer-copyright"><span class="copyright">&copy;&nbsp;2026 By Li_Myu</span><span class="framework-info"><span>框架 </span><a target="_blank" rel="noopener" href="https://hexo.io">Hexo 8.1.1</a><span class="footer-separator">|</span><span>主题 </span><a target="_blank" rel="noopener" href="https://github.com/jerryc127/hexo-theme-butterfly">Butterfly 5.5.4</a></span></div></div></footer></div><div id="rightside"><div id="rightside-config-hide"><button id="readmode" type="button" title="阅读模式"><i class="fas fa-book-open"></i></button><button id="darkmode" type="button" title="日间和夜间模式切换"><i class="fas fa-adjust"></i></button><button id="hide-aside-btn" type="button" title="单栏和双栏切换"><i class="fas fa-arrows-alt-h"></i></button></div><div id="rightside-config-show"><button id="rightside-config" type="button" title="设置"><i class="fas fa-cog fa-spin"></i></button><button class="close" id="mobile-toc-button" type="button" title="目录"><i class="fas fa-list-ul"></i></button><a id="to_comment" href="#post-comment" title="前往评论"><i class="fas fa-comments"></i></a><button id="go-up" type="button" title="回到顶部"><span class="scroll-percent"></span><i class="fas fa-arrow-up"></i></button></div></div><div><script src="/js/utils.js?v=5.5.4"></script><script src="/js/main.js?v=5.5.4"></script><script src="/js/vendor/fancybox.umd.js"></script><script src="/js/vendor/instantpage.js" type="module"></script><script src="/js/vendor/lazyload.iife.min.js"></script><script src="/js/vendor/snackbar.min.js"></script><div class="js-pjax"><script>(() => {
+  const isShuoshuo = GLOBAL_CONFIG_SITE.pageType === 'shuoshuo'
+  const option = {"lang":"zh-CN"}
+
+  const getCount = () => {
+    const countELement = document.getElementById('twikoo-count')
+    if(!countELement) return
+    twikoo.getCommentsCount({
+      envId: 'https://sweet-kangaroo-71b5b8.netlify.app/.netlify/functions/twikoo',
+      region: '',
+      urls: [window.location.pathname],
+      includeReply: false
+    }).then(res => {
+      countELement.textContent = (res[0] && res[0].count) || 0
+    }).catch(err => {
+      console.error(err)
+    })
+  }
+
+  const init = (el = document, path = location.pathname) => {
+    twikoo.init({
+      el: el.querySelector('#twikoo-wrap'),
+      envId: 'https://sweet-kangaroo-71b5b8.netlify.app/.netlify/functions/twikoo',
+      region: '',
+      onCommentLoaded: () => {
+        btf.loadLightbox(document.querySelectorAll('#twikoo .tk-content img:not(.tk-owo-emotion)'))
+      },
+      ...option,
+      path: isShuoshuo ? path : (option && option.path) || path
+    })
+
+    GLOBAL_CONFIG_SITE.pageType === 'post' && getCount()
+
+    isShuoshuo && (window.shuoshuoComment.destroyTwikoo = () => {
+      if (el.children.length) {
+        el.innerHTML = ''
+        el.classList.add('no-comment')
+      }
+    })
+  }
+
+  const loadTwikoo = (el, path) => {
+    if (typeof twikoo === 'object') setTimeout(() => init(el, path), 0)
+    else btf.getScript('/js/vendor/twikoo.all.min.js').then(() => init(el, path))
+  }
+
+  if (isShuoshuo) {
+    'Twikoo' === 'Twikoo'
+      ? window.shuoshuoComment = { loadComment: loadTwikoo }
+      : window.loadOtherComment = loadTwikoo
+    return
+  }
+
+  if ('Twikoo' === 'Twikoo' || !true) {
+    if (true) btf.loadComment(document.getElementById('twikoo-wrap'), loadTwikoo)
+    else loadTwikoo()
+  } else {
+    window.loadOtherComment = loadTwikoo
+  }
+})()</script></div><script>window.__esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+window.__safeHref = u => { try { const x = new URL(u, location.origin); return x.origin === location.origin ? x.pathname + x.search + x.hash : '#' } catch (e) { return '#' } };
+window.newestComments = {
+  changeContent: content => {
+    if (content === '') return content
+
+    content = content.replace(/<img.*?src="(.*?)"?[^\>]+>/ig, '[图片]') // replace image link
+    content = content.replace(/<a[^>]+?href=["']?([^"']+)["']?[^>]*>([^<]+)<\/a>/gi, '[链接]') // replace url
+    content = content.replace(/<pre><code>.*?<\/pre>/gi, '[代码]') // replace code
+    content = content.replace(/<code>.*?<\/code>/gi, '[代码]') // replace code
+    content = content.replace(/<[^>]+>/g, "") // remove html tag
+
+    if (content.length > 150) {
+      content = content.substring(0, 150) + '...'
+    }
+    return content
+  },
+
+  generateHtml: (array, ele) => {
+    let result = ''
+
+    if (array.length) {
+      for (let i = 0; i < array.length; i++) {
+        result += '<div class="aside-list-item">'
+
+        if (true && array[i].avatar) {
+          const imgAttr = 'data-lazy-src'
+          const lazyloadNative = ''
+          result += `<a href="${__safeHref(array[i].url)}" class="thumbnail"><img ${imgAttr}="${__esc(array[i].avatar)}" alt="${__esc(array[i].nick)}" ${lazyloadNative}></a>`
+        }
+
+        result += `<div class="content">
+        <a class="comment" href="${__safeHref(array[i].url)}" title="${__esc(array[i].content)}">${__esc(array[i].content)}</a>
+        <div class="name"><span>${__esc(array[i].nick)} / </span><time datetime="${__esc(array[i].date)}">${btf.diffDate(array[i].date, true)}</time></div>
+        </div></div>`
+      }
+    } else {
+      result += '暂无评论'
+    }
+
+    ele.innerHTML = result
+    window.lazyLoadInstance && window.lazyLoadInstance.update()
+    window.pjax && window.pjax.refresh(ele)
+  },
+
+  newestCommentInit: (name, getComment) => {
+    const $dom = document.querySelector('#card-newest-comments .aside-list')
+    if ($dom) {
+      const data = btf.saveToLocal.get(name)
+      if (data) {
+        newestComments.generateHtml(JSON.parse(data), $dom)
+      } else {
+        getComment($dom)
+      }
+    }
+  },
+
+  run: (name, getComment) => {
+    newestComments.newestCommentInit(name, getComment)
+    btf.addGlobalFn('pjaxComplete', () => newestComments.newestCommentInit(name, getComment), name)
+  }
+}</script><script>window.addEventListener('load', () => {
+  const keyName = 'twikoo-newest-comments'
+  const { changeContent, generateHtml, run } = window.newestComments
+
+  const getComment = ele => {
+    const runTwikoo = () => {
+      twikoo.getRecentComments({
+        envId: 'https://sweet-kangaroo-71b5b8.netlify.app/.netlify/functions/twikoo',
+        region: '',
+        pageSize: 6,
+        includeReply: true
+      }).then(res => {
+        const twikooArray = res.map(e => {
+          return {
+            'content': changeContent(e.comment),
+            'avatar': e.avatar,
+            'nick': e.nick,
+            'url': e.url + '#' + e.id,
+            'date': new Date(e.created).toISOString()
+          }
+        })
+
+        btf.saveToLocal.set(keyName, JSON.stringify(twikooArray), 10/(60*24))
+        generateHtml(twikooArray, ele)
+      }).catch(err => {
+        console.error(err)
+        ele.textContent= "无法获取评论，请确认相关配置是否正确"
+      })
+    }
+
+    if (typeof twikoo === 'object') {
+      runTwikoo()
+    } else {
+      btf.getScript('/js/vendor/twikoo.all.min.js').then(runTwikoo)
+    }
+  }
+
+  run(keyName, getComment)
+})</script><script defer src="/js/pink-bundle.min.js?v=20261130a"></script><script defer src="/js/image-lightbox.js"></script><script defer src="/js/sw-update.js"></script><script>function bind404Search(){var t=document.getElementById('error404-search-trigger'),b=document.querySelector('#search-button > .search');if(t&&b)t.addEventListener('click',function(){b.click()})}document.readyState==='loading'?document.addEventListener('DOMContentLoaded',bind404Search):bind404Search()</script><script defer src="/js/stats.js"></script><script defer src="/js/visitor-watermark.js"></script><script src="/js/vendor/pjax.min.js" defer="defer"></script><script>document.addEventListener('DOMContentLoaded', () => {
+  const pjaxSelectors = ["head > title","#config-diff","#body-wrap","#rightside-config-hide","#rightside-config-show",".js-pjax"]
+
+  window.pjax = new Pjax({
+    elements: 'a:not([target="_blank"])',
+    selectors: pjaxSelectors,
+    cacheBust: false,
+    analytics: true,
+    scrollRestoration: false
+  })
+
+  const triggerPjaxFn = (val) => {
+    if (!val) return
+    Object.values(val).forEach(fn => {
+      try {
+        fn()
+      } catch (err) {
+        console.debug('Pjax callback failed:', err)
+      }
+    })
+  }
+
+  document.addEventListener('pjax:send', () => {
+    // removeEventListener
+    btf.removeGlobalFnEvent && btf.removeGlobalFnEvent('pjaxSendOnce')
+    btf.removeGlobalFnEvent && btf.removeGlobalFnEvent('themeChange')
+
+    // reset readmode
+    const $bodyClassList = document.body.classList
+    if ($bodyClassList.contains('read-mode')) $bodyClassList.remove('read-mode')
+
+    triggerPjaxFn(window.globalFn && window.globalFn.pjaxSend)
+  })
+
+  document.addEventListener('pjax:complete', () => {
+    btf.removeGlobalFnEvent && btf.removeGlobalFnEvent('pjaxCompleteOnce')
+    document.querySelectorAll('script[data-pjax]').forEach(item => {
+      const newScript = document.createElement('script')
+      const content = item.text || item.textContent || item.innerHTML || ""
+      Array.from(item.attributes).forEach(attr => newScript.setAttribute(attr.name, attr.value))
+      newScript.appendChild(document.createTextNode(content))
+      item.parentNode.replaceChild(newScript, item)
+    })
+
+    triggerPjaxFn(window.globalFn && window.globalFn.pjaxComplete)
+  })
+
+  document.addEventListener('pjax:error', e => {
+    if (e.request.status === 404) {
+      true
+        ? pjax.loadUrl('/404.html')
+        : window.location.href = e.request.responseURL
+    }
+  })
+})</script><div id="local-search"><div class="search-dialog"><nav class="search-nav"><span class="search-dialog-title">搜索</span><i class="fas fa-spinner fa-pulse" id="loading-status" hidden="hidden"></i><button class="search-close-button"><i class="fas fa-times"></i></button></nav><div class="text-center" id="loading-database"><i class="fas fa-spinner fa-pulse"></i><span>  数据加载中</span></div><div class="local-search-input"><input placeholder="搜索文章..." type="text"/></div><hr/><div id="local-search-results"></div><div class="ais-Pagination" id="local-search-pagination" style="display:none;"><ul class="ais-Pagination-list"></ul></div><div id="local-search-stats"></div></div><div id="search-mask"></div><script src="/js/search/local-search.js?v=5.5.4"></script></div></div></body></html>

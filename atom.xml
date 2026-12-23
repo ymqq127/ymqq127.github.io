@@ -10,7 +10,26 @@
   <rights>All rights reserved 2026, Li_Myu</rights>
   <subtitle>菠萝海存诗录</subtitle>
   <title>花与玻璃的旅人</title>
-  <updated>2026-12-23T02:18:48.245Z</updated>
+  <updated>2026-12-23T10:46:12.638Z</updated>
+  <entry>
+    <author>
+      <name>Li_Myu</name>
+    </author>
+    <category term="资源索引" scheme="https://ymqq127.github.io/categories/%E8%B5%84%E6%BA%90%E7%B4%A2%E5%BC%95/"/>
+    <category term="资源汇总" scheme="https://ymqq127.github.io/tags/%E8%B5%84%E6%BA%90%E6%B1%87%E6%80%BB/"/>
+    <category term="解疑" scheme="https://ymqq127.github.io/tags/%E8%A7%A3%E7%96%91/"/>
+    <category term="手机运行" scheme="https://ymqq127.github.io/tags/%E6%89%8B%E6%9C%BA%E8%BF%90%E8%A1%8C/"/>
+    <category term="模拟器" scheme="https://ymqq127.github.io/tags/%E6%A8%A1%E6%8B%9F%E5%99%A8/"/>
+    <content>
+      <![CDATA[<p>手机跑 BLG 游戏，坑基本不在「下载」，而在<strong>选错路线</strong>：明明有现成的 ONS 移植版却去装 winlator，或者明明要保立绘却用了会丢立绘的 ONS 版。这篇把站内已有的手机运行教程按「路线 → 作品 → 报错」重新排一遍，先看路线再查表，能省掉大半折腾。</p><blockquote><p>资料来源：站内各作品教程、<a href="/posts/e4f8a2c6.html">【模拟器工具】手机平板安卓苹果PS系列等杂七杂八堆积传送</a>、<a href="/posts/d829aeec.html">【常见问题+解决方法】BLG相关AVG通用解疑教学向综合汇总</a> 及对应贴吧原帖。</p></blockquote><h2 id="一、先选路线：三条路别走混"><a href="#一、先选路线：三条路别走混" class="headerlink" title="一、先选路线：三条路别走混"></a>一、先选路线：三条路别走混</h2><table><thead><tr><th>路线</th><th>适用情况</th><th>常用模拟器</th><th>代价</th></tr></thead><tbody><tr><td>移植版直跑</td><td>已有 ONS &#x2F; krkr2 移植版的作品（DMMd 本篇、sweet pool）</td><td>Mine、ONScripter、小鸡模拟器、krkr2（安卓）、xp3player（苹果）</td><td>最省事，但移植版常有立绘缺失、无 FD、CG&#x2F;声音 bug</td></tr><tr><td>PC 环境模拟器</td><td>只有电脑版，或要完整立绘与剧情</td><td>ExaGear（老游戏&#x2F;老汉化）、winlator（新游戏&#x2F;新汉化）、盖世模拟器</td><td>需要装 DX、配容器与显卡驱动，看处理器和兼容性</td></tr><tr><td>掌机模拟器</td><td>本身有 PSP &#x2F; PSV 版本</td><td>PPSSPP、小鸡模拟器、悟饭游戏厅、iOS 版 PSP 模拟器</td><td>仅限对应掌机版本，不等于电脑版</td></tr></tbody></table><p><strong>一句话判断</strong>：有 ONS&#x2F;krkr 移植版、只求能玩 → 走第一条；要求立绘完整、要玩 FD → 安卓走 ExaGear 或 winlator；只有 PSP 版 → 走第三条。苹果 iOS 没有 ExaGear &#x2F; winlator，优先找 ONS、krkr2 或 xp3player 版本；Mac 电脑端另见 <a href="/posts/aea85ce9.html">【教程向】苹果电脑Mac OS系统运行DMMd以及类似游戏方法</a> 与 <a href="/posts/efc92fcc.html">【游戏】MacOS Big Sur版模拟器安装游玩教程</a>。</p><h2 id="二、游戏总目录"><a href="#二、游戏总目录" class="headerlink" title="二、游戏总目录"></a>二、游戏总目录</h2><p>按作品对照，点教程名进详情页；「关键设置」只列最容易卡住的那一项。</p><table><thead><tr><th>作品 &#x2F; 版本</th><th>路线与模拟器</th><th>关键设置与已知限制</th><th>站内教程</th></tr></thead><tbody><tr><td>DMMd 本篇（ONS 移植汉化版）</td><td>ONS：Mine &#x2F; ONScripter &#x2F; 小鸡模拟器</td><td>三个小孩出场后<strong>立绘全部缺失</strong>，属移植 bug 不可修；无手机版 FD；诺伊兹线花屏乱码属正常演出</td><td><a href="/posts/259f3b9c.html">ONS 移植攻略</a>、<a href="/posts/2a8212c3.html">ONS 移植版教程</a>、<a href="/posts/b8e4d7a3.html">ONS 攻略答疑</a></td></tr><tr><td>DMMd 本篇 + 续篇 FD（PC 版）</td><td>ExaGear 跑电脑版</td><td>必须装 DX，否则有声音但黑屏或直接黑屏；用电脑版包绕开 ONS 立绘问题</td><td><a href="/posts/a253deb3.html">手机上运行 DMMd 本篇与续篇·解决立绘问题</a></td></tr><tr><td>sweet pool（甜池子）</td><td>ONS 移植版</td><td>手机解压失败就换解压工具；存在移植缺失结局，攻略按手机版专属对照</td><td><a href="/posts/d2a8ecfe.html">用手机游玩甜池子！</a></td></tr><tr><td>Lamento</td><td>ExaGear 跑电脑版</td><td><strong>没有 ONS 版，也没有 krkr 版</strong>；NC 社除咎狗台版繁中外均无 xp3 文件，不能用 krkr 跑；存读档卡死靠试模拟器版本</td><td><a href="/posts/7c3e9b1a.html">手机版Lamento运行教程与常见报错解疑</a></td></tr><tr><td>Lucky dog1 + bad egg</td><td>ExaGear</td><td>建 <code>ExaGear</code> 文件夹对应模拟器 E 盘；图形驱动按处理器选；安装进度条卡在最后一点时退出重进即可</td><td><a href="/posts/a4f22720.html">手机运行Lucky dog1+bad egg教程</a></td></tr><tr><td>Slow Damage 中文版</td><td>winlator（骁龙 Win 9.21）+ Luna</td><td>安装时转日区，装完再转回；需搭载 Luna 翻译器</td><td><a href="/posts/5921c594.html">手机运行［CN］Slow damage教程</a></td></tr><tr><td>Room No.9 中文版</td><td>winlator</td><td>Win 9.13；骁龙选 Turnip + DXVK，天玑选 WinD3D + 背景音乐音频驱动；启动时弹 D3D&#x2F;GPU 报错点 OK 即可</td><td><a href="/posts/30666ee5.html">手机运行［CN］Room No.9教程</a></td></tr><tr><td>沉默的法则 FD（CODE:TYCOON）</td><td>winlator + Luna + 免认证补丁</td><td>容器 Win 9.13，图形加速 WinD3D 或 VKD3D；Luna 关闭传统翻译源、开 sqlite 翻译记录导入汉化补丁，可能需多次重启</td><td><a href="/posts/67e86a86.html">［CN］沉默的法则FD手机运行教程</a></td></tr><tr><td>沉默的法则 戒（THE LEGACY）</td><td>winlator + PPSSPP(PC) + Luna</td><td>手机文件管理先建 <code>Exagear</code> 文件夹统一放资源</td><td><a href="/posts/8be5eafc.html">手机啃机翻玩沉默的法则戒教程</a></td></tr><tr><td>オメルタ CODE：TY</td><td>模拟器或电脑端 + 破解补丁</td><td>模拟器端需先用启动密码给文件夹命名，再在模拟器内重命名复制、粘贴密码</td><td><a href="/posts/d0fee1c1.html">オメルタ CODE：TY破解补丁运行教程</a></td></tr><tr><td>咎狗之血 True Blood（PC 版）</td><td>骁龙 winlator &#x2F; 天玑·麒麟盖世模拟器 + Luna</td><td>winlator 可全屏但 Luna 可能要双击 ×5、不能播 OP；盖世能播 OP 但有声无画面，播完把兼容层切到 wine9.13 否则卡死；进 OP 前读跳过存档</td><td><a href="/posts/131fd887.html">手机啃机翻玩咎狗の血True Blood教程</a></td></tr><tr><td>咎狗之血（古早简中汉化版）</td><td>ExaGear ED3.0.1 &#x2F; winlator</td><td>古早简中版在 ExaGear 上不会卡死；winlator 更简便且性能更好；嫌麻烦直接跑台版繁中（krkr2 &#x2F; xp3player）</td><td><a href="/posts/ec766966.html">咎狗之血手机版★汉化简体中文旧版本</a></td></tr><tr><td>咎狗之血 TrueBloodPortable（PSP 版）</td><td>安卓：悟饭游戏厅 &#x2F; 小鸡模拟器；iOS：PSP 模拟器</td><td>库内搜「咎狗」可直装直玩，不必手动处理</td><td><a href="/posts/e42606a0.html">【PSP游戏·日文】咎狗之血TrueBloodPortable</a></td></tr><tr><td>模拟器与工具入口</td><td>ONS &#x2F; krkr &#x2F; PS &#x2F; ExaGear &#x2F; winlator &#x2F; 盖世 &#x2F; yuzu</td><td>各模拟器贴吧与 B 站教程入口汇总</td><td><a href="/posts/e4f8a2c6.html">模拟器工具堆积传送</a></td></tr></tbody></table><h2 id="三、按处理器选参数"><a href="#三、按处理器选参数" class="headerlink" title="三、按处理器选参数"></a>三、按处理器选参数</h2><p>模拟器的兼容性高度依赖芯片，同一份教程照抄参数不一定能跑，按自己的处理器对号入座：</p><ul><li><strong>骁龙</strong>：winlator 为主。图形驱动选 <code>Turnip</code>，图形加速 <code>DXVK</code> 或 <code>WinD3D</code>；Room No.9 用 Wine 9.13，Slow Damage 用 Win 9.21，咎狗 TB 与沉默的法则戒用 9.13。容量与分辨率按游戏内分辨率设（如 1920×1080），设置完务必点右下角对勾保存。</li><li><strong>天玑</strong>：winlator 图形加速选 <code>WinD3D</code>，音频驱动选「背景音乐」那项，否则会爆音（Room No.9 实测）；咎狗 TB 推荐盖世模拟器。</li><li><strong>麒麟</strong>：咎狗 TB 推荐盖世模拟器；Room No.9 教程作者无麒麟设备，未验证。</li><li><strong>老设备 &#x2F; 古早简中汉化</strong>：ExaGear 资源与教程最多，咎狗简中版 ED3.0.1 即可；若出现音画延迟可打延迟补丁（咎狗本身一般不需要）。</li></ul><h2 id="四、报错速查"><a href="#四、报错速查" class="headerlink" title="四、报错速查"></a>四、报错速查</h2><p>按现象查，先做最上面的通用三板斧：<strong>重下重解压游戏包 → 换模拟器版本 → 确认游戏版本与攻略版本一致</strong>。手机模拟电脑本身不稳定，多数问题靠这三步能解决。</p><table><thead><tr><th>现象</th><th>原因</th><th>处置</th><th>详见</th></tr></thead><tbody><tr><td>三个小孩出场后立绘全没了</td><td>DMMd ONS 移植版固有 bug，无法修复</td><td>要完整立绘就改用 ExaGear 跑电脑版</td><td><a href="/posts/2a8212c3.html">ONS 移植版教程</a>、<a href="/posts/a253deb3.html">ExaGear 立绘方案</a></td></tr><tr><td>有声音但黑屏、闪黑屏、白屏又黑</td><td>ExaGear 未安装 DX 或环境配置不对</td><td>进环境管理手动装 DX；装完仍黑屏则重下重解压、换模拟器版本</td><td><a href="/posts/a253deb3.html">ExaGear DMMd 教程</a></td></tr><tr><td>启动弹 D3D 报错 + GPU 报错</td><td>Room No.9 在 winlator 下的已知启动弹窗</td><td>两个都点 OK，等待约 5 分钟；首次进入黑屏一段时间属正常</td><td><a href="/posts/30666ee5.html">Room No.9 教程</a></td></tr><tr><td>进 OP 卡死 &#x2F; 看不到 OP</td><td>模拟器扛不住 OP 演出</td><td>读跳过 OP 的存档；盖世模拟器 OP 有声无画面，播完把兼容层切 wine9.13</td><td><a href="/posts/131fd887.html">咎狗 TB 教程</a></td></tr><tr><td>存档 &#x2F; 读档卡死、读档界面转不出</td><td>手机模拟 PC 的通病</td><td>换最适合自己设备的模拟器版本；Room No.9 存档慢但不会卡死，耐心等；ONS 版 DMMd 存档别占人物分支位 6&#x2F;8&#x2F;10&#x2F;12&#x2F;14</td><td><a href="/posts/7c3e9b1a.html">Lamento 报错解疑</a>、<a href="/posts/b8e4d7a3.html">ONS 攻略答疑</a></td></tr><tr><td>诺伊兹线花屏乱码</td><td>与电脑版一致的演出效果</td><td>一直点击等选项出现即可，不是坏档</td><td><a href="/posts/b8e4d7a3.html">ONS 攻略答疑</a></td></tr><tr><td>找不到 exe、游戏没显示、npa 不会解</td><td>分卷包没解压完或解压位置不对</td><td>用支持分卷的解压工具完整解压 part1，把整个游戏目录放进模拟器对应的 E 盘文件夹</td><td><a href="/posts/a253deb3.html">ExaGear DMMd 教程</a></td></tr><tr><td>解压提示损坏 &#x2F; 文件太大导不出</td><td>手机解压器能力不足或网盘在线解压出错</td><td>改用手机本地解压软件，或在模拟器内用自带的 7z 解压</td><td><a href="/posts/67e86a86.html">沉默的法则 FD 教程</a></td></tr><tr><td>安装进度条卡在最后一点</td><td>实际已经安装完，进度显示未刷新</td><td>退出模拟器重新进入即可</td><td><a href="/posts/a4f22720.html">Lucky dog1 教程</a></td></tr><tr><td>FPS 卡死不动或游戏闪退</td><td>模拟器后台状态异常</td><td>退出模拟器、清理后台后重新进入；仍未恢复就换版本</td><td><a href="/posts/131fd887.html">咎狗 TB 教程</a></td></tr><tr><td>Luna 起不来、汉化补丁导不进</td><td>手机与模拟器兼容性 + 容器状态</td><td>退出容器重进，多次重复「开游戏 → 启动 Luna → 导入补丁」；winlator 启动 Luna 可能要双击 ×5；盖世下不能全屏；补丁导入前关闭传统翻译源、开启 sqlite 翻译记录</td><td><a href="/posts/67e86a86.html">沉默的法则 FD 教程</a>、<a href="/posts/131fd887.html">咎狗 TB 教程</a></td></tr><tr><td>声音卡顿、电音、爆音</td><td>驱动或延迟问题</td><td>ExaGear 可打声音延迟补丁；天玑在 winlator 里把音频驱动换成「背景音乐」</td><td><a href="/posts/ec766966.html">咎狗手机版</a>、<a href="/posts/30666ee5.html">Room No.9 教程</a></td></tr><tr><td>画面只显示一半、小人动不了</td><td>容器分辨率与游戏内分辨率不匹配</td><td>按游戏内分辨率重设容器分辨率（如 1920×1080）</td><td><a href="/posts/a253deb3.html">ExaGear DMMd 教程</a></td></tr><tr><td>提示「Windows 保护」、文件被秒删</td><td>杀毒软件 &#x2F; 电脑管家拦截</td><td>手动加白名单、加信任；倒卖盗卖包常夹带恶意脚本，别用</td><td><a href="/posts/d829aeec.html">BLG 通用解疑汇总</a>、<a href="/posts/a558fd43.html">Windows 报错解决教程</a></td></tr><tr><td>攻略对不上、缺选项缺剧情</td><td>查错攻略版本，或模拟器运行 PC 版的通病</td><td>先按对应版本核对攻略；确认无误仍缺内容就重下重装、换游戏包&#x2F;模拟器，台版繁中一般更稳</td><td><a href="/posts/ec766966.html">咎狗手机版</a></td></tr></tbody></table><h2 id="五、提问前自查清单"><a href="#五、提问前自查清单" class="headerlink" title="五、提问前自查清单"></a>五、提问前自查清单</h2><p>带问题去答疑帖或楼中楼之前，把这几项备齐，能少走很多来回：</p><ol><li>手机型号、芯片（骁龙 &#x2F; 天玑 &#x2F; 麒麟）、系统版本；</li><li>模拟器名称与版本、容器 Win 版本、显卡驱动与图形加速选项；</li><li>游戏的具体版本（PC 电脑版 &#x2F; ONS 移植版 &#x2F; 简中民汉 &#x2F; 日版 &#x2F; 台版繁中 &#x2F; PSP 版）；</li><li>卡在第几步、完整报错文字或截图；</li><li>已试过哪些排查（重下重解压、换模拟器、换版本）。</li></ol><p>答疑入口：站内汇总见 <a href="/posts/d829aeec.html">BLG 相关 AVG 通用解疑教学向综合汇总</a> 与 <a href="/posts/b8a46cef.html">DMMd 民间汉化版解疑汇总</a>；模拟器专门的教程与补丁去 <strong>ExaGear 吧</strong>、<strong>winlator 吧</strong>、<strong>ONS 模拟器吧</strong>、<strong>面包工坊吧</strong> 以及 B 站对应关键词查，比零散提问快得多。</p><h2 id="相关阅读"><a href="#相关阅读" class="headerlink" title="相关阅读"></a>相关阅读</h2><ul><li><a href="/posts/128ef5d7.html">【汇总】DMMd全系列资源·教程·攻略综合索引</a></li><li><a href="/posts/56950e97.html">AVG资源汇总指路站（文游+单机+工具）</a></li><li><a href="/posts/10615ddc.html">【资源·工具】AVG&#x2F;ADV通用机翻工具（文本翻译器）汇总</a></li><li><a href="/posts/a3f8c2d1.html">AI汉化版游戏制作教程</a></li><li><a href="/posts/1eeaa783.html">花璃戏单</a></li></ul>]]>
+    </content>
+    <id>https://ymqq127.github.io/posts/7a3d9c21.html</id>
+    <link href="https://ymqq127.github.io/posts/7a3d9c21.html"/>
+    <published>2026-12-23T10:45:00.000Z</published>
+    <summary>把站内散落的手机运行教程按作品、模拟器和报错现象整合成一张总表：先选路线再查游戏，覆盖 ONS、ExaGear、winlator、盖世、krkr2 与 PSP 模拟器，附常见报错速查与提问自查清单。</summary>
+    <title>【汇总】手机运行 BLG 游戏总目录 + 报错速查</title>
+    <updated>2026-12-23T10:46:12.638Z</updated>
+  </entry>
   <entry>
     <author>
       <name>Li_Myu</name>
@@ -26,7 +45,7 @@
     <published>2026-12-12T13:40:00.000Z</published>
     <summary>通过 Bitcash 购买 DL 点数，在 DLSite 上购买 Lucky dog 系列作品的完整图文教程。涵盖 Bitcash 注册、支付宝充值、DL 账号注册、购物车结算与 Bitcash 支付全流程。</summary>
     <title>DL上购买Lucky dog系列作品教程</title>
-    <updated>2026-12-23T02:18:48.245Z</updated>
+    <updated>2026-12-23T10:46:12.637Z</updated>
   </entry>
   <entry>
     <author>
@@ -45,7 +64,7 @@
     <published>2026-12-11T14:30:00.000Z</published>
     <summary>《オメルタ CODE：TY》破解补丁的运行教程，分别说明电脑与模拟器（Winlator）两种环境下的使用方法，含以密码命名文件夹、模拟器内重命名复制、调出手机键盘粘贴密码的完整图文步骤。</summary>
     <title>オメルタ CODE：TY破解补丁运行教程</title>
-    <updated>2026-12-23T02:18:48.248Z</updated>
+    <updated>2026-12-23T10:46:12.639Z</updated>
   </entry>
   <entry>
     <author>
@@ -64,7 +83,7 @@
     <published>2026-12-10T08:15:00.000Z</published>
     <summary>手机通过 winlator 模拟器 + PPSSPP + Luna 翻译器啃机翻玩《沉默的法则 戒》（オメルタ 沈黙の掟 THE LEGACY）的图文教程，含容器配置、载入游戏与翻译源设置。</summary>
     <title>手机啃机翻玩沉默的法则戒教程</title>
-    <updated>2026-12-23T02:18:48.248Z</updated>
+    <updated>2026-12-23T10:46:12.639Z</updated>
   </entry>
   <entry>
     <author>
@@ -81,7 +100,7 @@
     <published>2026-12-01T11:00:00.000Z</published>
     <summary>BLG 菠萝干吧 2.0 入吧指南：吧务告示、月笺/魔曰等密语的使用说明、战略据点与避雷名单、简规、辩诬，以及为什么一直请大家关注本吧。</summary>
     <title>【入吧必看】向导告示2.0——绝赞菠萝干精致餐具+用餐指南</title>
-    <updated>2026-12-23T02:18:48.246Z</updated>
+    <updated>2026-12-23T10:46:12.638Z</updated>
   </entry>
   <entry>
     <author>
@@ -101,7 +120,7 @@
       <![CDATA[PSV 版 DMMd re:code 新增 CG 鉴赏与版本说明：re:code 介绍、价格参考、性价比评估，以及红雀、敏克、库利亚、莲、V&T、水纪线与全通关彩蛋的新增 CG 图集。]]>
     </summary>
     <title>【资源+鉴赏】PSV版DMMd re：code 新增CG鉴赏</title>
-    <updated>2026-12-23T02:18:48.247Z</updated>
+    <updated>2026-12-23T10:46:12.639Z</updated>
   </entry>
   <entry>
     <author>
@@ -119,7 +138,7 @@
     <published>2026-12-01T09:00:00.000Z</published>
     <summary>Steam 与 JASTUSA 搜不到 N+C 社作品的原因与直达方式：JAST/Steam 作品列表与直达链接、平台语言说明、Steam 版和 JAST 一体版的区别与性价比，并汇总入正、补丁、下载、攻略、运行等教程索引。</summary>
     <title>【解疑】关于在Steam与JASTUSA官网搜索不到Nitro+CHiRAL社的作品</title>
-    <updated>2026-12-23T02:18:48.247Z</updated>
+    <updated>2026-12-23T10:46:12.639Z</updated>
   </entry>
   <entry>
     <author>
@@ -137,7 +156,7 @@
     <published>2026-12-01T08:00:00.000Z</published>
     <summary>DMMd 本篇 DLC 补丁与 fd 的关系说明：fd 是独立作品而不是本篇补丁、JAST 的 dlc 只补 Steam 阉割的剧情与 CG；附 fd 内容简介、水纪线与 re:code 的关系、系列入坑顺序推荐与入正提醒。</summary>
     <title>【解疑】关于DMMd本篇dlc补丁、fd、入坑顺序的强调说明</title>
-    <updated>2026-12-23T02:18:48.247Z</updated>
+    <updated>2026-12-23T10:46:12.639Z</updated>
   </entry>
   <entry>
     <author>
@@ -154,7 +173,7 @@
     <published>2026-12-01T07:30:00.000Z</published>
     <summary>sweet pool（甜池子/甜池）全版本通用攻略：6 个结局达成条件、本能/理性的红蓝选项机制、哲雄/睦/善弥三条路线的逐项选择表、隐藏结局「失忆」的开启条件，附注释版攻略图与基础操作指南。</summary>
     <title>【攻略+指南】sweet pool（甜池子/甜池）通用攻略、游戏指南</title>
-    <updated>2026-12-23T02:18:48.247Z</updated>
+    <updated>2026-12-23T10:46:12.638Z</updated>
   </entry>
   <entry>
     <author>
@@ -170,7 +189,7 @@
     <published>2026-11-30T04:00:00.000Z</published>
     <summary>花璃匣收录的 BL 游戏戏单，点击游戏名展开查看原文标题、中文标题、社团、简介与图片。</summary>
     <title>花璃戏单</title>
-    <updated>2026-12-23T02:18:48.248Z</updated>
+    <updated>2026-12-23T10:46:12.640Z</updated>
   </entry>
   <entry>
     <author>
@@ -187,7 +206,7 @@
     <published>2026-11-26T15:40:00.000Z</published>
     <summary>个人收藏的 AVG（视觉小说）常用网站：VNDB、月幕 Galgame、批评空间、Bangumi 等资料站， 以及 Steam、DLsite、JASTUSA、Getchu 等购买渠道，附每站用途说明。</summary>
     <title>【资源】AVG游戏个人常用网站汇总</title>
-    <updated>2026-12-23T02:18:48.248Z</updated>
+    <updated>2026-12-23T10:46:12.639Z</updated>
   </entry>
   <entry>
     <author>
@@ -205,7 +224,7 @@
     <published>2026-11-23T13:30:00.000Z</published>
     <summary>整理自贴吧的 sweet pool（甜池子）手机版运行教程，用 ONS 模拟器在安卓手机上游玩移植版，附资源、解压密码、补档地址与常见问题解答。</summary>
     <title>用手机游玩甜池子！</title>
-    <updated>2026-12-23T02:18:48.248Z</updated>
+    <updated>2026-12-23T10:46:12.640Z</updated>
   </entry>
   <entry>
     <author>
@@ -223,7 +242,7 @@
     <published>2026-11-23T13:25:00.000Z</published>
     <summary>从一则 DLsite 正版 DMMd 密钥认证失败的求助帖整理，记录从排查安装档、网络、驱动到定位 Win11 24H2 版本认证问题的完整过程，附官方公告的更新补丁解决方案。</summary>
     <title>【教程】DLsite正版游戏密钥认证失败排查与解决·Win11 24H2</title>
-    <updated>2026-12-23T02:18:48.247Z</updated>
+    <updated>2026-12-23T10:46:12.638Z</updated>
   </entry>
   <entry>
     <author>
@@ -241,7 +260,7 @@
     <published>2026-11-23T13:15:00.000Z</published>
     <summary>在安卓手机上用 ExaGear、winlator 运行咎狗之血古早简中汉化版的完整教程，涵盖模拟器、台版繁中、攻略与免责声明，并附常见问答。</summary>
     <title>【资源】咎狗之血手机版★汉化简体中文旧版本</title>
-    <updated>2026-12-23T02:18:48.248Z</updated>
+    <updated>2026-12-23T10:46:12.639Z</updated>
   </entry>
   <entry>
     <author>
@@ -261,7 +280,7 @@
     <title>
       <![CDATA[【资源】JASTUSA&Steam&杂物·咎狗入正翻译资料向导]]>
     </title>
-    <updated>2026-12-23T02:18:48.248Z</updated>
+    <updated>2026-12-23T10:46:12.639Z</updated>
   </entry>
   <entry>
     <author>
@@ -279,7 +298,7 @@
     <published>2026-11-23T12:45:00.000Z</published>
     <summary>DMMd（戏剧性谋杀）吧务组整理的手机版 ONS 移植版指路：下载与模拟器教程传送、用爱发电的移植说明、立绘缺失与专属攻略提醒、没有手机版续篇 fd 的澄清，以及 ExaGear 运行电脑版完整篇的替代方案。</summary>
     <title>【游戏教程】DMMd手机版_戏剧性谋杀手机版·ONS移植版</title>
-    <updated>2026-12-23T02:18:48.247Z</updated>
+    <updated>2026-12-23T10:46:12.639Z</updated>
   </entry>
   <entry>
     <author>
@@ -297,7 +316,7 @@
     <published>2026-11-23T11:20:00.000Z</published>
     <summary>针对 MacOS Big Sur 及更新系统，用 Parallels Desktop 模拟器（双机共屏的「win 模拟器」）安装 Windows 并运行 SLDM、DMMd 等游戏的亲测教程，含 PD 与 Win10 安装、联网/激活/运行报错的问题汇总，以及楼中楼里吧友补充的下载、M1 兼容与终端命令解决方案。</summary>
     <title>【游戏】MacOS Big Sur版模拟器安装游玩教程</title>
-    <updated>2026-12-23T02:18:48.247Z</updated>
+    <updated>2026-12-23T10:46:12.639Z</updated>
   </entry>
   <entry>
     <author>
@@ -315,7 +334,7 @@
     <published>2026-11-23T04:50:00.000Z</published>
     <summary>苹果 Mac 电脑运行 DMMd 及其他 Windows 系游戏的集中教程：双系统与虚拟机的对比、四份详细操作教程传送，以及 CrossOver 方案的吧友实测反馈与报错截图。</summary>
     <title>【教程向】苹果电脑Mac OS系统运行DMMd以及类似游戏方法</title>
-    <updated>2026-12-23T02:18:48.247Z</updated>
+    <updated>2026-12-23T10:46:12.638Z</updated>
   </entry>
   <entry>
     <author>
@@ -333,7 +352,7 @@
     <published>2026-11-22T15:10:00.000Z</published>
     <summary>用 ExaGear 模拟器在安卓手机上运行电脑版 DMMd 本篇与续篇 FD，规避 ONS 移植版的立绘缺失； 含模拟器安装、环境创建、声音驱动切换、常见报错答疑与兼容机型说明。</summary>
     <title>【教程】在手机上运行DMMd本篇与续篇·解决立绘问题</title>
-    <updated>2026-12-23T02:18:48.247Z</updated>
+    <updated>2026-12-23T10:46:12.638Z</updated>
   </entry>
   <entry>
     <author>
@@ -351,24 +370,6 @@
     <published>2026-11-22T14:30:00.000Z</published>
     <summary>DMMd（戏剧性谋杀）吧务组与吧友共建的全系列综合索引：游戏、动漫、攻略答疑、教程、CG 图集、 公式书壁纸、特典抓马、Steam/JAST 入正、PSV/NS re:code、生日资源等分门别类，按楼直达。</summary>
     <title>【汇总】DMMd全系列资源·教程·攻略综合索引</title>
-    <updated>2026-12-23T02:18:48.247Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>Li_Myu</name>
-    </author>
-    <category term="工具与系统" scheme="https://ymqq127.github.io/categories/%E5%B7%A5%E5%85%B7%E4%B8%8E%E7%B3%BB%E7%BB%9F/"/>
-    <category term="工具" scheme="https://ymqq127.github.io/tags/%E5%B7%A5%E5%85%B7/"/>
-    <category term="资源汇总" scheme="https://ymqq127.github.io/tags/%E8%B5%84%E6%BA%90%E6%B1%87%E6%80%BB/"/>
-    <category term="播放器" scheme="https://ymqq127.github.io/tags/%E6%92%AD%E6%94%BE%E5%99%A8/"/>
-    <content>
-      <![CDATA[<p><img src="/img/player-collection/image1.webp"></p><p>📀 〖L默伯原帖说明〗备份：</p><p>播放教学请看贴吧&#x2F;站点的备份教学。</p><p>❓ 安装使用遇到的问题请自行善用搜索，详细教程可直接按照所下的『软件名称』百度搜索“xxx怎么使用”；若下载的播放器不可用&#x2F;不好用请自行更换别的软件，其他分享均见工具汇总，也可自行搜索其他的软件尝试安装使用。</p><p>⚠️ 有能力提倡支持正版，订购正版软件。</p><p>🛠️ 最后附N+C一类的文字冒险游戏（及其衍生物料）可通用实用工具汇总：<a href="https://tieba.baidu.com/p/10264966607">【资源·工具】DMMd等文字冒险游戏·…</a></p><h2 id="📀-①【CyberLink-PowerDVD-ultar】首选推荐"><a href="#📀-①【CyberLink-PowerDVD-ultar】首选推荐" class="headerlink" title="📀 ①【CyberLink PowerDVD ultar】首选推荐"></a>📀 ①【CyberLink PowerDVD ultar】首选推荐</h2><p>经吧务组内测是最推荐的一款，不知道该用哪个好的话推荐直接使用本款</p><p>🔺 正版官网：<a href="https://www.cyberlink.com/">https://www.cyberlink.com/</a></p><p>🔻 资源下载（含教程）：</p><p><a href="https://pan.baidu.com/s/1gRG9IkdpaDcnDvKA4jgxuA?pwd=6666">https://pan.baidu.com/s/1gRG9IkdpaDcnDvKA4jgxuA?pwd=6666</a></p><h2 id="📀-②【完美解码·PotPlayer】"><a href="#📀-②【完美解码·PotPlayer】" class="headerlink" title="📀 ②【完美解码·PotPlayer】"></a>📀 ②【完美解码·PotPlayer】</h2><p>🔺 正版官网：<a href="https://jm.wmzhe.com/">https://jm.wmzhe.com/</a></p><p>🔻 资源下载①（含教程）迅雷：<a href="https://pan.xunlei.com/s/VNpZ_tgbExsvnHijKMiZ3dRIA1?pwd=uccn#">https://pan.xunlei.com/s/VNpZ_tgbExsvnHijKMiZ3dRIA1?pwd=uccn#</a></p><p>🔻 资源下载②（含教程）：夸克：</p><p><a href="https://pan.quark.cn/s/ede973e33c36">https://pan.quark.cn/s/ede973e33c36</a></p><h2 id="📀-③【MPC-BE】"><a href="#📀-③【MPC-BE】" class="headerlink" title="📀 ③【MPC-BE】"></a>📀 ③【MPC-BE】</h2><p>🔺 正版官网：<a href="https://apps.microsoft.com/detail/9pd88qb3bgkn?hl=zh-TW&gl=TW">https://apps.microsoft.com/detail/9pd88qb3bgkn?hl=zh-TW&amp;gl=TW</a></p><p>🔻 资源下载（含教程）：<a href="http://t.cn/AXY9hKTo">http://t.cn/AXY9hKTo</a></p><h2 id="🔗-相关阅读"><a href="#🔗-相关阅读" class="headerlink" title="🔗 相关阅读"></a>🔗 相关阅读</h2><ul><li><a href="/posts/3f8a2c7d.html">【资源·工具】NC日本DVD&#x2F;CD播放器· PotPlayer</a></li><li><a href="/posts/5d9f2e8a.html">【资源·工具】NC日本DVD&#x2F;CD播放器·PowerDVD</a></li><li><a href="/posts/2d9776b1.html">【教程】NitroCHiRAL出品DVD播放教程·日系CD通用</a></li><li><a href="/posts/22da137.html">【补丁更新插件】仅针对日文版游戏·NC社游戏全包含</a></li></ul>]]>
-    </content>
-    <id>https://ymqq127.github.io/posts/3d361f89.html</id>
-    <link href="https://ymqq127.github.io/posts/3d361f89.html"/>
-    <published>2026-11-14T09:00:00.000Z</published>
-    <summary>汇总日系DVD/CD通用（专用）播放器工具合集：CyberLink PowerDVD ultra、完美解码·PotPlayer、MPC-BE，附正版官网与资源下载链接。</summary>
-    <title>【资源·工具】日系DVDCD通用工具『（专用）播放器』合集</title>
-    <updated>2026-12-23T02:18:48.248Z</updated>
+    <updated>2026-12-23T10:46:12.638Z</updated>
   </entry>
 </feed>
