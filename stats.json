@@ -1,8 +1,8 @@
 {
-  "site_uv": 444,
-  "site_pv": 1199,
+  "site_uv": 448,
+  "site_pv": 1215,
   "pages": {
-    "/": 436,
+    "/": 442,
     "/about/": 2,
     "/archives/": 11,
     "/archives/page/2/": 3,
@@ -28,7 +28,7 @@
     "/categories/Lucky-dog/": 1,
     "/categories/Slow-Damage/": 7,
     "/flink/": 14,
-    "/index.html": 67,
+    "/index.html": 68,
     "/page/2/": 21,
     "/page/3/": 10,
     "/page/4/": 7,
@@ -42,6 +42,7 @@
     "/posts/128bde77.html": 1,
     "/posts/128ef5d7.html": 14,
     "/posts/131fd887.html": 3,
+    "/posts/1a71183b.html": 3,
     "/posts/1eeaa783.html": 9,
     "/posts/22da137.html": 2,
     "/posts/259f3b9c.html": 1,
@@ -64,7 +65,7 @@
     "/posts/5d9f2e8a.html": 1,
     "/posts/67e86a86.html": 9,
     "/posts/6a3c1f9d.html": 1,
-    "/posts/7a3d9c21.html": 3,
+    "/posts/7a3d9c21.html": 4,
     "/posts/7c3e9b1a.html": 3,
     "/posts/7c3e9f2a.html": 1,
     "/posts/7e3a9c4b.html": 1,
@@ -88,7 +89,7 @@
     "/posts/ae5642aa.html": 5,
     "/posts/aea85ce9.html": 7,
     "/posts/b4ed21f4.html": 3,
-    "/posts/b85f7f8d.html": 9,
+    "/posts/b85f7f8d.html": 11,
     "/posts/b8a46cef.html": 3,
     "/posts/b8e4d7a3.html": 3,
     "/posts/ba648209.html": 25,
@@ -230,9 +231,9 @@
   "geo": {
     "CA": 9,
     "DE": 23,
-    "HK": 77,
+    "HK": 79,
     "ID": 1,
-    "JP": 21,
+    "JP": 32,
     "KR": 1,
     "PE": 1,
     "PL": 6,
@@ -241,5 +242,5 @@
     "TW": 2,
     "US": 60
   },
-  "updated": "2026-12-29T23:01:47.061Z"
+  "updated": "2026-12-30T23:14:46.411Z"
 }
